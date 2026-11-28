@@ -1,9 +1,9 @@
-// Automatisch generiert von GitHub Actions
+// Automatisch generiert von sync-notion.py
 window.NOTION_DATA = {
-  "lastSync": "28.11.2026 14:49",
+  "lastSync": "28.11.2026 18:48",
   "anki": {
-    "reviewedToday": 0,
-    "dueNow": 5555,
+    "reviewedToday": 12,
+    "dueNow": 5554,
     "history": [
       {
         "date": "2025-09-29",
@@ -1380,17 +1380,21 @@ window.NOTION_DATA = {
       {
         "date": "2026-11-27",
         "count": 82
+      },
+      {
+        "date": "2026-11-28",
+        "count": 12
       }
     ],
     "stand": "2026-11-28"
   },
   "ankiFach": {
-    "stand": "28.11.2026 09:26",
+    "stand": "28.11.2026 18:48",
     "faecher": {
       "Zivilrecht": {
         "total": 2290,
-        "neu": 5,
-        "lernen": 1100,
+        "neu": 0,
+        "lernen": 1105,
         "aufbau": 136,
         "sitzt": 1049,
         "faellig": 2050
@@ -1405,11 +1409,11 @@ window.NOTION_DATA = {
       },
       "Strafrecht": {
         "total": 789,
-        "neu": 1,
-        "lernen": 677,
+        "neu": 0,
+        "lernen": 678,
         "aufbau": 15,
         "sitzt": 96,
-        "faellig": 763
+        "faellig": 762
       }
     }
   },
@@ -1442,8 +1446,38 @@ window.NOTION_DATA = {
     ]
   },
   "ankiVerlauf": {
-    "stand": "28.11.2026 09:26",
+    "stand": "28.11.2026 18:48",
     "tage": [
+      {
+        "datum": "2026-11-28",
+        "karten": 7,
+        "neu": 5,
+        "angelegt": 0,
+        "gebiete": [
+          {
+            "fach": "Zivilrecht",
+            "gebiet": "3 SachenR",
+            "n": 4
+          },
+          {
+            "fach": "Strafrecht",
+            "gebiet": "StPO",
+            "n": 1
+          },
+          {
+            "fach": "Strafrecht",
+            "gebiet": "StrafR BT",
+            "n": 1
+          },
+          {
+            "fach": "Zivilrecht",
+            "gebiet": "2 SchuldR BT",
+            "n": 1
+          }
+        ],
+        "faelle": [],
+        "faelleAngelegt": []
+      },
       {
         "datum": "2026-11-27",
         "karten": 60,
