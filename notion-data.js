@@ -1,9 +1,9 @@
-// Automatisch generiert von GitHub Actions
+// Automatisch generiert von sync-notion.py
 window.NOTION_DATA = {
-  "lastSync": "29.11.2026 14:49",
+  "lastSync": "29.11.2026 18:31",
   "anki": {
-    "reviewedToday": 0,
-    "dueNow": 5539,
+    "reviewedToday": 7,
+    "dueNow": 5535,
     "history": [
       {
         "date": "2025-09-29",
@@ -1384,12 +1384,16 @@ window.NOTION_DATA = {
       {
         "date": "2026-11-28",
         "count": 88
+      },
+      {
+        "date": "2026-11-29",
+        "count": 7
       }
     ],
     "stand": "2026-11-29"
   },
   "ankiFach": {
-    "stand": "29.11.2026 10:02",
+    "stand": "29.11.2026 18:31",
     "faecher": {
       "Zivilrecht": {
         "total": 2290,
@@ -1413,7 +1417,7 @@ window.NOTION_DATA = {
         "lernen": 678,
         "aufbau": 15,
         "sitzt": 96,
-        "faellig": 764
+        "faellig": 760
       }
     }
   },
@@ -1446,8 +1450,42 @@ window.NOTION_DATA = {
     ]
   },
   "ankiVerlauf": {
-    "stand": "29.11.2026 10:02",
+    "stand": "29.11.2026 18:31",
     "tage": [
+      {
+        "datum": "2026-11-29",
+        "karten": 7,
+        "neu": 0,
+        "angelegt": 0,
+        "gebiete": [
+          {
+            "fach": "Strafrecht",
+            "gebiet": "StrafR BT",
+            "n": 4
+          },
+          {
+            "fach": "Strafrecht",
+            "gebiet": "StPO",
+            "n": 2
+          },
+          {
+            "fach": "Strafrecht",
+            "gebiet": "StrafR AT",
+            "n": 1
+          }
+        ],
+        "faelle": [
+          {
+            "name": "StrafR · 05",
+            "n": 4
+          },
+          {
+            "name": "StGB · Fall 10",
+            "n": 3
+          }
+        ],
+        "faelleAngelegt": []
+      },
       {
         "datum": "2026-11-28",
         "karten": 60,
