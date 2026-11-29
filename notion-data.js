@@ -1,9 +1,9 @@
 // Automatisch generiert von sync-notion.py
 window.NOTION_DATA = {
-  "lastSync": "29.11.2026 18:31",
+  "lastSync": "29.11.2026 20:24",
   "anki": {
-    "reviewedToday": 7,
-    "dueNow": 5535,
+    "reviewedToday": 12,
+    "dueNow": 5530,
     "history": [
       {
         "date": "2025-09-29",
@@ -1387,13 +1387,13 @@ window.NOTION_DATA = {
       },
       {
         "date": "2026-11-29",
-        "count": 7
+        "count": 12
       }
     ],
     "stand": "2026-11-29"
   },
   "ankiFach": {
-    "stand": "29.11.2026 18:31",
+    "stand": "29.11.2026 20:24",
     "faecher": {
       "Zivilrecht": {
         "total": 2290,
@@ -1401,7 +1401,7 @@ window.NOTION_DATA = {
         "lernen": 1105,
         "aufbau": 136,
         "sitzt": 1049,
-        "faellig": 2060
+        "faellig": 2057
       },
       "Öffentliches Recht": {
         "total": 1042,
@@ -1417,7 +1417,7 @@ window.NOTION_DATA = {
         "lernen": 678,
         "aufbau": 15,
         "sitzt": 96,
-        "faellig": 760
+        "faellig": 757
       }
     }
   },
@@ -1450,11 +1450,11 @@ window.NOTION_DATA = {
     ]
   },
   "ankiVerlauf": {
-    "stand": "29.11.2026 18:31",
+    "stand": "29.11.2026 20:24",
     "tage": [
       {
         "datum": "2026-11-29",
-        "karten": 7,
+        "karten": 10,
         "neu": 0,
         "angelegt": 0,
         "gebiete": [
@@ -1462,6 +1462,11 @@ window.NOTION_DATA = {
             "fach": "Strafrecht",
             "gebiet": "StrafR BT",
             "n": 4
+          },
+          {
+            "fach": "Zivilrecht",
+            "gebiet": "3 SachenR",
+            "n": 3
           },
           {
             "fach": "Strafrecht",
