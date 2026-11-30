@@ -1,9 +1,9 @@
 // Automatisch generiert von sync-notion.py
 window.NOTION_DATA = {
-  "lastSync": "30.11.2026 17:11",
+  "lastSync": "30.11.2026 18:13",
   "anki": {
-    "reviewedToday": 55,
-    "dueNow": 5492,
+    "reviewedToday": 70,
+    "dueNow": 5484,
     "history": [
       {
         "date": "2025-09-29",
@@ -1391,21 +1391,21 @@ window.NOTION_DATA = {
       },
       {
         "date": "2026-11-30",
-        "count": 55
+        "count": 70
       }
     ],
     "stand": "2026-11-30"
   },
   "ankiFach": {
-    "stand": "30.11.2026 17:11",
+    "stand": "30.11.2026 18:13",
     "faecher": {
       "Zivilrecht": {
         "total": 2299,
-        "neu": 9,
-        "lernen": 1105,
+        "neu": 7,
+        "lernen": 1104,
         "aufbau": 136,
-        "sitzt": 1049,
-        "faellig": 2052
+        "sitzt": 1052,
+        "faellig": 2043
       },
       "Öffentliches Recht": {
         "total": 1042,
@@ -1454,12 +1454,12 @@ window.NOTION_DATA = {
     ]
   },
   "ankiVerlauf": {
-    "stand": "30.11.2026 17:11",
+    "stand": "30.11.2026 18:13",
     "tage": [
       {
         "datum": "2026-11-30",
-        "karten": 45,
-        "neu": 0,
+        "karten": 60,
+        "neu": 2,
         "angelegt": 8,
         "gebiete": [
           {
@@ -1468,9 +1468,19 @@ window.NOTION_DATA = {
             "n": 13
           },
           {
+            "fach": "Zivilrecht",
+            "gebiet": "6 ZPO I",
+            "n": 11
+          },
+          {
             "fach": "Öffentliches Recht",
             "gebiet": "8 Polizei- und SicherheitsR",
             "n": 10
+          },
+          {
+            "fach": "Zivilrecht",
+            "gebiet": "2 SchuldR BT",
+            "n": 7
           },
           {
             "fach": "Zivilrecht",
@@ -1481,11 +1491,6 @@ window.NOTION_DATA = {
             "fach": "Strafrecht",
             "gebiet": "StrafR AT",
             "n": 4
-          },
-          {
-            "fach": "Zivilrecht",
-            "gebiet": "2 SchuldR BT",
-            "n": 3
           },
           {
             "fach": "Öffentliches Recht",
@@ -1524,6 +1529,10 @@ window.NOTION_DATA = {
           }
         ],
         "faelle": [
+          {
+            "name": "ZPOI · Fall 06",
+            "n": 11
+          },
           {
             "name": "StrafR · 05",
             "n": 8
@@ -2871,7 +2880,7 @@ window.NOTION_DATA = {
   },
   "rhythmCheck": {
     "currentWeek": 62,
-    "nachbereitet": 180
+    "nachbereitet": 181
   },
   "cases": [
     {
@@ -6604,7 +6613,7 @@ window.NOTION_DATA = {
     },
     {
       "title": "ZPO I Fall07",
-      "status": "Nicht nachbereitet",
+      "status": "Nachbereitet",
       "woche": 62,
       "datum": "2026-11-30",
       "rechtsgebiet": [
@@ -6846,7 +6855,8 @@ window.NOTION_DATA = {
       "woche": 9,
       "datum": "2025-11-30",
       "rechtsgebiet": [
-        "SachenR"
+        "SachenR",
+        "ZPO I"
       ],
       "fach": "Zivilrecht",
       "typ": "Klausurenkurs",
@@ -7840,7 +7850,7 @@ window.NOTION_DATA = {
     }
   ],
   "stats": {
-    "nachbereitet": 189,
+    "nachbereitet": 190,
     "inBearbeitung": 12,
     "total": 352,
     "klkGesamt": 97,
