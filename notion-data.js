@@ -1,9 +1,9 @@
-// Automatisch generiert von GitHub Actions
+// Automatisch generiert von sync-notion.py
 window.NOTION_DATA = {
-  "lastSync": "30.11.2026 01:41",
+  "lastSync": "30.11.2026 08:12",
   "anki": {
-    "reviewedToday": 12,
-    "dueNow": 5530,
+    "reviewedToday": 0,
+    "dueNow": 5537,
     "history": [
       {
         "date": "2025-09-29",
@@ -1387,13 +1387,13 @@ window.NOTION_DATA = {
       },
       {
         "date": "2026-11-29",
-        "count": 12
+        "count": 52
       }
     ],
-    "stand": "2026-11-29"
+    "stand": "2026-11-30"
   },
   "ankiFach": {
-    "stand": "29.11.2026 20:24",
+    "stand": "30.11.2026 08:12",
     "faecher": {
       "Zivilrecht": {
         "total": 2290,
@@ -1401,7 +1401,7 @@ window.NOTION_DATA = {
         "lernen": 1105,
         "aufbau": 136,
         "sitzt": 1049,
-        "faellig": 2057
+        "faellig": 2063
       },
       "Öffentliches Recht": {
         "total": 1042,
@@ -1409,7 +1409,7 @@ window.NOTION_DATA = {
         "lernen": 719,
         "aufbau": 72,
         "sitzt": 251,
-        "faellig": 950
+        "faellig": 947
       },
       "Strafrecht": {
         "total": 789,
@@ -1417,7 +1417,7 @@ window.NOTION_DATA = {
         "lernen": 678,
         "aufbau": 15,
         "sitzt": 96,
-        "faellig": 757
+        "faellig": 762
       }
     }
   },
@@ -1450,14 +1450,24 @@ window.NOTION_DATA = {
     ]
   },
   "ankiVerlauf": {
-    "stand": "29.11.2026 20:24",
+    "stand": "30.11.2026 08:12",
     "tage": [
       {
         "datum": "2026-11-29",
-        "karten": 10,
+        "karten": 45,
         "neu": 0,
         "angelegt": 0,
         "gebiete": [
+          {
+            "fach": "Zivilrecht",
+            "gebiet": "3 SachenR",
+            "n": 14
+          },
+          {
+            "fach": "Öffentliches Recht",
+            "gebiet": "8 Polizei- und SicherheitsR",
+            "n": 10
+          },
           {
             "fach": "Strafrecht",
             "gebiet": "StrafR BT",
@@ -1465,7 +1475,22 @@ window.NOTION_DATA = {
           },
           {
             "fach": "Zivilrecht",
-            "gebiet": "3 SachenR",
+            "gebiet": "1 BGB AT",
+            "n": 4
+          },
+          {
+            "fach": "Zivilrecht",
+            "gebiet": "2 SchuldR BT",
+            "n": 3
+          },
+          {
+            "fach": "Zivilrecht",
+            "gebiet": "6 ZPO I",
+            "n": 3
+          },
+          {
+            "fach": "Öffentliches Recht",
+            "gebiet": "5 VerwaltungsR AT",
             "n": 3
           },
           {
@@ -1477,15 +1502,44 @@ window.NOTION_DATA = {
             "fach": "Strafrecht",
             "gebiet": "StrafR AT",
             "n": 1
+          },
+          {
+            "fach": "Öffentliches Recht",
+            "gebiet": "3 Grundrechte",
+            "n": 1
           }
         ],
         "faelle": [
+          {
+            "name": "UKK · 2309",
+            "n": 6
+          },
+          {
+            "name": "SachenR · Fall 19",
+            "n": 6
+          },
+          {
+            "name": "PolR · Fall 02",
+            "n": 5
+          },
           {
             "name": "StrafR · 05",
             "n": 4
           },
           {
+            "name": "UKK · 1485",
+            "n": 4
+          },
+          {
             "name": "StGB · Fall 10",
+            "n": 4
+          },
+          {
+            "name": "SachenR · Fall 18",
+            "n": 4
+          },
+          {
+            "name": "KLK · 2160",
             "n": 3
           }
         ],
@@ -2708,58 +2762,6 @@ window.NOTION_DATA = {
             "n": 11
           }
         ]
-      },
-      {
-        "datum": "2026-11-09",
-        "karten": 51,
-        "neu": 0,
-        "angelegt": 0,
-        "gebiete": [
-          {
-            "fach": "Zivilrecht",
-            "gebiet": "x10 ArbeitsR",
-            "n": 51
-          }
-        ],
-        "faelle": [
-          {
-            "name": "ArbR · Fall 01",
-            "n": 16
-          },
-          {
-            "name": "ArbR · Fall 09",
-            "n": 6
-          },
-          {
-            "name": "ArbR · Fall 03",
-            "n": 5
-          },
-          {
-            "name": "ArbR · Fall 06",
-            "n": 5
-          },
-          {
-            "name": "ArbR · Fall 07",
-            "n": 4
-          },
-          {
-            "name": "ArbR · Fall 10",
-            "n": 4
-          },
-          {
-            "name": "ArbR · Fall 02",
-            "n": 3
-          },
-          {
-            "name": "ArbR · Fall 02a",
-            "n": 3
-          },
-          {
-            "name": "ArbR · Fall 08",
-            "n": 3
-          }
-        ],
-        "faelleAngelegt": []
       }
     ]
   },
