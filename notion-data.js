@@ -1,9 +1,9 @@
 // Automatisch generiert von sync-notion.py
 window.NOTION_DATA = {
-  "lastSync": "30.11.2026 15:22",
+  "lastSync": "30.11.2026 17:11",
   "anki": {
-    "reviewedToday": 42,
-    "dueNow": 5504,
+    "reviewedToday": 55,
+    "dueNow": 5492,
     "history": [
       {
         "date": "2025-09-29",
@@ -1391,17 +1391,17 @@ window.NOTION_DATA = {
       },
       {
         "date": "2026-11-30",
-        "count": 42
+        "count": 55
       }
     ],
     "stand": "2026-11-30"
   },
   "ankiFach": {
-    "stand": "30.11.2026 15:22",
+    "stand": "30.11.2026 17:11",
     "faecher": {
       "Zivilrecht": {
-        "total": 2290,
-        "neu": 0,
+        "total": 2299,
+        "neu": 9,
         "lernen": 1105,
         "aufbau": 136,
         "sitzt": 1049,
@@ -1413,7 +1413,7 @@ window.NOTION_DATA = {
         "lernen": 719,
         "aufbau": 72,
         "sitzt": 251,
-        "faellig": 939
+        "faellig": 931
       },
       "Strafrecht": {
         "total": 789,
@@ -1454,13 +1454,13 @@ window.NOTION_DATA = {
     ]
   },
   "ankiVerlauf": {
-    "stand": "30.11.2026 15:22",
+    "stand": "30.11.2026 17:11",
     "tage": [
       {
         "datum": "2026-11-30",
-        "karten": 39,
+        "karten": 45,
         "neu": 0,
-        "angelegt": 0,
+        "angelegt": 8,
         "gebiete": [
           {
             "fach": "Strafrecht",
@@ -1470,7 +1470,7 @@ window.NOTION_DATA = {
           {
             "fach": "Öffentliches Recht",
             "gebiet": "8 Polizei- und SicherheitsR",
-            "n": 8
+            "n": 10
           },
           {
             "fach": "Zivilrecht",
@@ -1490,7 +1490,7 @@ window.NOTION_DATA = {
           {
             "fach": "Öffentliches Recht",
             "gebiet": "5 VerwaltungsR AT",
-            "n": 2
+            "n": 3
           },
           {
             "fach": "Strafrecht",
@@ -1505,6 +1505,21 @@ window.NOTION_DATA = {
           {
             "fach": "Zivilrecht",
             "gebiet": "2 SchuldR AT",
+            "n": 1
+          },
+          {
+            "fach": "Öffentliches Recht",
+            "gebiet": "3 Grundrechte",
+            "n": 1
+          },
+          {
+            "fach": "Öffentliches Recht",
+            "gebiet": "6 KommunalR",
+            "n": 1
+          },
+          {
+            "fach": "Öffentliches Recht",
+            "gebiet": "7 BauR",
             "n": 1
           }
         ],
@@ -1522,6 +1537,10 @@ window.NOTION_DATA = {
             "n": 7
           },
           {
+            "name": "PolR · Fall 04",
+            "n": 6
+          },
+          {
             "name": "UKK · 1488",
             "n": 3
           },
@@ -1530,7 +1549,12 @@ window.NOTION_DATA = {
             "n": 3
           }
         ],
-        "faelleAngelegt": []
+        "faelleAngelegt": [
+          {
+            "name": "ZPOI · Fall 01",
+            "n": 7
+          }
+        ]
       },
       {
         "datum": "2026-11-29",
@@ -2847,7 +2871,7 @@ window.NOTION_DATA = {
   },
   "rhythmCheck": {
     "currentWeek": 62,
-    "nachbereitet": 178
+    "nachbereitet": 180
   },
   "cases": [
     {
@@ -4381,8 +4405,8 @@ window.NOTION_DATA = {
     {
       "title": "Strafrecht AT Fall13",
       "status": "Nicht nachbereitet",
-      "woche": null,
-      "datum": null,
+      "woche": 62,
+      "datum": "2026-12-04",
       "rechtsgebiet": [
         "Strafrecht AT",
         "StrafR"
@@ -6539,8 +6563,8 @@ window.NOTION_DATA = {
     {
       "title": "ZPO I Fall10",
       "status": "Nicht nachbereitet",
-      "woche": null,
-      "datum": null,
+      "woche": 62,
+      "datum": "2026-12-02",
       "rechtsgebiet": [
         "ZPO I"
       ],
@@ -6567,8 +6591,8 @@ window.NOTION_DATA = {
     {
       "title": "ZPO I Fall08",
       "status": "Nicht nachbereitet",
-      "woche": null,
-      "datum": null,
+      "woche": 62,
+      "datum": "2026-12-02",
       "rechtsgebiet": [
         "ZPO I"
       ],
@@ -6581,8 +6605,8 @@ window.NOTION_DATA = {
     {
       "title": "ZPO I Fall07",
       "status": "Nicht nachbereitet",
-      "woche": null,
-      "datum": null,
+      "woche": 62,
+      "datum": "2026-11-30",
       "rechtsgebiet": [
         "ZPO I"
       ],
@@ -6622,9 +6646,9 @@ window.NOTION_DATA = {
     },
     {
       "title": "ZPO I Fall04",
-      "status": "Nicht nachbereitet",
-      "woche": null,
-      "datum": null,
+      "status": "Nachbereitet",
+      "woche": 62,
+      "datum": "2026-11-30",
       "rechtsgebiet": [
         "ZPO I"
       ],
@@ -6664,9 +6688,9 @@ window.NOTION_DATA = {
     },
     {
       "title": "ZPO I Fall01",
-      "status": "In Bearbeitung",
-      "woche": 12,
-      "datum": "2025-12-17",
+      "status": "Nachbereitet",
+      "woche": 62,
+      "datum": "2026-11-30",
       "rechtsgebiet": [
         "ZPO I"
       ],
@@ -7027,8 +7051,8 @@ window.NOTION_DATA = {
     {
       "title": "VerfassungsR Fall05",
       "status": "In Bearbeitung",
-      "woche": 10,
-      "datum": "2025-12-02",
+      "woche": 62,
+      "datum": "2026-12-04",
       "rechtsgebiet": [
         "VerfassungsR"
       ],
@@ -7055,8 +7079,8 @@ window.NOTION_DATA = {
     {
       "title": "VerfassungsR Fall03 (Vertiefungsfall)",
       "status": "In Bearbeitung",
-      "woche": 9,
-      "datum": "2025-11-25",
+      "woche": 62,
+      "datum": "2026-12-04",
       "rechtsgebiet": [
         "VerfassungsR"
       ],
@@ -7223,8 +7247,8 @@ window.NOTION_DATA = {
     {
       "title": "SicherheitsR / PolizeiR Fall09",
       "status": "In Bearbeitung",
-      "woche": 7,
-      "datum": "2025-11-11",
+      "woche": 62,
+      "datum": "2026-12-02",
       "rechtsgebiet": [
         "SicherheitsR / PolizeiR"
       ],
@@ -7237,8 +7261,8 @@ window.NOTION_DATA = {
     {
       "title": "SicherheitsR / PolizeiR Fall08 (Vertiefungsfall)",
       "status": "Nicht nachbereitet",
-      "woche": null,
-      "datum": null,
+      "woche": 62,
+      "datum": "2026-12-02",
       "rechtsgebiet": [
         "SicherheitsR / PolizeiR"
       ],
@@ -7251,8 +7275,8 @@ window.NOTION_DATA = {
     {
       "title": "SicherheitsR / PolizeiR Fall07",
       "status": "In Bearbeitung",
-      "woche": 61,
-      "datum": "2026-11-27",
+      "woche": 62,
+      "datum": "2026-12-01",
       "rechtsgebiet": [
         "SicherheitsR / PolizeiR"
       ],
@@ -7265,8 +7289,8 @@ window.NOTION_DATA = {
     {
       "title": "SicherheitsR / PolizeiR Fall06 (Vertiefungsfall)",
       "status": "Nicht nachbereitet",
-      "woche": 61,
-      "datum": "2026-11-27",
+      "woche": 62,
+      "datum": "2026-12-01",
       "rechtsgebiet": [
         "SicherheitsR / PolizeiR"
       ],
@@ -7816,8 +7840,8 @@ window.NOTION_DATA = {
     }
   ],
   "stats": {
-    "nachbereitet": 187,
-    "inBearbeitung": 13,
+    "nachbereitet": 189,
+    "inBearbeitung": 12,
     "total": 352,
     "klkGesamt": 97,
     "klkAbgegeben": 41
