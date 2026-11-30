@@ -1,9 +1,9 @@
 // Automatisch generiert von sync-notion.py
 window.NOTION_DATA = {
-  "lastSync": "30.11.2026 14:19",
+  "lastSync": "30.11.2026 15:22",
   "anki": {
-    "reviewedToday": 0,
-    "dueNow": 5537,
+    "reviewedToday": 42,
+    "dueNow": 5504,
     "history": [
       {
         "date": "2025-09-29",
@@ -1388,12 +1388,16 @@ window.NOTION_DATA = {
       {
         "date": "2026-11-29",
         "count": 52
+      },
+      {
+        "date": "2026-11-30",
+        "count": 42
       }
     ],
     "stand": "2026-11-30"
   },
   "ankiFach": {
-    "stand": "30.11.2026 14:19",
+    "stand": "30.11.2026 15:22",
     "faecher": {
       "Zivilrecht": {
         "total": 2290,
@@ -1401,7 +1405,7 @@ window.NOTION_DATA = {
         "lernen": 1105,
         "aufbau": 136,
         "sitzt": 1049,
-        "faellig": 2063
+        "faellig": 2052
       },
       "Öffentliches Recht": {
         "total": 1042,
@@ -1409,7 +1413,7 @@ window.NOTION_DATA = {
         "lernen": 719,
         "aufbau": 72,
         "sitzt": 251,
-        "faellig": 947
+        "faellig": 939
       },
       "Strafrecht": {
         "total": 789,
@@ -1417,7 +1421,7 @@ window.NOTION_DATA = {
         "lernen": 678,
         "aufbau": 15,
         "sitzt": 96,
-        "faellig": 762
+        "faellig": 744
       }
     }
   },
@@ -1450,8 +1454,84 @@ window.NOTION_DATA = {
     ]
   },
   "ankiVerlauf": {
-    "stand": "30.11.2026 14:19",
+    "stand": "30.11.2026 15:22",
     "tage": [
+      {
+        "datum": "2026-11-30",
+        "karten": 39,
+        "neu": 0,
+        "angelegt": 0,
+        "gebiete": [
+          {
+            "fach": "Strafrecht",
+            "gebiet": "StrafR BT",
+            "n": 13
+          },
+          {
+            "fach": "Öffentliches Recht",
+            "gebiet": "8 Polizei- und SicherheitsR",
+            "n": 8
+          },
+          {
+            "fach": "Zivilrecht",
+            "gebiet": "3 SachenR",
+            "n": 6
+          },
+          {
+            "fach": "Strafrecht",
+            "gebiet": "StrafR AT",
+            "n": 4
+          },
+          {
+            "fach": "Zivilrecht",
+            "gebiet": "2 SchuldR BT",
+            "n": 3
+          },
+          {
+            "fach": "Öffentliches Recht",
+            "gebiet": "5 VerwaltungsR AT",
+            "n": 2
+          },
+          {
+            "fach": "Strafrecht",
+            "gebiet": "StPO",
+            "n": 1
+          },
+          {
+            "fach": "Zivilrecht",
+            "gebiet": "1 BGB AT",
+            "n": 1
+          },
+          {
+            "fach": "Zivilrecht",
+            "gebiet": "2 SchuldR AT",
+            "n": 1
+          }
+        ],
+        "faelle": [
+          {
+            "name": "StrafR · 05",
+            "n": 8
+          },
+          {
+            "name": "StGB · Fall 10",
+            "n": 7
+          },
+          {
+            "name": "PolR · Fall 02",
+            "n": 7
+          },
+          {
+            "name": "UKK · 1488",
+            "n": 3
+          },
+          {
+            "name": "SachenR · Fall 10",
+            "n": 3
+          }
+        ],
+        "faelleAngelegt": []
+      },
       {
         "datum": "2026-11-29",
         "karten": 45,
@@ -3093,7 +3173,7 @@ window.NOTION_DATA = {
       "fach": "Strafrecht",
       "typ": "Klausurenkurs",
       "bewertung": null,
-      "abgegeben": false,
+      "abgegeben": true,
       "url": "https://app.notion.com/p/UKK-3213-3e5539e733aa81cb956dcedb2c3ee713"
     },
     {
@@ -7740,6 +7820,6 @@ window.NOTION_DATA = {
     "inBearbeitung": 13,
     "total": 352,
     "klkGesamt": 97,
-    "klkAbgegeben": 40
+    "klkAbgegeben": 41
   }
 };
