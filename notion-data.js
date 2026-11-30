@@ -1,6 +1,6 @@
 // Automatisch generiert von sync-notion.py
 window.NOTION_DATA = {
-  "lastSync": "30.11.2026 08:12",
+  "lastSync": "30.11.2026 14:19",
   "anki": {
     "reviewedToday": 0,
     "dueNow": 5537,
@@ -1393,7 +1393,7 @@ window.NOTION_DATA = {
     "stand": "2026-11-30"
   },
   "ankiFach": {
-    "stand": "30.11.2026 08:12",
+    "stand": "30.11.2026 14:19",
     "faecher": {
       "Zivilrecht": {
         "total": 2290,
@@ -1450,7 +1450,7 @@ window.NOTION_DATA = {
     ]
   },
   "ankiVerlauf": {
-    "stand": "30.11.2026 08:12",
+    "stand": "30.11.2026 14:19",
     "tage": [
       {
         "datum": "2026-11-29",
