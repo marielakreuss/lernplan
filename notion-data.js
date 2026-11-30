@@ -1,6 +1,6 @@
-// Automatisch generiert von sync-notion.py
+// Automatisch generiert von GitHub Actions
 window.NOTION_DATA = {
-  "lastSync": "30.11.2026 18:13",
+  "lastSync": "30.11.2026 17:55",
   "anki": {
     "reviewedToday": 70,
     "dueNow": 5484,
@@ -3267,7 +3267,7 @@ window.NOTION_DATA = {
       ],
       "fach": "Zivilrecht",
       "typ": "Klausurenkurs",
-      "bewertung": null,
+      "bewertung": 8,
       "abgegeben": true,
       "url": "https://app.notion.com/p/KW-11-Ungebremste-Jungfernfahrt-3e5539e733aa81dabf5ac18632ae1cb6"
     },
