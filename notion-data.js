@@ -1,6 +1,6 @@
 // Automatisch generiert von GitHub Actions
 window.NOTION_DATA = {
-  "lastSync": "02.12.2026 00:48",
+  "lastSync": "02.12.2026 15:50",
   "anki": {
     "reviewedToday": 70,
     "dueNow": 5484,
@@ -2880,7 +2880,7 @@ window.NOTION_DATA = {
   },
   "rhythmCheck": {
     "currentWeek": 62,
-    "nachbereitet": 182
+    "nachbereitet": 185
   },
   "cases": [
     {
@@ -4415,7 +4415,7 @@ window.NOTION_DATA = {
       "title": "Strafrecht AT Fall13",
       "status": "Nicht nachbereitet",
       "woche": 62,
-      "datum": "2026-12-04",
+      "datum": "2026-12-02",
       "rechtsgebiet": [
         "Strafrecht AT",
         "StrafR"
@@ -6571,9 +6571,9 @@ window.NOTION_DATA = {
     },
     {
       "title": "ZPO I Fall10",
-      "status": "Nicht nachbereitet",
+      "status": "Nachbereitet",
       "woche": 62,
-      "datum": "2026-12-04",
+      "datum": "2026-12-02",
       "rechtsgebiet": [
         "ZPO I"
       ],
@@ -6599,7 +6599,7 @@ window.NOTION_DATA = {
     },
     {
       "title": "ZPO I Fall08",
-      "status": "Nicht nachbereitet",
+      "status": "Nachbereitet",
       "woche": 62,
       "datum": "2026-12-02",
       "rechtsgebiet": [
@@ -7258,7 +7258,7 @@ window.NOTION_DATA = {
       "title": "SicherheitsR / PolizeiR Fall09",
       "status": "In Bearbeitung",
       "woche": 62,
-      "datum": "2026-12-02",
+      "datum": "2026-12-04",
       "rechtsgebiet": [
         "SicherheitsR / PolizeiR"
       ],
@@ -7272,7 +7272,7 @@ window.NOTION_DATA = {
       "title": "SicherheitsR / PolizeiR Fall08 (Vertiefungsfall)",
       "status": "Nicht nachbereitet",
       "woche": 62,
-      "datum": "2026-12-02",
+      "datum": "2026-12-04",
       "rechtsgebiet": [
         "SicherheitsR / PolizeiR"
       ],
@@ -7284,7 +7284,7 @@ window.NOTION_DATA = {
     },
     {
       "title": "SicherheitsR / PolizeiR Fall07",
-      "status": "In Bearbeitung",
+      "status": "Nachbereitet",
       "woche": 62,
       "datum": "2026-12-02",
       "rechtsgebiet": [
@@ -7850,8 +7850,8 @@ window.NOTION_DATA = {
     }
   ],
   "stats": {
-    "nachbereitet": 191,
-    "inBearbeitung": 12,
+    "nachbereitet": 194,
+    "inBearbeitung": 11,
     "total": 352,
     "klkGesamt": 97,
     "klkAbgegeben": 41
