@@ -1,6 +1,6 @@
 // Automatisch generiert von GitHub Actions
 window.NOTION_DATA = {
-  "lastSync": "01.12.2026 09:08",
+  "lastSync": "02.12.2026 00:48",
   "anki": {
     "reviewedToday": 70,
     "dueNow": 5484,
@@ -2880,7 +2880,7 @@ window.NOTION_DATA = {
   },
   "rhythmCheck": {
     "currentWeek": 62,
-    "nachbereitet": 181
+    "nachbereitet": 182
   },
   "cases": [
     {
@@ -6573,7 +6573,7 @@ window.NOTION_DATA = {
       "title": "ZPO I Fall10",
       "status": "Nicht nachbereitet",
       "woche": 62,
-      "datum": "2026-12-02",
+      "datum": "2026-12-04",
       "rechtsgebiet": [
         "ZPO I"
       ],
@@ -7286,7 +7286,7 @@ window.NOTION_DATA = {
       "title": "SicherheitsR / PolizeiR Fall07",
       "status": "In Bearbeitung",
       "woche": 62,
-      "datum": "2026-12-01",
+      "datum": "2026-12-02",
       "rechtsgebiet": [
         "SicherheitsR / PolizeiR"
       ],
@@ -7298,7 +7298,7 @@ window.NOTION_DATA = {
     },
     {
       "title": "SicherheitsR / PolizeiR Fall06 (Vertiefungsfall)",
-      "status": "Nicht nachbereitet",
+      "status": "Nachbereitet",
       "woche": 62,
       "datum": "2026-12-01",
       "rechtsgebiet": [
@@ -7850,7 +7850,7 @@ window.NOTION_DATA = {
     }
   ],
   "stats": {
-    "nachbereitet": 190,
+    "nachbereitet": 191,
     "inBearbeitung": 12,
     "total": 352,
     "klkGesamt": 97,
