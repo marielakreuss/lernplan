@@ -1,6 +1,6 @@
 // Automatisch generiert von GitHub Actions
 window.NOTION_DATA = {
-  "lastSync": "03.12.2026 05:58",
+  "lastSync": "03.12.2026 20:20",
   "anki": {
     "reviewedToday": 70,
     "dueNow": 5484,
@@ -3162,7 +3162,7 @@ window.NOTION_DATA = {
       "url": "https://app.notion.com/p/KW-10-Einkaufsparadies-Vendicampo-3e5539e733aa81bbb6d9f03c5142b6dc"
     },
     {
-      "title": "KW 15 - Hangover",
+      "title": "KW 15 - Give it Beck Mann",
       "status": "Nicht nachbereitet",
       "woche": 62,
       "datum": "2026-12-03",
@@ -3171,7 +3171,7 @@ window.NOTION_DATA = {
       "typ": "Klausurenkurs",
       "bewertung": null,
       "abgegeben": false,
-      "url": "https://app.notion.com/p/KW-15-Hangover-3e5539e733aa81c8ae5bd0e2d671d48c"
+      "url": "https://app.notion.com/p/KW-15-Give-it-Beck-Mann-3e5539e733aa81c8ae5bd0e2d671d48c"
     },
     {
       "title": "UKK 1489",
