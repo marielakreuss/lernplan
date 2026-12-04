@@ -1,6 +1,6 @@
 // Automatisch generiert von GitHub Actions
 window.NOTION_DATA = {
-  "lastSync": "04.12.2026 06:38",
+  "lastSync": "04.12.2026 16:09",
   "anki": {
     "reviewedToday": 70,
     "dueNow": 5484,
@@ -2880,7 +2880,7 @@ window.NOTION_DATA = {
   },
   "rhythmCheck": {
     "currentWeek": 62,
-    "nachbereitet": 185
+    "nachbereitet": 188
   },
   "cases": [
     {
@@ -7061,8 +7061,8 @@ window.NOTION_DATA = {
     {
       "title": "VerfassungsR Fall05",
       "status": "In Bearbeitung",
-      "woche": 62,
-      "datum": "2026-12-04",
+      "woche": null,
+      "datum": null,
       "rechtsgebiet": [
         "VerfassungsR"
       ],
@@ -7088,7 +7088,7 @@ window.NOTION_DATA = {
     },
     {
       "title": "VerfassungsR Fall03 (Vertiefungsfall)",
-      "status": "In Bearbeitung",
+      "status": "Nachbereitet",
       "woche": 62,
       "datum": "2026-12-04",
       "rechtsgebiet": [
@@ -7256,7 +7256,7 @@ window.NOTION_DATA = {
     },
     {
       "title": "SicherheitsR / PolizeiR Fall09",
-      "status": "In Bearbeitung",
+      "status": "Nachbereitet",
       "woche": 62,
       "datum": "2026-12-04",
       "rechtsgebiet": [
@@ -7270,7 +7270,7 @@ window.NOTION_DATA = {
     },
     {
       "title": "SicherheitsR / PolizeiR Fall08 (Vertiefungsfall)",
-      "status": "Nicht nachbereitet",
+      "status": "Nachbereitet",
       "woche": 62,
       "datum": "2026-12-04",
       "rechtsgebiet": [
@@ -7850,8 +7850,8 @@ window.NOTION_DATA = {
     }
   ],
   "stats": {
-    "nachbereitet": 194,
-    "inBearbeitung": 11,
+    "nachbereitet": 197,
+    "inBearbeitung": 9,
     "total": 352,
     "klkGesamt": 97,
     "klkAbgegeben": 41
