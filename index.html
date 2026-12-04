@@ -1649,7 +1649,12 @@
         if (plus(d(w.mo), i) < heute) return;
         rasterFuer(w, tag).b.forEach((b, bi) => {
           if (b === B.pufferAb) puffer++;
-          else if (b.f) { if (zu[tag + '#' + bi] === 'Reserve') reserve++; else gebiet++; }
+          else if (b.f) {
+            // Slot mit einem schon nachbereiteten Fall (z. B. heute erledigt) ist kein offener Platz mehr
+            const c = fallFahrplan()[w.mo + '|' + tag + '#' + bi];
+            if (c && fertig(c)) return;
+            if (zu[tag + '#' + bi] === 'Reserve') reserve++; else gebiet++;
+          }
         });
       });
     });
@@ -1706,9 +1711,10 @@
       const f = hauptkurs.filter(fertig).length;
       z.push([f + '<span class="klein"> / ' + hauptkurs.length + '</span>', 'Fälle insgesamt', prozent(f, hauptkurs.length)]);
       const fr = fallRechnung();
-      z.push([String(Math.max(0, fr.uebrig)) + '<span class="klein"> / ' + fr.gesamtPuffer + '</span>',
-        fr.rueckstand > 0 ? 'Puffer übrig · ' + fr.rueckstand + ' Fälle hinterher'
-          : fr.rueckstand < 0 ? 'Puffer übrig · ' + (-fr.rueckstand) + ' Fälle voraus' : 'Puffer übrig · genau im Plan', null]);
+      const faelle = n => n + (n === 1 ? ' Fall' : ' Fälle');
+      z.push([String(Math.max(0, Math.min(fr.uebrig, fr.gesamtPuffer))) + '<span class="klein"> / ' + fr.gesamtPuffer + '</span>',
+        fr.rueckstand > 0 ? 'Puffer übrig · ' + faelle(fr.rueckstand) + ' hinterher'
+          : fr.rueckstand < 0 ? 'Puffer übrig · ' + faelle(-fr.rueckstand) + ' voraus' : 'Puffer übrig · genau im Plan', null]);
     }
     if (DATA.anki) z.push([String(ankiTag[heuteIso] || 0), 'Karten heute wiederholt', null]);
     const s = serien();
