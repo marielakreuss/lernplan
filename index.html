@@ -1563,7 +1563,11 @@
 
   const ankiTag = {};
   ((DATA.anki && DATA.anki.history) || []).forEach(h => { ankiTag[h.date] = h.count; });
-  if (DATA.anki && DATA.anki.reviewedToday) ankiTag[heuteIso] = Math.max(ankiTag[heuteIso] || 0, DATA.anki.reviewedToday);
+  // reviewedToday gilt nur für den Tag, an dem Anki zuletzt ausgelesen wurde (anki.stand)
+  const ankiStand = (DATA.anki && DATA.anki.stand) || null;
+  const ankiAktuell = ankiStand === heuteIso;
+  if (ankiAktuell && DATA.anki.reviewedToday) ankiTag[heuteIso] = Math.max(ankiTag[heuteIso] || 0, DATA.anki.reviewedToday);
+  const ankiAlt = ankiStand && !ankiAktuell ? ' · Anki-Stand ' + kurzDat(d(ankiStand)) : '';
   const ankiAm = dt => ankiTag[isoTag(dt)] || 0;
 
   // Gebiet eines Falls: über die Alias-Tabelle, je Fall entdoppelt
@@ -1625,7 +1629,7 @@
   // ── Serie (Karteikarten an Tagen in Folge) ───────────────────────
   function serien() {
     let jetzt = 0;
-    let t = new Date(heute);
+    let t = ankiStand && !ankiAktuell ? d(ankiStand) : new Date(heute);   // bei altem Anki-Stand bis dorthin zählen
     if (!ankiAm(t)) t = plus(t, -1);              // heute noch nichts? dann ab gestern zählen
     while (ankiAm(t) > 0) { jetzt++; t = plus(t, -1); }
     let best = 0, lauf = 0;
@@ -1716,10 +1720,11 @@
         fr.rueckstand > 0 ? 'Puffer übrig · ' + faelle(fr.rueckstand) + ' hinterher'
           : fr.rueckstand < 0 ? 'Puffer übrig · ' + faelle(-fr.rueckstand) + ' voraus' : 'Puffer übrig · genau im Plan', null]);
     }
-    if (DATA.anki) z.push([String(ankiTag[heuteIso] || 0), 'Karten heute wiederholt', null]);
+    if (DATA.anki) z.push(ankiAktuell ? [String(ankiTag[heuteIso] || 0), 'Karten heute wiederholt', null]
+                             : ['–', 'Karten heute' + ankiAlt, null]);
     const s = serien();
-    z.push([s.jetzt + '<span class="klein"> Tage</span>', 'Karteikarten-Serie', null]);
-    if (DATA.anki && DATA.anki.dueNow) z.push([DATA.anki.dueNow.toLocaleString('de-DE'), 'Karten fällig', null]);
+    z.push([s.jetzt + '<span class="klein"> Tage</span>', 'Karteikarten-Serie' + ankiAlt, null]);
+    if (DATA.anki && DATA.anki.dueNow) z.push([DATA.anki.dueNow.toLocaleString('de-DE'), 'Karten fällig' + ankiAlt, null]);
     document.getElementById('zahlen').innerHTML = z.map(([b, t, p]) =>
       '<div class="zahl"><b>' + b + '</b><span>' + esc(t) + '</span>' +
       (p != null ? '<div class="mini"><i style="width:' + p + '%"></i></div>' : '') + '</div>').join('');
@@ -1964,8 +1969,8 @@
       kpi(noten.length ? deZ(schnitt(noten)) : '–', 'Ø Punkte · ' + noten.length + ' benotete Klausuren',
           letzte5.length ? 'Ø letzte 5: <b>' + deZ(schnitt(letzte5)) + '</b> · beste: <b>' + Math.max(...noten) + '</b>' : '') +
       kpi(deZ(summe30 / 30, 0), 'Karten pro Tag · Ø 30 Tage',
-          'heute <b>' + (ankiTag[heuteIso] || 0) + '</b> · ' + lerntage30 + ' von 30 Tagen gelernt') +
-      kpi(ser.jetzt + '<span class="klein"> Tage</span>', 'Karteikarten-Serie', 'Rekord: <b>' + ser.best + ' Tage</b>');
+          (ankiAktuell ? 'heute <b>' + (ankiTag[heuteIso] || 0) + '</b> · ' : ankiAlt.slice(3) + ' · ') + lerntage30 + ' von 30 Tagen gelernt') +
+      kpi(ser.jetzt + '<span class="klein"> Tage</span>', 'Karteikarten-Serie' + ankiAlt, 'Rekord: <b>' + ser.best + ' Tage</b>');
 
     // Pro Fach
     const verlauf = (DATA.ankiVerlauf && DATA.ankiVerlauf.tage) || [];
