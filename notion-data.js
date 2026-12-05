@@ -1,6 +1,6 @@
 // Automatisch generiert von GitHub Actions
 window.NOTION_DATA = {
-  "lastSync": "04.12.2026 16:09",
+  "lastSync": "05.12.2026 02:08",
   "anki": {
     "reviewedToday": 70,
     "dueNow": 5484,
@@ -3170,7 +3170,7 @@ window.NOTION_DATA = {
       "fach": "Zivilrecht",
       "typ": "Klausurenkurs",
       "bewertung": null,
-      "abgegeben": false,
+      "abgegeben": true,
       "url": "https://app.notion.com/p/KW-15-Give-it-Beck-Mann-3e5539e733aa81c8ae5bd0e2d671d48c"
     },
     {
@@ -7854,6 +7854,6 @@ window.NOTION_DATA = {
     "inBearbeitung": 9,
     "total": 352,
     "klkGesamt": 97,
-    "klkAbgegeben": 41
+    "klkAbgegeben": 42
   }
 };
