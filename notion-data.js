@@ -1,6 +1,6 @@
 // Automatisch generiert von GitHub Actions
 window.NOTION_DATA = {
-  "lastSync": "05.12.2026 14:57",
+  "lastSync": "06.12.2026 01:19",
   "anki": {
     "reviewedToday": 70,
     "dueNow": 5484,
@@ -3194,7 +3194,7 @@ window.NOTION_DATA = {
       "fach": "Zivilrecht",
       "typ": "Klausurenkurs",
       "bewertung": null,
-      "abgegeben": false,
+      "abgegeben": true,
       "url": "https://app.notion.com/p/UKK-1491-3e5539e733aa81ca92f3c570aeb6346e"
     },
     {
@@ -7854,6 +7854,6 @@ window.NOTION_DATA = {
     "inBearbeitung": 9,
     "total": 352,
     "klkGesamt": 97,
-    "klkAbgegeben": 42
+    "klkAbgegeben": 43
   }
 };
