@@ -1,9 +1,9 @@
-// Automatisch generiert von GitHub Actions
+// Automatisch generiert von sync-notion.py
 window.NOTION_DATA = {
-  "lastSync": "07.12.2026 01:34",
+  "lastSync": "07.12.2026 18:06",
   "anki": {
-    "reviewedToday": 70,
-    "dueNow": 5484,
+    "reviewedToday": 0,
+    "dueNow": 5617,
     "history": [
       {
         "date": "2025-09-29",
@@ -1391,37 +1391,49 @@ window.NOTION_DATA = {
       },
       {
         "date": "2026-11-30",
-        "count": 70
+        "count": 71
+      },
+      {
+        "date": "2026-12-01",
+        "count": 111
+      },
+      {
+        "date": "2026-12-02",
+        "count": 128
+      },
+      {
+        "date": "2026-12-06",
+        "count": 90
       }
     ],
-    "stand": "2026-11-30"
+    "stand": "2026-12-07"
   },
   "ankiFach": {
-    "stand": "30.11.2026 18:13",
+    "stand": "07.12.2026 18:06",
     "faecher": {
       "Zivilrecht": {
-        "total": 2299,
-        "neu": 7,
-        "lernen": 1104,
+        "total": 2336,
+        "neu": 0,
+        "lernen": 1147,
         "aufbau": 136,
-        "sitzt": 1052,
-        "faellig": 2043
+        "sitzt": 1053,
+        "faellig": 2122
       },
       "Öffentliches Recht": {
-        "total": 1042,
-        "neu": 0,
-        "lernen": 719,
-        "aufbau": 72,
-        "sitzt": 251,
-        "faellig": 931
+        "total": 1151,
+        "neu": 84,
+        "lernen": 743,
+        "aufbau": 74,
+        "sitzt": 250,
+        "faellig": 965
       },
       "Strafrecht": {
-        "total": 789,
-        "neu": 0,
+        "total": 791,
+        "neu": 2,
         "lernen": 678,
         "aufbau": 15,
         "sitzt": 96,
-        "faellig": 744
+        "faellig": 765
       }
     }
   },
@@ -1454,8 +1466,291 @@ window.NOTION_DATA = {
     ]
   },
   "ankiVerlauf": {
-    "stand": "30.11.2026 18:13",
+    "stand": "07.12.2026 18:06",
     "tage": [
+      {
+        "datum": "2026-12-06",
+        "karten": 77,
+        "neu": 77,
+        "angelegt": 0,
+        "gebiete": [
+          {
+            "fach": "Öffentliches Recht",
+            "gebiet": "8 Polizei- und SicherheitsR",
+            "n": 39
+          },
+          {
+            "fach": "Öffentliches Recht",
+            "gebiet": "3 Grundrechte",
+            "n": 19
+          },
+          {
+            "fach": "Öffentliches Recht",
+            "gebiet": "5 VerwaltungsR AT",
+            "n": 13
+          },
+          {
+            "fach": "Öffentliches Recht",
+            "gebiet": "2 Staatsrecht",
+            "n": 4
+          },
+          {
+            "fach": "Öffentliches Recht",
+            "gebiet": "6 KommunalR",
+            "n": 2
+          }
+        ],
+        "faelle": [
+          {
+            "name": "PolR · Fall 07",
+            "n": 23
+          },
+          {
+            "name": "VerfR · Fall 03",
+            "n": 20
+          },
+          {
+            "name": "PolR · Fall 08",
+            "n": 18
+          },
+          {
+            "name": "PolR · Fall 09",
+            "n": 16
+          }
+        ],
+        "faelleAngelegt": []
+      },
+      {
+        "datum": "2026-12-04",
+        "karten": 0,
+        "neu": 0,
+        "angelegt": 62,
+        "gebiete": [],
+        "faelle": [],
+        "faelleAngelegt": [
+          {
+            "name": "VerfR · Fall 03",
+            "n": 28
+          },
+          {
+            "name": "PolR · Fall 08",
+            "n": 18
+          },
+          {
+            "name": "PolR · Fall 09",
+            "n": 16
+          }
+        ]
+      },
+      {
+        "datum": "2026-12-02",
+        "karten": 97,
+        "neu": 56,
+        "angelegt": 61,
+        "gebiete": [
+          {
+            "fach": "Öffentliches Recht",
+            "gebiet": "8 Polizei- und SicherheitsR",
+            "n": 39
+          },
+          {
+            "fach": "Zivilrecht",
+            "gebiet": "6 ZPO I",
+            "n": 31
+          },
+          {
+            "fach": "Öffentliches Recht",
+            "gebiet": "6 KommunalR",
+            "n": 13
+          },
+          {
+            "fach": "Öffentliches Recht",
+            "gebiet": "5 VerwaltungsR AT",
+            "n": 7
+          },
+          {
+            "fach": "Zivilrecht",
+            "gebiet": "3 SachenR",
+            "n": 3
+          },
+          {
+            "fach": "Zivilrecht",
+            "gebiet": "1 BGB AT",
+            "n": 1
+          },
+          {
+            "fach": "Zivilrecht",
+            "gebiet": "2 SchuldR AT",
+            "n": 1
+          },
+          {
+            "fach": "Zivilrecht",
+            "gebiet": "2 SchuldR BT",
+            "n": 1
+          },
+          {
+            "fach": "Öffentliches Recht",
+            "gebiet": "1 EuropaR",
+            "n": 1
+          }
+        ],
+        "faelle": [
+          {
+            "name": "PolR · Fall 06",
+            "n": 25
+          },
+          {
+            "name": "ZPOI · Fall 10",
+            "n": 22
+          },
+          {
+            "name": "PolR · Fall 01",
+            "n": 17
+          },
+          {
+            "name": "ZPOI · Fall 08",
+            "n": 15
+          },
+          {
+            "name": "KommunalR · Fall 05",
+            "n": 11
+          },
+          {
+            "name": "UKK · 2309",
+            "n": 3
+          }
+        ],
+        "faelleAngelegt": [
+          {
+            "name": "PolR · Fall 07",
+            "n": 23
+          },
+          {
+            "name": "ZPOI · Fall 10",
+            "n": 22
+          },
+          {
+            "name": "ZPOI · Fall 08",
+            "n": 15
+          }
+        ]
+      },
+      {
+        "datum": "2026-12-01",
+        "karten": 95,
+        "neu": 13,
+        "angelegt": 25,
+        "gebiete": [
+          {
+            "fach": "Öffentliches Recht",
+            "gebiet": "8 Polizei- und SicherheitsR",
+            "n": 33
+          },
+          {
+            "fach": "Zivilrecht",
+            "gebiet": "3 SachenR",
+            "n": 18
+          },
+          {
+            "fach": "Öffentliches Recht",
+            "gebiet": "6 KommunalR",
+            "n": 10
+          },
+          {
+            "fach": "Zivilrecht",
+            "gebiet": "6 ZPO I",
+            "n": 9
+          },
+          {
+            "fach": "Strafrecht",
+            "gebiet": "StrafR BT",
+            "n": 8
+          },
+          {
+            "fach": "Zivilrecht",
+            "gebiet": "2 SchuldR BT",
+            "n": 7
+          },
+          {
+            "fach": "Öffentliches Recht",
+            "gebiet": "3 Grundrechte",
+            "n": 3
+          },
+          {
+            "fach": "Zivilrecht",
+            "gebiet": "1 BGB AT",
+            "n": 2
+          },
+          {
+            "fach": "Zivilrecht",
+            "gebiet": "7 ZPO II",
+            "n": 2
+          },
+          {
+            "fach": "Strafrecht",
+            "gebiet": "StPO",
+            "n": 1
+          },
+          {
+            "fach": "Zivilrecht",
+            "gebiet": "2 SchuldR AT",
+            "n": 1
+          },
+          {
+            "fach": "Öffentliches Recht",
+            "gebiet": "5 VerwaltungsR AT",
+            "n": 1
+          }
+        ],
+        "faelle": [
+          {
+            "name": "StGB · Fall 10",
+            "n": 13
+          },
+          {
+            "name": "PolR · Fall 05",
+            "n": 9
+          },
+          {
+            "name": "UKK · 2309",
+            "n": 8
+          },
+          {
+            "name": "ZPOI · Fall 01",
+            "n": 8
+          },
+          {
+            "name": "KommunalR · Fall 05",
+            "n": 8
+          },
+          {
+            "name": "KLK · 2160",
+            "n": 7
+          },
+          {
+            "name": "PolR · Fall 06",
+            "n": 6
+          },
+          {
+            "name": "SachenR · Fall 19",
+            "n": 4
+          },
+          {
+            "name": "PolR · Fall 04",
+            "n": 4
+          },
+          {
+            "name": "ÖR · 07",
+            "n": 3
+          }
+        ],
+        "faelleAngelegt": [
+          {
+            "name": "PolR · Fall 06",
+            "n": 25
+          }
+        ]
+      },
       {
         "datum": "2026-11-30",
         "karten": 60,
@@ -2494,385 +2789,6 @@ window.NOTION_DATA = {
           {
             "name": "SachenR · Fall 12",
             "n": 3
-          }
-        ]
-      },
-      {
-        "datum": "2026-11-16",
-        "karten": 102,
-        "neu": 43,
-        "angelegt": 34,
-        "gebiete": [
-          {
-            "fach": "Zivilrecht",
-            "gebiet": "2 SchuldR BT",
-            "n": 22
-          },
-          {
-            "fach": "Öffentliches Recht",
-            "gebiet": "6 KommunalR",
-            "n": 14
-          },
-          {
-            "fach": "Zivilrecht",
-            "gebiet": "3 SachenR",
-            "n": 13
-          },
-          {
-            "fach": "Zivilrecht",
-            "gebiet": "1 BGB AT",
-            "n": 11
-          },
-          {
-            "fach": "Zivilrecht",
-            "gebiet": "2 SchuldR AT",
-            "n": 9
-          },
-          {
-            "fach": "Strafrecht",
-            "gebiet": "StrafR BT",
-            "n": 7
-          },
-          {
-            "fach": "Zivilrecht",
-            "gebiet": "6 ZPO I",
-            "n": 7
-          },
-          {
-            "fach": "Öffentliches Recht",
-            "gebiet": "5 VerwaltungsR AT",
-            "n": 5
-          },
-          {
-            "fach": "Strafrecht",
-            "gebiet": "StPO",
-            "n": 3
-          },
-          {
-            "fach": "Strafrecht",
-            "gebiet": "StrafR AT",
-            "n": 3
-          },
-          {
-            "fach": "Öffentliches Recht",
-            "gebiet": "3 Grundrechte",
-            "n": 3
-          },
-          {
-            "fach": "Zivilrecht",
-            "gebiet": "5 Erbrecht",
-            "n": 2
-          },
-          {
-            "fach": "Öffentliches Recht",
-            "gebiet": "2 Staatsrecht",
-            "n": 2
-          },
-          {
-            "fach": "Öffentliches Recht",
-            "gebiet": "7 BauR",
-            "n": 1
-          }
-        ],
-        "faelle": [
-          {
-            "name": "ZR · 06",
-            "n": 17
-          },
-          {
-            "name": "UKK · 1488",
-            "n": 17
-          },
-          {
-            "name": "SachenR · Fall 10",
-            "n": 15
-          },
-          {
-            "name": "StrafR · 08",
-            "n": 13
-          },
-          {
-            "name": "ÖR · 07",
-            "n": 10
-          },
-          {
-            "name": "UKK · 1487",
-            "n": 7
-          },
-          {
-            "name": "KommunalR · Fall 07",
-            "n": 6
-          },
-          {
-            "name": "SachenR · Fall 06",
-            "n": 4
-          },
-          {
-            "name": "KommunalR · Fall 06",
-            "n": 4
-          },
-          {
-            "name": "KommunalR · Fall 09",
-            "n": 4
-          }
-        ],
-        "faelleAngelegt": [
-          {
-            "name": "UKK · 1488",
-            "n": 17
-          },
-          {
-            "name": "SachenR · Fall 10",
-            "n": 15
-          }
-        ]
-      },
-      {
-        "datum": "2026-11-15",
-        "karten": 43,
-        "neu": 26,
-        "angelegt": 35,
-        "gebiete": [
-          {
-            "fach": "Öffentliches Recht",
-            "gebiet": "6 KommunalR",
-            "n": 17
-          },
-          {
-            "fach": "Zivilrecht",
-            "gebiet": "1 BGB AT",
-            "n": 6
-          },
-          {
-            "fach": "Zivilrecht",
-            "gebiet": "6 ZPO I",
-            "n": 5
-          },
-          {
-            "fach": "Öffentliches Recht",
-            "gebiet": "5 VerwaltungsR AT",
-            "n": 4
-          },
-          {
-            "fach": "Zivilrecht",
-            "gebiet": "2 SchuldR BT",
-            "n": 3
-          },
-          {
-            "fach": "Zivilrecht",
-            "gebiet": "3 SachenR",
-            "n": 3
-          },
-          {
-            "fach": "Öffentliches Recht",
-            "gebiet": "3 Grundrechte",
-            "n": 3
-          },
-          {
-            "fach": "Öffentliches Recht",
-            "gebiet": "2 Staatsrecht",
-            "n": 2
-          }
-        ],
-        "faelle": [
-          {
-            "name": "ÖR · 07",
-            "n": 12
-          },
-          {
-            "name": "ZR · 06",
-            "n": 7
-          },
-          {
-            "name": "KommunalR · Fall 07",
-            "n": 6
-          },
-          {
-            "name": "BGBAT · Fall 05",
-            "n": 4
-          },
-          {
-            "name": "SachenR · Fall 06",
-            "n": 4
-          },
-          {
-            "name": "KommunalR · Fall 06",
-            "n": 4
-          },
-          {
-            "name": "KommunalR · Fall 09",
-            "n": 4
-          }
-        ],
-        "faelleAngelegt": [
-          {
-            "name": "ZR · 06",
-            "n": 16
-          },
-          {
-            "name": "KommunalR · Fall 07",
-            "n": 6
-          },
-          {
-            "name": "SachenR · Fall 06",
-            "n": 4
-          },
-          {
-            "name": "KommunalR · Fall 06",
-            "n": 4
-          },
-          {
-            "name": "KommunalR · Fall 09",
-            "n": 4
-          }
-        ]
-      },
-      {
-        "datum": "2026-11-14",
-        "karten": 100,
-        "neu": 50,
-        "angelegt": 16,
-        "gebiete": [
-          {
-            "fach": "Strafrecht",
-            "gebiet": "StrafR BT",
-            "n": 23
-          },
-          {
-            "fach": "Strafrecht",
-            "gebiet": "StrafR AT",
-            "n": 22
-          },
-          {
-            "fach": "Öffentliches Recht",
-            "gebiet": "5 VerwaltungsR AT",
-            "n": 13
-          },
-          {
-            "fach": "Zivilrecht",
-            "gebiet": "1 BGB AT",
-            "n": 10
-          },
-          {
-            "fach": "Zivilrecht",
-            "gebiet": "2 SchuldR BT",
-            "n": 6
-          },
-          {
-            "fach": "Öffentliches Recht",
-            "gebiet": "3 Grundrechte",
-            "n": 5
-          },
-          {
-            "fach": "Öffentliches Recht",
-            "gebiet": "6 KommunalR",
-            "n": 5
-          },
-          {
-            "fach": "Öffentliches Recht",
-            "gebiet": "7 BauR",
-            "n": 5
-          },
-          {
-            "fach": "Strafrecht",
-            "gebiet": "StPO",
-            "n": 4
-          },
-          {
-            "fach": "Zivilrecht",
-            "gebiet": "5 Erbrecht",
-            "n": 3
-          },
-          {
-            "fach": "Zivilrecht",
-            "gebiet": "6 ZPO I",
-            "n": 3
-          },
-          {
-            "fach": "Zivilrecht",
-            "gebiet": "2 SchuldR AT",
-            "n": 1
-          }
-        ],
-        "faelle": [
-          {
-            "name": "StrafR · 08",
-            "n": 20
-          },
-          {
-            "name": "ÖR · 07",
-            "n": 17
-          },
-          {
-            "name": "UKK · 1487",
-            "n": 14
-          },
-          {
-            "name": "StrafR · 05",
-            "n": 8
-          },
-          {
-            "name": "StGB · Fall 01",
-            "n": 7
-          },
-          {
-            "name": "VerwRAT · Fall 01",
-            "n": 6
-          },
-          {
-            "name": "StGB · Fall 03",
-            "n": 5
-          },
-          {
-            "name": "StGB · Fall 06",
-            "n": 4
-          },
-          {
-            "name": "BGBAT · Fall 05",
-            "n": 4
-          },
-          {
-            "name": "StGB · Fall 02",
-            "n": 3
-          }
-        ],
-        "faelleAngelegt": [
-          {
-            "name": "ÖR · 07",
-            "n": 16
-          }
-        ]
-      },
-      {
-        "datum": "2026-11-13",
-        "karten": 8,
-        "neu": 0,
-        "angelegt": 32,
-        "gebiete": [
-          {
-            "fach": "Strafrecht",
-            "gebiet": "StrafR AT",
-            "n": 8
-          }
-        ],
-        "faelle": [
-          {
-            "name": "StGB · Fall 02",
-            "n": 3
-          },
-          {
-            "name": "StGB · Fall 03",
-            "n": 3
-          }
-        ],
-        "faelleAngelegt": [
-          {
-            "name": "StrafR · 08",
-            "n": 20
-          },
-          {
-            "name": "UKK · 1487",
-            "n": 11
           }
         ]
       }
