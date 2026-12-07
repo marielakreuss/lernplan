@@ -1,6 +1,6 @@
-// Automatisch generiert von GitHub Actions
+// Automatisch generiert von sync-notion.py
 window.NOTION_DATA = {
-  "lastSync": "07.12.2026 17:59",
+  "lastSync": "07.12.2026 20:11",
   "anki": {
     "reviewedToday": 0,
     "dueNow": 5617,
@@ -1409,11 +1409,11 @@ window.NOTION_DATA = {
     "stand": "2026-12-07"
   },
   "ankiFach": {
-    "stand": "07.12.2026 18:06",
+    "stand": "07.12.2026 20:11",
     "faecher": {
       "Zivilrecht": {
-        "total": 2336,
-        "neu": 0,
+        "total": 2349,
+        "neu": 13,
         "lernen": 1147,
         "aufbau": 136,
         "sitzt": 1053,
@@ -1466,8 +1466,22 @@ window.NOTION_DATA = {
     ]
   },
   "ankiVerlauf": {
-    "stand": "07.12.2026 18:06",
+    "stand": "07.12.2026 20:11",
     "tage": [
+      {
+        "datum": "2026-12-07",
+        "karten": 0,
+        "neu": 0,
+        "angelegt": 13,
+        "gebiete": [],
+        "faelle": [],
+        "faelleAngelegt": [
+          {
+            "name": "ZPOI · Fall 13",
+            "n": 13
+          }
+        ]
+      },
       {
         "datum": "2026-12-06",
         "karten": 77,
