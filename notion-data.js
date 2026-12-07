@@ -1,9 +1,9 @@
-// Automatisch generiert von GitHub Actions
+// Automatisch generiert von sync-notion.py
 window.NOTION_DATA = {
-  "lastSync": "07.12.2026 20:40",
+  "lastSync": "07.12.2026 22:57",
   "anki": {
-    "reviewedToday": 0,
-    "dueNow": 5617,
+    "reviewedToday": 45,
+    "dueNow": 5611,
     "history": [
       {
         "date": "2025-09-29",
@@ -1404,33 +1404,37 @@ window.NOTION_DATA = {
       {
         "date": "2026-12-06",
         "count": 90
+      },
+      {
+        "date": "2026-12-07",
+        "count": 45
       }
     ],
     "stand": "2026-12-07"
   },
   "ankiFach": {
-    "stand": "07.12.2026 21:13",
+    "stand": "07.12.2026 22:57",
     "faecher": {
       "Zivilrecht": {
-        "total": 2365,
-        "neu": 29,
-        "lernen": 1147,
-        "aufbau": 136,
-        "sitzt": 1053,
-        "faellig": 2122
+        "total": 2375,
+        "neu": 16,
+        "lernen": 1169,
+        "aufbau": 134,
+        "sitzt": 1056,
+        "faellig": 2116
       },
       "Öffentliches Recht": {
         "total": 1151,
-        "neu": 84,
-        "lernen": 743,
+        "neu": 77,
+        "lernen": 750,
         "aufbau": 74,
         "sitzt": 250,
         "faellig": 965
       },
       "Strafrecht": {
         "total": 791,
-        "neu": 2,
-        "lernen": 678,
+        "neu": 0,
+        "lernen": 680,
         "aufbau": 15,
         "sitzt": 96,
         "faellig": 765
@@ -1466,19 +1470,67 @@ window.NOTION_DATA = {
     ]
   },
   "ankiVerlauf": {
-    "stand": "07.12.2026 21:13",
+    "stand": "07.12.2026 22:57",
     "tage": [
       {
         "datum": "2026-12-07",
-        "karten": 0,
-        "neu": 0,
-        "angelegt": 29,
-        "gebiete": [],
-        "faelle": [],
+        "karten": 39,
+        "neu": 32,
+        "angelegt": 39,
+        "gebiete": [
+          {
+            "fach": "Zivilrecht",
+            "gebiet": "6 ZPO I",
+            "n": 15
+          },
+          {
+            "fach": "Zivilrecht",
+            "gebiet": "3 SachenR",
+            "n": 11
+          },
+          {
+            "fach": "Öffentliches Recht",
+            "gebiet": "3 Grundrechte",
+            "n": 7
+          },
+          {
+            "fach": "Strafrecht",
+            "gebiet": "StrafR BT",
+            "n": 2
+          },
+          {
+            "fach": "Zivilrecht",
+            "gebiet": "2 SchuldR AT",
+            "n": 2
+          },
+          {
+            "fach": "Zivilrecht",
+            "gebiet": "2 SchuldR BT",
+            "n": 2
+          }
+        ],
+        "faelle": [
+          {
+            "name": "ZPOI · Fall 13",
+            "n": 23
+          },
+          {
+            "name": "VerfR · Fall 03",
+            "n": 8
+          },
+          {
+            "name": "ZR · 06",
+            "n": 4
+          }
+        ],
         "faelleAngelegt": [
           {
             "name": "ZPOI · Fall 13",
             "n": 29
+          },
+          {
+            "name": "ZPOI · Fall 14",
+            "n": 10
           }
         ]
       },
