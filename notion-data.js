@@ -1,6 +1,6 @@
-// Automatisch generiert von sync-notion.py
+// Automatisch generiert von GitHub Actions
 window.NOTION_DATA = {
-  "lastSync": "07.12.2026 18:06",
+  "lastSync": "07.12.2026 17:59",
   "anki": {
     "reviewedToday": 0,
     "dueNow": 5617,
@@ -4315,8 +4315,8 @@ window.NOTION_DATA = {
     {
       "title": "Strafrecht AT Fall14",
       "status": "Nicht nachbereitet",
-      "woche": null,
-      "datum": null,
+      "woche": 63,
+      "datum": "2026-12-08",
       "rechtsgebiet": [
         "Strafrecht AT",
         "StrafR"
@@ -4330,8 +4330,8 @@ window.NOTION_DATA = {
     {
       "title": "Strafrecht AT Fall13",
       "status": "Nicht nachbereitet",
-      "woche": 62,
-      "datum": "2026-12-02",
+      "woche": 63,
+      "datum": "2026-12-08",
       "rechtsgebiet": [
         "Strafrecht AT",
         "StrafR"
@@ -4931,8 +4931,8 @@ window.NOTION_DATA = {
     {
       "title": "SchuldR AT Fall09",
       "status": "Nicht nachbereitet",
-      "woche": 37,
-      "datum": "2026-06-09",
+      "woche": 63,
+      "datum": "2026-12-09",
       "rechtsgebiet": [
         "SchuldR AT"
       ],
@@ -4959,8 +4959,8 @@ window.NOTION_DATA = {
     {
       "title": "SchuldR AT Fall07",
       "status": "Nicht nachbereitet",
-      "woche": null,
-      "datum": null,
+      "woche": 63,
+      "datum": "2026-12-09",
       "rechtsgebiet": [
         "SchuldR AT"
       ],
@@ -4987,8 +4987,8 @@ window.NOTION_DATA = {
     {
       "title": "SchuldR AT Fall05",
       "status": "Nicht nachbereitet",
-      "woche": null,
-      "datum": null,
+      "woche": 63,
+      "datum": "2026-12-09",
       "rechtsgebiet": [
         "SchuldR AT"
       ],
@@ -6432,8 +6432,8 @@ window.NOTION_DATA = {
     {
       "title": "ZPO I Fall14",
       "status": "Nicht nachbereitet",
-      "woche": null,
-      "datum": null,
+      "woche": 63,
+      "datum": "2026-12-07",
       "rechtsgebiet": [
         "ZPO I"
       ],
@@ -6446,8 +6446,8 @@ window.NOTION_DATA = {
     {
       "title": "ZPO I Fall13",
       "status": "Nicht nachbereitet",
-      "woche": null,
-      "datum": null,
+      "woche": 63,
+      "datum": "2026-12-07",
       "rechtsgebiet": [
         "ZPO I"
       ],
