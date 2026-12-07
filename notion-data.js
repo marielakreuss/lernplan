@@ -1,6 +1,6 @@
-// Automatisch generiert von sync-notion.py
+// Automatisch generiert von GitHub Actions
 window.NOTION_DATA = {
-  "lastSync": "07.12.2026 21:13",
+  "lastSync": "07.12.2026 20:40",
   "anki": {
     "reviewedToday": 0,
     "dueNow": 5617,
@@ -2810,7 +2810,7 @@ window.NOTION_DATA = {
   },
   "rhythmCheck": {
     "currentWeek": 63,
-    "nachbereitet": 189
+    "nachbereitet": 190
   },
   "cases": [
     {
@@ -6445,7 +6445,7 @@ window.NOTION_DATA = {
     },
     {
       "title": "ZPO I Fall14",
-      "status": "Nicht nachbereitet",
+      "status": "Nachbereitet",
       "woche": 63,
       "datum": "2026-12-07",
       "rechtsgebiet": [
@@ -6963,8 +6963,8 @@ window.NOTION_DATA = {
     {
       "title": "VerfassungsR Fall07 (Vertiefungsfall)",
       "status": "Nicht nachbereitet",
-      "woche": null,
-      "datum": null,
+      "woche": 63,
+      "datum": "2026-12-11",
       "rechtsgebiet": [
         "VerfassungsR"
       ],
@@ -6977,8 +6977,8 @@ window.NOTION_DATA = {
     {
       "title": "VerfassungsR Fall06 (Vertiefungsfall)",
       "status": "Nicht nachbereitet",
-      "woche": 10,
-      "datum": "2025-12-02",
+      "woche": 63,
+      "datum": "2026-12-11",
       "rechtsgebiet": [
         "VerfassungsR"
       ],
@@ -6991,8 +6991,8 @@ window.NOTION_DATA = {
     {
       "title": "VerfassungsR Fall05",
       "status": "In Bearbeitung",
-      "woche": null,
-      "datum": null,
+      "woche": 63,
+      "datum": "2026-12-11",
       "rechtsgebiet": [
         "VerfassungsR"
       ],
@@ -7780,7 +7780,7 @@ window.NOTION_DATA = {
     }
   ],
   "stats": {
-    "nachbereitet": 198,
+    "nachbereitet": 199,
     "inBearbeitung": 9,
     "total": 352,
     "klkGesamt": 97,
