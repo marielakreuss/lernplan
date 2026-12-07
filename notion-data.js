@@ -1,6 +1,6 @@
 // Automatisch generiert von sync-notion.py
 window.NOTION_DATA = {
-  "lastSync": "07.12.2026 20:11",
+  "lastSync": "07.12.2026 21:13",
   "anki": {
     "reviewedToday": 0,
     "dueNow": 5617,
@@ -1409,11 +1409,11 @@ window.NOTION_DATA = {
     "stand": "2026-12-07"
   },
   "ankiFach": {
-    "stand": "07.12.2026 20:11",
+    "stand": "07.12.2026 21:13",
     "faecher": {
       "Zivilrecht": {
-        "total": 2349,
-        "neu": 13,
+        "total": 2365,
+        "neu": 29,
         "lernen": 1147,
         "aufbau": 136,
         "sitzt": 1053,
@@ -1466,19 +1466,19 @@ window.NOTION_DATA = {
     ]
   },
   "ankiVerlauf": {
-    "stand": "07.12.2026 20:11",
+    "stand": "07.12.2026 21:13",
     "tage": [
       {
         "datum": "2026-12-07",
         "karten": 0,
         "neu": 0,
-        "angelegt": 13,
+        "angelegt": 29,
         "gebiete": [],
         "faelle": [],
         "faelleAngelegt": [
           {
             "name": "ZPOI · Fall 13",
-            "n": 13
+            "n": 29
           }
         ]
       },
@@ -2810,7 +2810,7 @@ window.NOTION_DATA = {
   },
   "rhythmCheck": {
     "currentWeek": 63,
-    "nachbereitet": 188
+    "nachbereitet": 189
   },
   "cases": [
     {
@@ -6459,7 +6459,7 @@ window.NOTION_DATA = {
     },
     {
       "title": "ZPO I Fall13",
-      "status": "Nicht nachbereitet",
+      "status": "Nachbereitet",
       "woche": 63,
       "datum": "2026-12-07",
       "rechtsgebiet": [
@@ -7780,7 +7780,7 @@ window.NOTION_DATA = {
     }
   ],
   "stats": {
-    "nachbereitet": 197,
+    "nachbereitet": 198,
     "inBearbeitung": 9,
     "total": 352,
     "klkGesamt": 97,
