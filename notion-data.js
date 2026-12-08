@@ -1,6 +1,6 @@
 // Automatisch generiert von sync-notion.py
 window.NOTION_DATA = {
-  "lastSync": "08.12.2026 16:20",
+  "lastSync": "08.12.2026 17:22",
   "anki": {
     "reviewedToday": 0,
     "dueNow": 5658,
@@ -1413,7 +1413,7 @@ window.NOTION_DATA = {
     "stand": "2026-12-08"
   },
   "ankiFach": {
-    "stand": "08.12.2026 16:20",
+    "stand": "08.12.2026 17:22",
     "faecher": {
       "Zivilrecht": {
         "total": 2375,
@@ -1432,8 +1432,8 @@ window.NOTION_DATA = {
         "faellig": 973
       },
       "Strafrecht": {
-        "total": 791,
-        "neu": 0,
+        "total": 794,
+        "neu": 3,
         "lernen": 680,
         "aufbau": 15,
         "sitzt": 96,
@@ -1470,8 +1470,22 @@ window.NOTION_DATA = {
     ]
   },
   "ankiVerlauf": {
-    "stand": "08.12.2026 16:20",
+    "stand": "08.12.2026 17:22",
     "tage": [
+      {
+        "datum": "2026-12-08",
+        "karten": 0,
+        "neu": 0,
+        "angelegt": 3,
+        "gebiete": [],
+        "faelle": [],
+        "faelleAngelegt": [
+          {
+            "name": "StGB · Fall 13",
+            "n": 3
+          }
+        ]
+      },
       {
         "datum": "2026-12-07",
         "karten": 67,
