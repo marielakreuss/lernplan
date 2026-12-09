@@ -1,9 +1,9 @@
-// Automatisch generiert von GitHub Actions
+// Automatisch generiert von sync-notion.py
 window.NOTION_DATA = {
-  "lastSync": "09.12.2026 04:24",
+  "lastSync": "09.12.2026 10:00",
   "anki": {
     "reviewedToday": 0,
-    "dueNow": 5658,
+    "dueNow": 5661,
     "history": [
       {
         "date": "2025-09-29",
@@ -1410,10 +1410,10 @@ window.NOTION_DATA = {
         "count": 82
       }
     ],
-    "stand": "2026-12-08"
+    "stand": "2026-12-09"
   },
   "ankiFach": {
-    "stand": "08.12.2026 17:22",
+    "stand": "09.12.2026 10:00",
     "faecher": {
       "Zivilrecht": {
         "total": 2375,
@@ -1421,7 +1421,7 @@ window.NOTION_DATA = {
         "lernen": 1185,
         "aufbau": 134,
         "sitzt": 1056,
-        "faellig": 2152
+        "faellig": 2155
       },
       "Öffentliches Recht": {
         "total": 1151,
@@ -1432,8 +1432,8 @@ window.NOTION_DATA = {
         "faellig": 973
       },
       "Strafrecht": {
-        "total": 794,
-        "neu": 3,
+        "total": 802,
+        "neu": 11,
         "lernen": 680,
         "aufbau": 15,
         "sitzt": 96,
@@ -1470,19 +1470,19 @@ window.NOTION_DATA = {
     ]
   },
   "ankiVerlauf": {
-    "stand": "08.12.2026 17:22",
+    "stand": "09.12.2026 10:00",
     "tage": [
       {
         "datum": "2026-12-08",
         "karten": 0,
         "neu": 0,
-        "angelegt": 3,
+        "angelegt": 10,
         "gebiete": [],
         "faelle": [],
         "faelleAngelegt": [
           {
             "name": "StGB · Fall 13",
-            "n": 3
+            "n": 10
           }
         ]
       },
@@ -2683,111 +2683,6 @@ window.NOTION_DATA = {
           {
             "name": "PolR · Fall 02",
             "n": 15
-          }
-        ]
-      },
-      {
-        "datum": "2026-11-18",
-        "karten": 113,
-        "neu": 29,
-        "angelegt": 69,
-        "gebiete": [
-          {
-            "fach": "Strafrecht",
-            "gebiet": "StrafR BT",
-            "n": 32
-          },
-          {
-            "fach": "Zivilrecht",
-            "gebiet": "3 SachenR",
-            "n": 28
-          },
-          {
-            "fach": "Zivilrecht",
-            "gebiet": "2 SchuldR BT",
-            "n": 15
-          },
-          {
-            "fach": "Zivilrecht",
-            "gebiet": "1 BGB AT",
-            "n": 13
-          },
-          {
-            "fach": "Zivilrecht",
-            "gebiet": "7 ZPO II",
-            "n": 12
-          },
-          {
-            "fach": "Zivilrecht",
-            "gebiet": "6 ZPO I",
-            "n": 10
-          },
-          {
-            "fach": "Strafrecht",
-            "gebiet": "StrafR AT",
-            "n": 1
-          },
-          {
-            "fach": "Zivilrecht",
-            "gebiet": "2 SchuldR AT",
-            "n": 1
-          },
-          {
-            "fach": "Zivilrecht",
-            "gebiet": "4 Familienrecht",
-            "n": 1
-          }
-        ],
-        "faelle": [
-          {
-            "name": "StGB · Fall 10",
-            "n": 27
-          },
-          {
-            "name": "UKK · 1485",
-            "n": 21
-          },
-          {
-            "name": "ZPOII · Fall 4",
-            "n": 12
-          },
-          {
-            "name": "StGB · Fall 11",
-            "n": 8
-          },
-          {
-            "name": "ZR · 06",
-            "n": 6
-          },
-          {
-            "name": "StGB · Fall 12",
-            "n": 4
-          },
-          {
-            "name": "BGBAT · Fall 14",
-            "n": 4
-          },
-          {
-            "name": "UKK · 1487",
-            "n": 3
-          },
-          {
-            "name": "SachenR · Fall 12",
-            "n": 3
-          }
-        ],
-        "faelleAngelegt": [
-          {
-            "name": "StGB · Fall 10",
-            "n": 37
-          },
-          {
-            "name": "StrafR · 05",
-            "n": 23
-          },
-          {
-            "name": "SachenR · Fall 10",
-            "n": 7
           }
         ]
       }
