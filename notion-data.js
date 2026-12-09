@@ -1,6 +1,6 @@
 // Automatisch generiert von GitHub Actions
 window.NOTION_DATA = {
-  "lastSync": "09.12.2026 16:09",
+  "lastSync": "09.12.2026 16:21",
   "anki": {
     "reviewedToday": 0,
     "dueNow": 5661,
@@ -4235,8 +4235,8 @@ window.NOTION_DATA = {
     {
       "title": "Strafrecht AT Fall14",
       "status": "Nicht nachbereitet",
-      "woche": 63,
-      "datum": "2026-12-08",
+      "woche": 64,
+      "datum": "2026-12-15",
       "rechtsgebiet": [
         "Strafrecht AT",
         "StrafR"
@@ -6841,8 +6841,8 @@ window.NOTION_DATA = {
     {
       "title": "VerfassungsR Fall09 (Vertiefungsfall)",
       "status": "Nicht nachbereitet",
-      "woche": null,
-      "datum": null,
+      "woche": 63,
+      "datum": "2026-12-11",
       "rechtsgebiet": [
         "VerfassungsR"
       ],
