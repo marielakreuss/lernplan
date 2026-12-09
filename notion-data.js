@@ -1,6 +1,6 @@
-// Automatisch generiert von sync-notion.py
+// Automatisch generiert von GitHub Actions
 window.NOTION_DATA = {
-  "lastSync": "09.12.2026 11:06",
+  "lastSync": "09.12.2026 11:07",
   "anki": {
     "reviewedToday": 0,
     "dueNow": 5661,
@@ -2704,7 +2704,7 @@ window.NOTION_DATA = {
   },
   "rhythmCheck": {
     "currentWeek": 63,
-    "nachbereitet": 191
+    "nachbereitet": 193
   },
   "cases": [
     {
@@ -4866,7 +4866,7 @@ window.NOTION_DATA = {
     },
     {
       "title": "SchuldR AT Fall07",
-      "status": "Nicht nachbereitet",
+      "status": "Nachbereitet",
       "woche": 63,
       "datum": "2026-12-09",
       "rechtsgebiet": [
@@ -4894,7 +4894,7 @@ window.NOTION_DATA = {
     },
     {
       "title": "SchuldR AT Fall05",
-      "status": "Nicht nachbereitet",
+      "status": "Nachbereitet",
       "woche": 63,
       "datum": "2026-12-09",
       "rechtsgebiet": [
@@ -7674,7 +7674,7 @@ window.NOTION_DATA = {
     }
   ],
   "stats": {
-    "nachbereitet": 200,
+    "nachbereitet": 202,
     "inBearbeitung": 9,
     "total": 352,
     "klkGesamt": 97,
