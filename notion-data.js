@@ -1,8 +1,8 @@
-// Automatisch generiert von GitHub Actions
+// Automatisch generiert von sync-notion.py
 window.NOTION_DATA = {
-  "lastSync": "09.12.2026 16:21",
+  "lastSync": "09.12.2026 18:05",
   "anki": {
-    "reviewedToday": 0,
+    "reviewedToday": 25,
     "dueNow": 5661,
     "history": [
       {
@@ -1408,16 +1408,20 @@ window.NOTION_DATA = {
       {
         "date": "2026-12-07",
         "count": 82
+      },
+      {
+        "date": "2026-12-09",
+        "count": 25
       }
     ],
     "stand": "2026-12-09"
   },
   "ankiFach": {
-    "stand": "09.12.2026 17:02",
+    "stand": "09.12.2026 18:05",
     "faecher": {
       "Zivilrecht": {
-        "total": 2435,
-        "neu": 60,
+        "total": 2436,
+        "neu": 61,
         "lernen": 1185,
         "aufbau": 134,
         "sitzt": 1056,
@@ -1433,8 +1437,8 @@ window.NOTION_DATA = {
       },
       "Strafrecht": {
         "total": 802,
-        "neu": 11,
-        "lernen": 680,
+        "neu": 1,
+        "lernen": 690,
         "aufbau": 15,
         "sitzt": 96,
         "faellig": 768
@@ -1470,15 +1474,26 @@ window.NOTION_DATA = {
     ]
   },
   "ankiVerlauf": {
-    "stand": "09.12.2026 17:02",
+    "stand": "09.12.2026 18:05",
     "tage": [
       {
         "datum": "2026-12-09",
-        "karten": 0,
-        "neu": 0,
-        "angelegt": 60,
-        "gebiete": [],
-        "faelle": [],
+        "karten": 10,
+        "neu": 10,
+        "angelegt": 61,
+        "gebiete": [
+          {
+            "fach": "Strafrecht",
+            "gebiet": "StrafR BT",
+            "n": 10
+          }
+        ],
+        "faelle": [
+          {
+            "name": "StGB · Fall 13",
+            "n": 10
+          }
+        ],
         "faelleAngelegt": [
           {
             "name": "SchuldRAT · Fall 09",
@@ -1494,7 +1509,7 @@ window.NOTION_DATA = {
           },
           {
             "name": "SchuldRAT · Fall 10",
-            "n": 10
+            "n": 11
           }
         ]
       },
