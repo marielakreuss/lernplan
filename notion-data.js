@@ -1,9 +1,9 @@
 // Automatisch generiert von sync-notion.py
 window.NOTION_DATA = {
-  "lastSync": "10.12.2026 11:45",
+  "lastSync": "10.12.2026 14:11",
   "anki": {
-    "reviewedToday": 66,
-    "dueNow": 5683,
+    "reviewedToday": 89,
+    "dueNow": 5674,
     "history": [
       {
         "date": "2025-09-29",
@@ -1415,25 +1415,25 @@ window.NOTION_DATA = {
       },
       {
         "date": "2026-12-10",
-        "count": 66
+        "count": 89
       }
     ],
     "stand": "2026-12-10"
   },
   "ankiFach": {
-    "stand": "10.12.2026 11:45",
+    "stand": "10.12.2026 14:11",
     "faecher": {
       "Zivilrecht": {
         "total": 2436,
-        "neu": 1,
-        "lernen": 1245,
+        "neu": 0,
+        "lernen": 1246,
         "aufbau": 134,
         "sitzt": 1056,
-        "faellig": 2163
+        "faellig": 2155
       },
       "Öffentliches Recht": {
-        "total": 1151,
-        "neu": 77,
+        "total": 1155,
+        "neu": 81,
         "lernen": 750,
         "aufbau": 74,
         "sitzt": 250,
@@ -1478,18 +1478,18 @@ window.NOTION_DATA = {
     ]
   },
   "ankiVerlauf": {
-    "stand": "10.12.2026 11:45",
+    "stand": "10.12.2026 14:11",
     "tage": [
       {
         "datum": "2026-12-10",
-        "karten": 61,
-        "neu": 39,
-        "angelegt": 0,
+        "karten": 62,
+        "neu": 40,
+        "angelegt": 4,
         "gebiete": [
           {
             "fach": "Zivilrecht",
             "gebiet": "2 SchuldR AT",
-            "n": 33
+            "n": 34
           },
           {
             "fach": "Zivilrecht",
@@ -1522,10 +1522,15 @@ window.NOTION_DATA = {
           },
           {
             "name": "SchuldRAT · Fall 10",
-            "n": 10
+            "n": 11
           }
         ],
-        "faelleAngelegt": []
+        "faelleAngelegt": [
+          {
+            "name": "VerfR · Fall 05",
+            "n": 4
+          }
+        ]
       },
       {
         "datum": "2026-12-09",
@@ -2949,7 +2954,7 @@ window.NOTION_DATA = {
       "title": "KW 16 - Datenschutz im Landtag",
       "status": "Nicht nachbereitet",
       "woche": 63,
-      "datum": "2026-12-10",
+      "datum": "2026-12-11",
       "rechtsgebiet": [],
       "fach": "Öffentliches Recht",
       "typ": "Klausurenkurs",
@@ -6945,7 +6950,7 @@ window.NOTION_DATA = {
       "title": "VerfassungsR Fall09 (Vertiefungsfall)",
       "status": "Nicht nachbereitet",
       "woche": 63,
-      "datum": "2026-12-11",
+      "datum": "2026-12-10",
       "rechtsgebiet": [
         "VerfassungsR"
       ],
@@ -6973,7 +6978,7 @@ window.NOTION_DATA = {
       "title": "VerfassungsR Fall07 (Vertiefungsfall)",
       "status": "Nicht nachbereitet",
       "woche": 63,
-      "datum": "2026-12-11",
+      "datum": "2026-12-10",
       "rechtsgebiet": [
         "VerfassungsR"
       ],
@@ -6987,7 +6992,7 @@ window.NOTION_DATA = {
       "title": "VerfassungsR Fall06 (Vertiefungsfall)",
       "status": "Nicht nachbereitet",
       "woche": 63,
-      "datum": "2026-12-11",
+      "datum": "2026-12-10",
       "rechtsgebiet": [
         "VerfassungsR"
       ],
@@ -7001,7 +7006,7 @@ window.NOTION_DATA = {
       "title": "VerfassungsR Fall05",
       "status": "In Bearbeitung",
       "woche": 63,
-      "datum": "2026-12-11",
+      "datum": "2026-12-10",
       "rechtsgebiet": [
         "VerfassungsR"
       ],
