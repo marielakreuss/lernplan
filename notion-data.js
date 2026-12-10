@@ -1,9 +1,9 @@
 // Automatisch generiert von sync-notion.py
 window.NOTION_DATA = {
-  "lastSync": "10.12.2026 14:11",
+  "lastSync": "10.12.2026 15:14",
   "anki": {
     "reviewedToday": 89,
-    "dueNow": 5674,
+    "dueNow": 5682,
     "history": [
       {
         "date": "2025-09-29",
@@ -1421,7 +1421,7 @@ window.NOTION_DATA = {
     "stand": "2026-12-10"
   },
   "ankiFach": {
-    "stand": "10.12.2026 14:11",
+    "stand": "10.12.2026 15:14",
     "faecher": {
       "Zivilrecht": {
         "total": 2436,
@@ -1429,11 +1429,11 @@ window.NOTION_DATA = {
         "lernen": 1246,
         "aufbau": 134,
         "sitzt": 1056,
-        "faellig": 2155
+        "faellig": 2163
       },
       "Öffentliches Recht": {
-        "total": 1155,
-        "neu": 81,
+        "total": 1175,
+        "neu": 101,
         "lernen": 750,
         "aufbau": 74,
         "sitzt": 250,
@@ -1478,13 +1478,13 @@ window.NOTION_DATA = {
     ]
   },
   "ankiVerlauf": {
-    "stand": "10.12.2026 14:11",
+    "stand": "10.12.2026 15:14",
     "tage": [
       {
         "datum": "2026-12-10",
         "karten": 62,
         "neu": 40,
-        "angelegt": 4,
+        "angelegt": 24,
         "gebiete": [
           {
             "fach": "Zivilrecht",
@@ -1528,7 +1528,7 @@ window.NOTION_DATA = {
         "faelleAngelegt": [
           {
             "name": "VerfR · Fall 05",
-            "n": 4
+            "n": 24
           }
         ]
       },
