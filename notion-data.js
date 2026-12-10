@@ -1,6 +1,6 @@
-// Automatisch generiert von sync-notion.py
+// Automatisch generiert von GitHub Actions
 window.NOTION_DATA = {
-  "lastSync": "10.12.2026 18:30",
+  "lastSync": "10.12.2026 21:41",
   "anki": {
     "reviewedToday": 89,
     "dueNow": 5682,
@@ -2832,7 +2832,7 @@ window.NOTION_DATA = {
   },
   "rhythmCheck": {
     "currentWeek": 63,
-    "nachbereitet": 197
+    "nachbereitet": 198
   },
   "cases": [
     {
@@ -6984,7 +6984,7 @@ window.NOTION_DATA = {
     },
     {
       "title": "VerfassungsR Fall07 (Vertiefungsfall)",
-      "status": "Nicht nachbereitet",
+      "status": "Nachbereitet",
       "woche": 63,
       "datum": "2026-12-10",
       "rechtsgebiet": [
@@ -7802,7 +7802,7 @@ window.NOTION_DATA = {
     }
   ],
   "stats": {
-    "nachbereitet": 206,
+    "nachbereitet": 207,
     "inBearbeitung": 8,
     "total": 352,
     "klkGesamt": 97,
