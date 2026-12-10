@@ -1,6 +1,6 @@
 // Automatisch generiert von sync-notion.py
 window.NOTION_DATA = {
-  "lastSync": "10.12.2026 16:16",
+  "lastSync": "10.12.2026 18:30",
   "anki": {
     "reviewedToday": 89,
     "dueNow": 5682,
@@ -1421,7 +1421,7 @@ window.NOTION_DATA = {
     "stand": "2026-12-10"
   },
   "ankiFach": {
-    "stand": "10.12.2026 16:16",
+    "stand": "10.12.2026 18:30",
     "faecher": {
       "Zivilrecht": {
         "total": 2436,
@@ -1432,8 +1432,8 @@ window.NOTION_DATA = {
         "faellig": 2163
       },
       "Öffentliches Recht": {
-        "total": 1195,
-        "neu": 121,
+        "total": 1221,
+        "neu": 147,
         "lernen": 750,
         "aufbau": 74,
         "sitzt": 250,
@@ -1478,13 +1478,13 @@ window.NOTION_DATA = {
     ]
   },
   "ankiVerlauf": {
-    "stand": "10.12.2026 16:16",
+    "stand": "10.12.2026 18:30",
     "tage": [
       {
         "datum": "2026-12-10",
         "karten": 62,
         "neu": 40,
-        "angelegt": 44,
+        "angelegt": 70,
         "gebiete": [
           {
             "fach": "Zivilrecht",
@@ -1532,7 +1532,11 @@ window.NOTION_DATA = {
           },
           {
             "name": "VerfR · Fall 06",
-            "n": 20
+            "n": 24
+          },
+          {
+            "name": "VerfR · Fall 07",
+            "n": 22
           }
         ]
       },
@@ -2828,7 +2832,7 @@ window.NOTION_DATA = {
   },
   "rhythmCheck": {
     "currentWeek": 63,
-    "nachbereitet": 196
+    "nachbereitet": 197
   },
   "cases": [
     {
@@ -6994,7 +6998,7 @@ window.NOTION_DATA = {
     },
     {
       "title": "VerfassungsR Fall06 (Vertiefungsfall)",
-      "status": "Nicht nachbereitet",
+      "status": "Nachbereitet",
       "woche": 63,
       "datum": "2026-12-10",
       "rechtsgebiet": [
@@ -7798,7 +7802,7 @@ window.NOTION_DATA = {
     }
   ],
   "stats": {
-    "nachbereitet": 205,
+    "nachbereitet": 206,
     "inBearbeitung": 8,
     "total": 352,
     "klkGesamt": 97,
