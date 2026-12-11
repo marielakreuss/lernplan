@@ -1,6 +1,6 @@
-// Automatisch generiert von sync-notion.py
+// Automatisch generiert von GitHub Actions
 window.NOTION_DATA = {
-  "lastSync": "11.12.2026 11:46",
+  "lastSync": "11.12.2026 22:42",
   "anki": {
     "reviewedToday": 0,
     "dueNow": 5726,
@@ -2964,8 +2964,8 @@ window.NOTION_DATA = {
     {
       "title": "Konrad 7: Großdorf",
       "status": "Nicht nachbereitet",
-      "woche": 60,
-      "datum": "2026-11-21",
+      "woche": 64,
+      "datum": "2026-12-18",
       "rechtsgebiet": [
         "VerwaltungsR AT",
         "BauR"
