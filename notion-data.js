@@ -1,9 +1,9 @@
-// Automatisch generiert von GitHub Actions
+// Automatisch generiert von sync-notion.py
 window.NOTION_DATA = {
-  "lastSync": "10.12.2026 21:41",
+  "lastSync": "11.12.2026 07:46",
   "anki": {
-    "reviewedToday": 89,
-    "dueNow": 5682,
+    "reviewedToday": 0,
+    "dueNow": 5726,
     "history": [
       {
         "date": "2025-09-29",
@@ -1418,10 +1418,10 @@ window.NOTION_DATA = {
         "count": 89
       }
     ],
-    "stand": "2026-12-10"
+    "stand": "2026-12-11"
   },
   "ankiFach": {
-    "stand": "10.12.2026 18:30",
+    "stand": "11.12.2026 07:39",
     "faecher": {
       "Zivilrecht": {
         "total": 2436,
@@ -1429,7 +1429,7 @@ window.NOTION_DATA = {
         "lernen": 1246,
         "aufbau": 134,
         "sitzt": 1056,
-        "faellig": 2163
+        "faellig": 2204
       },
       "Öffentliches Recht": {
         "total": 1221,
@@ -1437,7 +1437,7 @@ window.NOTION_DATA = {
         "lernen": 750,
         "aufbau": 74,
         "sitzt": 250,
-        "faellig": 976
+        "faellig": 978
       },
       "Strafrecht": {
         "total": 802,
@@ -1445,7 +1445,7 @@ window.NOTION_DATA = {
         "lernen": 691,
         "aufbau": 15,
         "sitzt": 96,
-        "faellig": 778
+        "faellig": 779
       }
     }
   },
@@ -1478,7 +1478,7 @@ window.NOTION_DATA = {
     ]
   },
   "ankiVerlauf": {
-    "stand": "10.12.2026 18:30",
+    "stand": "11.12.2026 07:46",
     "tage": [
       {
         "datum": "2026-12-10",
@@ -2773,58 +2773,6 @@ window.NOTION_DATA = {
           {
             "name": "PolR · Fall 02",
             "n": 6
-          }
-        ]
-      },
-      {
-        "datum": "2026-11-20",
-        "karten": 57,
-        "neu": 39,
-        "angelegt": 41,
-        "gebiete": [
-          {
-            "fach": "Strafrecht",
-            "gebiet": "StrafR BT",
-            "n": 31
-          },
-          {
-            "fach": "Zivilrecht",
-            "gebiet": "3 SachenR",
-            "n": 13
-          },
-          {
-            "fach": "Strafrecht",
-            "gebiet": "StrafR AT",
-            "n": 12
-          },
-          {
-            "fach": "Strafrecht",
-            "gebiet": "StPO",
-            "n": 1
-          }
-        ],
-        "faelle": [
-          {
-            "name": "StGB · Fall 10",
-            "n": 27
-          },
-          {
-            "name": "StrafR · 05",
-            "n": 21
-          },
-          {
-            "name": "SachenR · Fall 10",
-            "n": 7
-          }
-        ],
-        "faelleAngelegt": [
-          {
-            "name": "UKK · 2309",
-            "n": 26
-          },
-          {
-            "name": "PolR · Fall 02",
-            "n": 15
           }
         ]
       }
