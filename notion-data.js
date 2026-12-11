@@ -1,6 +1,6 @@
-// Automatisch generiert von GitHub Actions
+// Automatisch generiert von sync-notion.py
 window.NOTION_DATA = {
-  "lastSync": "11.12.2026 09:54",
+  "lastSync": "11.12.2026 11:46",
   "anki": {
     "reviewedToday": 0,
     "dueNow": 5726,
@@ -1421,7 +1421,7 @@ window.NOTION_DATA = {
     "stand": "2026-12-11"
   },
   "ankiFach": {
-    "stand": "11.12.2026 07:39",
+    "stand": "11.12.2026 11:46",
     "faecher": {
       "Zivilrecht": {
         "total": 2436,
@@ -1478,7 +1478,7 @@ window.NOTION_DATA = {
     ]
   },
   "ankiVerlauf": {
-    "stand": "11.12.2026 07:46",
+    "stand": "11.12.2026 11:46",
     "tage": [
       {
         "datum": "2026-12-10",
@@ -6905,8 +6905,8 @@ window.NOTION_DATA = {
     {
       "title": "VerfassungsR Fall09 (Vertiefungsfall)",
       "status": "Nicht nachbereitet",
-      "woche": 63,
-      "datum": "2026-12-10",
+      "woche": null,
+      "datum": null,
       "rechtsgebiet": [
         "VerfassungsR"
       ],
