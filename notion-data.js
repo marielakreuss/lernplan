@@ -1,9 +1,9 @@
 // Automatisch generiert von sync-notion.py
 window.NOTION_DATA = {
-  "lastSync": "12.12.2026 19:32",
+  "lastSync": "12.12.2026 20:35",
   "anki": {
     "reviewedToday": 0,
-    "dueNow": 5734,
+    "dueNow": 5820,
     "history": [
       {
         "date": "2025-09-29",
@@ -1420,12 +1420,16 @@ window.NOTION_DATA = {
       {
         "date": "2026-12-11",
         "count": 19
+      },
+      {
+        "date": "2026-12-12",
+        "count": 86
       }
     ],
     "stand": "2026-12-12"
   },
   "ankiFach": {
-    "stand": "12.12.2026 19:32",
+    "stand": "12.12.2026 20:35",
     "faecher": {
       "Zivilrecht": {
         "total": 2436,
@@ -1437,11 +1441,11 @@ window.NOTION_DATA = {
       },
       "Öffentliches Recht": {
         "total": 1221,
-        "neu": 147,
+        "neu": 61,
         "lernen": 750,
-        "aufbau": 74,
+        "aufbau": 160,
         "sitzt": 250,
-        "faellig": 978
+        "faellig": 1064
       },
       "Strafrecht": {
         "total": 802,
@@ -1482,8 +1486,64 @@ window.NOTION_DATA = {
     ]
   },
   "ankiVerlauf": {
-    "stand": "12.12.2026 19:32",
+    "stand": "12.12.2026 20:35",
     "tage": [
+      {
+        "datum": "2026-12-12",
+        "karten": 86,
+        "neu": 0,
+        "angelegt": 0,
+        "gebiete": [
+          {
+            "fach": "Öffentliches Recht",
+            "gebiet": "8 Polizei- und SicherheitsR",
+            "n": 39
+          },
+          {
+            "fach": "Öffentliches Recht",
+            "gebiet": "3 Grundrechte",
+            "n": 21
+          },
+          {
+            "fach": "Öffentliches Recht",
+            "gebiet": "5 VerwaltungsR AT",
+            "n": 13
+          },
+          {
+            "fach": "Öffentliches Recht",
+            "gebiet": "2 Staatsrecht",
+            "n": 11
+          },
+          {
+            "fach": "Öffentliches Recht",
+            "gebiet": "6 KommunalR",
+            "n": 2
+          }
+        ],
+        "faelle": [
+          {
+            "name": "PolR · Fall 07",
+            "n": 23
+          },
+          {
+            "name": "VerfR · Fall 03",
+            "n": 20
+          },
+          {
+            "name": "PolR · Fall 08",
+            "n": 18
+          },
+          {
+            "name": "PolR · Fall 09",
+            "n": 16
+          },
+          {
+            "name": "VerfR · Fall 05",
+            "n": 9
+          }
+        ],
+        "faelleAngelegt": []
+      },
       {
         "datum": "2026-12-11",
         "karten": 19,
