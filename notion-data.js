@@ -1,9 +1,9 @@
-// Automatisch generiert von GitHub Actions
+// Automatisch generiert von sync-notion.py
 window.NOTION_DATA = {
-  "lastSync": "12.12.2026 21:21",
+  "lastSync": "12.12.2026 22:39",
   "anki": {
-    "reviewedToday": 0,
-    "dueNow": 5820,
+    "reviewedToday": 23,
+    "dueNow": 5818,
     "history": [
       {
         "date": "2025-09-29",
@@ -1423,13 +1423,13 @@ window.NOTION_DATA = {
       },
       {
         "date": "2026-12-12",
-        "count": 86
+        "count": 109
       }
     ],
     "stand": "2026-12-12"
   },
   "ankiFach": {
-    "stand": "12.12.2026 20:35",
+    "stand": "12.12.2026 22:39",
     "faecher": {
       "Zivilrecht": {
         "total": 2436,
@@ -1437,12 +1437,12 @@ window.NOTION_DATA = {
         "lernen": 1246,
         "aufbau": 134,
         "sitzt": 1056,
-        "faellig": 2212
+        "faellig": 2207
       },
       "Öffentliches Recht": {
         "total": 1221,
-        "neu": 61,
-        "lernen": 750,
+        "neu": 48,
+        "lernen": 763,
         "aufbau": 160,
         "sitzt": 250,
         "faellig": 1064
@@ -1486,12 +1486,12 @@ window.NOTION_DATA = {
     ]
   },
   "ankiVerlauf": {
-    "stand": "12.12.2026 20:35",
+    "stand": "12.12.2026 22:39",
     "tage": [
       {
         "datum": "2026-12-12",
-        "karten": 86,
-        "neu": 0,
+        "karten": 112,
+        "neu": 13,
         "angelegt": 0,
         "gebiete": [
           {
@@ -1502,7 +1502,7 @@ window.NOTION_DATA = {
           {
             "fach": "Öffentliches Recht",
             "gebiet": "3 Grundrechte",
-            "n": 21
+            "n": 33
           },
           {
             "fach": "Öffentliches Recht",
@@ -1512,18 +1512,42 @@ window.NOTION_DATA = {
           {
             "fach": "Öffentliches Recht",
             "gebiet": "2 Staatsrecht",
-            "n": 11
+            "n": 12
+          },
+          {
+            "fach": "Zivilrecht",
+            "gebiet": "6 ZPO I",
+            "n": 9
+          },
+          {
+            "fach": "Zivilrecht",
+            "gebiet": "2 SchuldR AT",
+            "n": 2
           },
           {
             "fach": "Öffentliches Recht",
             "gebiet": "6 KommunalR",
             "n": 2
+          },
+          {
+            "fach": "Zivilrecht",
+            "gebiet": "2 SchuldR BT",
+            "n": 1
+          },
+          {
+            "fach": "Zivilrecht",
+            "gebiet": "3 SachenR",
+            "n": 1
           }
         ],
         "faelle": [
           {
             "name": "PolR · Fall 07",
             "n": 23
+          },
+          {
+            "name": "VerfR · Fall 05",
+            "n": 22
           },
           {
             "name": "VerfR · Fall 03",
@@ -1538,8 +1562,8 @@ window.NOTION_DATA = {
             "n": 16
           },
           {
-            "name": "VerfR · Fall 05",
-            "n": 9
+            "name": "ZPOI · Fall 08",
+            "n": 4
           }
         ],
         "faelleAngelegt": []
