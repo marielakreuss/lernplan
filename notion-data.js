@@ -1,6 +1,6 @@
 // Automatisch generiert von sync-notion.py
 window.NOTION_DATA = {
-  "lastSync": "12.12.2026 12:10",
+  "lastSync": "12.12.2026 19:32",
   "anki": {
     "reviewedToday": 0,
     "dueNow": 5734,
@@ -1425,7 +1425,7 @@ window.NOTION_DATA = {
     "stand": "2026-12-12"
   },
   "ankiFach": {
-    "stand": "12.12.2026 12:10",
+    "stand": "12.12.2026 19:32",
     "faecher": {
       "Zivilrecht": {
         "total": 2436,
@@ -1482,7 +1482,7 @@ window.NOTION_DATA = {
     ]
   },
   "ankiVerlauf": {
-    "stand": "12.12.2026 12:10",
+    "stand": "12.12.2026 19:32",
     "tage": [
       {
         "datum": "2026-12-11",
@@ -3147,7 +3147,7 @@ window.NOTION_DATA = {
       "fach": "Öffentliches Recht",
       "typ": "Klausurenkurs",
       "bewertung": null,
-      "abgegeben": false,
+      "abgegeben": true,
       "url": "https://app.notion.com/p/Konrad-8-Trubel-in-Bad-Berg-3e5539e733aa81db89b4d067d6c61143"
     },
     {
@@ -7721,6 +7721,6 @@ window.NOTION_DATA = {
     "inBearbeitung": 8,
     "total": 352,
     "klkGesamt": 97,
-    "klkAbgegeben": 43
+    "klkAbgegeben": 44
   }
 };
