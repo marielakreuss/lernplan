@@ -1,6 +1,6 @@
-// Automatisch generiert von GitHub Actions
+// Automatisch generiert von sync-notion.py
 window.NOTION_DATA = {
-  "lastSync": "12.12.2026 10:20",
+  "lastSync": "12.12.2026 12:10",
   "anki": {
     "reviewedToday": 0,
     "dueNow": 5734,
@@ -1416,12 +1416,16 @@ window.NOTION_DATA = {
       {
         "date": "2026-12-10",
         "count": 89
+      },
+      {
+        "date": "2026-12-11",
+        "count": 19
       }
     ],
     "stand": "2026-12-12"
   },
   "ankiFach": {
-    "stand": "12.12.2026 11:07",
+    "stand": "12.12.2026 12:10",
     "faecher": {
       "Zivilrecht": {
         "total": 2436,
@@ -1478,8 +1482,47 @@ window.NOTION_DATA = {
     ]
   },
   "ankiVerlauf": {
-    "stand": "12.12.2026 11:07",
+    "stand": "12.12.2026 12:10",
     "tage": [
+      {
+        "datum": "2026-12-11",
+        "karten": 19,
+        "neu": 9,
+        "angelegt": 0,
+        "gebiete": [
+          {
+            "fach": "Öffentliches Recht",
+            "gebiet": "2 Staatsrecht",
+            "n": 7
+          },
+          {
+            "fach": "Öffentliches Recht",
+            "gebiet": "8 Polizei- und SicherheitsR",
+            "n": 6
+          },
+          {
+            "fach": "Öffentliches Recht",
+            "gebiet": "5 VerwaltungsR AT",
+            "n": 4
+          },
+          {
+            "fach": "Öffentliches Recht",
+            "gebiet": "3 Grundrechte",
+            "n": 2
+          }
+        ],
+        "faelle": [
+          {
+            "name": "PolR · Fall 07",
+            "n": 10
+          },
+          {
+            "name": "VerfR · Fall 05",
+            "n": 9
+          }
+        ],
+        "faelleAngelegt": []
+      },
       {
         "datum": "2026-12-10",
         "karten": 62,
