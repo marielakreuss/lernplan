@@ -1,9 +1,9 @@
 // Automatisch generiert von sync-notion.py
 window.NOTION_DATA = {
-  "lastSync": "12.12.2026 09:56",
+  "lastSync": "12.12.2026 11:07",
   "anki": {
     "reviewedToday": 0,
-    "dueNow": 5726,
+    "dueNow": 5734,
     "history": [
       {
         "date": "2025-09-29",
@@ -1418,10 +1418,10 @@ window.NOTION_DATA = {
         "count": 89
       }
     ],
-    "stand": "2026-12-11"
+    "stand": "2026-12-12"
   },
   "ankiFach": {
-    "stand": "11.12.2026 11:46",
+    "stand": "12.12.2026 11:07",
     "faecher": {
       "Zivilrecht": {
         "total": 2436,
@@ -1429,7 +1429,7 @@ window.NOTION_DATA = {
         "lernen": 1246,
         "aufbau": 134,
         "sitzt": 1056,
-        "faellig": 2204
+        "faellig": 2212
       },
       "Öffentliches Recht": {
         "total": 1221,
@@ -1478,7 +1478,7 @@ window.NOTION_DATA = {
     ]
   },
   "ankiVerlauf": {
-    "stand": "11.12.2026 11:46",
+    "stand": "12.12.2026 11:07",
     "tage": [
       {
         "datum": "2026-12-10",
@@ -2697,82 +2697,6 @@ window.NOTION_DATA = {
           {
             "name": "Konrad · 07",
             "n": 3
-          }
-        ]
-      },
-      {
-        "datum": "2026-11-21",
-        "karten": 69,
-        "neu": 43,
-        "angelegt": 20,
-        "gebiete": [
-          {
-            "fach": "Öffentliches Recht",
-            "gebiet": "8 Polizei- und SicherheitsR",
-            "n": 25
-          },
-          {
-            "fach": "Öffentliches Recht",
-            "gebiet": "6 KommunalR",
-            "n": 12
-          },
-          {
-            "fach": "Öffentliches Recht",
-            "gebiet": "5 VerwaltungsR AT",
-            "n": 10
-          },
-          {
-            "fach": "Strafrecht",
-            "gebiet": "StrafR BT",
-            "n": 9
-          },
-          {
-            "fach": "Öffentliches Recht",
-            "gebiet": "3 Grundrechte",
-            "n": 8
-          },
-          {
-            "fach": "Strafrecht",
-            "gebiet": "StPO",
-            "n": 2
-          },
-          {
-            "fach": "Öffentliches Recht",
-            "gebiet": "2 Staatsrecht",
-            "n": 2
-          },
-          {
-            "fach": "Öffentliches Recht",
-            "gebiet": "7 BauR",
-            "n": 1
-          }
-        ],
-        "faelle": [
-          {
-            "name": "UKK · 2309",
-            "n": 29
-          },
-          {
-            "name": "PolR · Fall 02",
-            "n": 15
-          },
-          {
-            "name": "KommunalR · Fall 05",
-            "n": 11
-          },
-          {
-            "name": "StGB · Fall 10",
-            "n": 8
-          }
-        ],
-        "faelleAngelegt": [
-          {
-            "name": "PolR · Fall 04",
-            "n": 14
-          },
-          {
-            "name": "PolR · Fall 02",
-            "n": 6
           }
         ]
       }
