@@ -1,6 +1,6 @@
-// Automatisch generiert von sync-notion.py
+// Automatisch generiert von GitHub Actions
 window.NOTION_DATA = {
-  "lastSync": "12.12.2026 22:39",
+  "lastSync": "13.12.2026 08:17",
   "anki": {
     "reviewedToday": 23,
     "dueNow": 5818,
