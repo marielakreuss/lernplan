@@ -1,6 +1,6 @@
-// Automatisch generiert von GitHub Actions
+// Automatisch generiert von sync-notion.py
 window.NOTION_DATA = {
-  "lastSync": "13.12.2026 22:34",
+  "lastSync": "13.12.2026 23:54",
   "anki": {
     "reviewedToday": 23,
     "dueNow": 5818,
@@ -4354,7 +4354,7 @@ window.NOTION_DATA = {
       "title": "Strafrecht AT Fall14",
       "status": "Nicht nachbereitet",
       "woche": 64,
-      "datum": "2026-12-16",
+      "datum": "2026-12-14",
       "rechtsgebiet": [
         "Strafrecht AT",
         "StrafR"
@@ -4801,8 +4801,8 @@ window.NOTION_DATA = {
     {
       "title": "SchuldR AT Fall21",
       "status": "Nicht nachbereitet",
-      "woche": null,
-      "datum": null,
+      "woche": 64,
+      "datum": "2026-12-16",
       "rechtsgebiet": [
         "SchuldR AT"
       ],
