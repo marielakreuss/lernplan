@@ -1,9 +1,9 @@
 // Automatisch generiert von sync-notion.py
 window.NOTION_DATA = {
-  "lastSync": "14.12.2026 14:53",
+  "lastSync": "14.12.2026 16:05",
   "anki": {
-    "reviewedToday": 23,
-    "dueNow": 5818,
+    "reviewedToday": 0,
+    "dueNow": 5845,
     "history": [
       {
         "date": "2025-09-29",
@@ -1423,13 +1423,17 @@ window.NOTION_DATA = {
       },
       {
         "date": "2026-12-12",
-        "count": 109
+        "count": 157
+      },
+      {
+        "date": "2026-12-14",
+        "count": 3
       }
     ],
-    "stand": "2026-12-12"
+    "stand": "2026-12-14"
   },
   "ankiFach": {
-    "stand": "12.12.2026 22:39",
+    "stand": "14.12.2026 16:05",
     "faecher": {
       "Zivilrecht": {
         "total": 2436,
@@ -1437,15 +1441,15 @@ window.NOTION_DATA = {
         "lernen": 1246,
         "aufbau": 134,
         "sitzt": 1056,
-        "faellig": 2207
+        "faellig": 2226
       },
       "Öffentliches Recht": {
-        "total": 1221,
-        "neu": 48,
+        "total": 1238,
+        "neu": 65,
         "lernen": 763,
         "aufbau": 160,
         "sitzt": 250,
-        "faellig": 1064
+        "faellig": 1078
       },
       "Strafrecht": {
         "total": 802,
@@ -1453,7 +1457,7 @@ window.NOTION_DATA = {
         "lernen": 691,
         "aufbau": 15,
         "sitzt": 96,
-        "faellig": 779
+        "faellig": 776
       }
     }
   },
@@ -1486,28 +1490,53 @@ window.NOTION_DATA = {
     ]
   },
   "ankiVerlauf": {
-    "stand": "12.12.2026 22:39",
+    "stand": "14.12.2026 16:05",
     "tage": [
       {
+        "datum": "2026-12-14",
+        "karten": 3,
+        "neu": 0,
+        "angelegt": 17,
+        "gebiete": [
+          {
+            "fach": "Strafrecht",
+            "gebiet": "StrafR BT",
+            "n": 3
+          }
+        ],
+        "faelle": [],
+        "faelleAngelegt": [
+          {
+            "name": "VerfR · Fall 09",
+            "n": 17
+          }
+        ]
+      },
+      {
         "datum": "2026-12-12",
-        "karten": 112,
+        "karten": 138,
         "neu": 13,
         "angelegt": 0,
         "gebiete": [
           {
             "fach": "Öffentliches Recht",
             "gebiet": "8 Polizei- und SicherheitsR",
-            "n": 39
+            "n": 42
           },
           {
             "fach": "Öffentliches Recht",
             "gebiet": "3 Grundrechte",
-            "n": 33
+            "n": 38
           },
           {
             "fach": "Öffentliches Recht",
             "gebiet": "5 VerwaltungsR AT",
-            "n": 13
+            "n": 14
+          },
+          {
+            "fach": "Zivilrecht",
+            "gebiet": "6 ZPO I",
+            "n": 12
           },
           {
             "fach": "Öffentliches Recht",
@@ -1515,14 +1544,19 @@ window.NOTION_DATA = {
             "n": 12
           },
           {
-            "fach": "Zivilrecht",
-            "gebiet": "6 ZPO I",
-            "n": 9
+            "fach": "Strafrecht",
+            "gebiet": "StrafR BT",
+            "n": 10
           },
           {
             "fach": "Zivilrecht",
             "gebiet": "2 SchuldR AT",
-            "n": 2
+            "n": 4
+          },
+          {
+            "fach": "Zivilrecht",
+            "gebiet": "3 SachenR",
+            "n": 3
           },
           {
             "fach": "Öffentliches Recht",
@@ -1533,14 +1567,13 @@ window.NOTION_DATA = {
             "fach": "Zivilrecht",
             "gebiet": "2 SchuldR BT",
             "n": 1
-          },
-          {
-            "fach": "Zivilrecht",
-            "gebiet": "3 SachenR",
-            "n": 1
           }
         ],
         "faelle": [
+          {
+            "name": "VerfR · Fall 03",
+            "n": 25
+          },
           {
             "name": "PolR · Fall 07",
             "n": 23
@@ -1550,16 +1583,20 @@ window.NOTION_DATA = {
             "n": 22
           },
           {
-            "name": "VerfR · Fall 03",
-            "n": 20
-          },
-          {
             "name": "PolR · Fall 08",
             "n": 18
           },
           {
             "name": "PolR · Fall 09",
             "n": 16
+          },
+          {
+            "name": "StGB · Fall 13",
+            "n": 8
+          },
+          {
+            "name": "ZPOI · Fall 14",
+            "n": 5
           },
           {
             "name": "ZPOI · Fall 08",
@@ -2643,195 +2680,12 @@ window.NOTION_DATA = {
             "n": 4
           }
         ]
-      },
-      {
-        "datum": "2026-11-23",
-        "karten": 53,
-        "neu": 8,
-        "angelegt": 0,
-        "gebiete": [
-          {
-            "fach": "Zivilrecht",
-            "gebiet": "3 SachenR",
-            "n": 12
-          },
-          {
-            "fach": "Öffentliches Recht",
-            "gebiet": "8 Polizei- und SicherheitsR",
-            "n": 10
-          },
-          {
-            "fach": "Zivilrecht",
-            "gebiet": "2 SchuldR BT",
-            "n": 8
-          },
-          {
-            "fach": "Öffentliches Recht",
-            "gebiet": "5 VerwaltungsR AT",
-            "n": 7
-          },
-          {
-            "fach": "Zivilrecht",
-            "gebiet": "2 SchuldR AT",
-            "n": 4
-          },
-          {
-            "fach": "Strafrecht",
-            "gebiet": "StrafR BT",
-            "n": 2
-          },
-          {
-            "fach": "Zivilrecht",
-            "gebiet": "1 BGB AT",
-            "n": 2
-          },
-          {
-            "fach": "Zivilrecht",
-            "gebiet": "6 ZPO I",
-            "n": 2
-          },
-          {
-            "fach": "Öffentliches Recht",
-            "gebiet": "3 Grundrechte",
-            "n": 2
-          },
-          {
-            "fach": "Strafrecht",
-            "gebiet": "StPO",
-            "n": 1
-          },
-          {
-            "fach": "Öffentliches Recht",
-            "gebiet": "2 Staatsrecht",
-            "n": 1
-          },
-          {
-            "fach": "Öffentliches Recht",
-            "gebiet": "6 KommunalR",
-            "n": 1
-          },
-          {
-            "fach": "Öffentliches Recht",
-            "gebiet": "7 BauR",
-            "n": 1
-          }
-        ],
-        "faelle": [
-          {
-            "name": "UKK · 2309",
-            "n": 8
-          },
-          {
-            "name": "StGB · Fall 10",
-            "n": 7
-          },
-          {
-            "name": "UKK · 1485",
-            "n": 6
-          },
-          {
-            "name": "UKK · 1488",
-            "n": 5
-          },
-          {
-            "name": "SachenR · Fall 10",
-            "n": 5
-          },
-          {
-            "name": "PolR · Fall 04",
-            "n": 5
-          },
-          {
-            "name": "ZR · 06",
-            "n": 4
-          },
-          {
-            "name": "Konrad · 07",
-            "n": 4
-          },
-          {
-            "name": "PolR · Fall 02",
-            "n": 3
-          }
-        ],
-        "faelleAngelegt": []
-      },
-      {
-        "datum": "2026-11-22",
-        "karten": 53,
-        "neu": 15,
-        "angelegt": 3,
-        "gebiete": [
-          {
-            "fach": "Strafrecht",
-            "gebiet": "StrafR BT",
-            "n": 25
-          },
-          {
-            "fach": "Strafrecht",
-            "gebiet": "StrafR AT",
-            "n": 12
-          },
-          {
-            "fach": "Öffentliches Recht",
-            "gebiet": "8 Polizei- und SicherheitsR",
-            "n": 10
-          },
-          {
-            "fach": "Öffentliches Recht",
-            "gebiet": "5 VerwaltungsR AT",
-            "n": 2
-          },
-          {
-            "fach": "Öffentliches Recht",
-            "gebiet": "6 KommunalR",
-            "n": 2
-          },
-          {
-            "fach": "Strafrecht",
-            "gebiet": "StPO",
-            "n": 1
-          },
-          {
-            "fach": "Öffentliches Recht",
-            "gebiet": "3 Grundrechte",
-            "n": 1
-          }
-        ],
-        "faelle": [
-          {
-            "name": "StrafR · 05",
-            "n": 21
-          },
-          {
-            "name": "StGB · Fall 10",
-            "n": 9
-          },
-          {
-            "name": "PolR · Fall 04",
-            "n": 9
-          },
-          {
-            "name": "SachenR · Fall 10",
-            "n": 7
-          },
-          {
-            "name": "PolR · Fall 02",
-            "n": 6
-          }
-        ],
-        "faelleAngelegt": [
-          {
-            "name": "Konrad · 07",
-            "n": 3
-          }
-        ]
       }
     ]
   },
   "rhythmCheck": {
     "currentWeek": 64,
-    "nachbereitet": 198
+    "nachbereitet": 199
   },
   "cases": [
     {
@@ -6958,7 +6812,7 @@ window.NOTION_DATA = {
     },
     {
       "title": "VerfassungsR Fall09 (Vertiefungsfall)",
-      "status": "Nicht nachbereitet",
+      "status": "Nachbereitet",
       "woche": 64,
       "datum": "2026-12-14",
       "rechtsgebiet": [
@@ -7804,7 +7658,7 @@ window.NOTION_DATA = {
     }
   ],
   "stats": {
-    "nachbereitet": 207,
+    "nachbereitet": 208,
     "inBearbeitung": 8,
     "total": 352,
     "klkGesamt": 97,
