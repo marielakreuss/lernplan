@@ -1,6 +1,6 @@
-// Automatisch generiert von GitHub Actions
+// Automatisch generiert von sync-notion.py
 window.NOTION_DATA = {
-  "lastSync": "14.12.2026 08:48",
+  "lastSync": "14.12.2026 14:53",
   "anki": {
     "reviewedToday": 23,
     "dueNow": 5818,
@@ -2961,7 +2961,7 @@ window.NOTION_DATA = {
       "title": "KW 16 - Datenschutz im Landtag",
       "status": "Nicht nachbereitet",
       "woche": 64,
-      "datum": "2026-12-14",
+      "datum": "2026-12-15",
       "rechtsgebiet": [],
       "fach": "Öffentliches Recht",
       "typ": "Klausurenkurs",
