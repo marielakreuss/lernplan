@@ -1,6 +1,6 @@
 // Automatisch generiert von sync-notion.py
 window.NOTION_DATA = {
-  "lastSync": "14.12.2026 16:05",
+  "lastSync": "14.12.2026 18:21",
   "anki": {
     "reviewedToday": 0,
     "dueNow": 5845,
@@ -1433,7 +1433,7 @@ window.NOTION_DATA = {
     "stand": "2026-12-14"
   },
   "ankiFach": {
-    "stand": "14.12.2026 16:05",
+    "stand": "14.12.2026 18:21",
     "faecher": {
       "Zivilrecht": {
         "total": 2436,
@@ -1490,7 +1490,7 @@ window.NOTION_DATA = {
     ]
   },
   "ankiVerlauf": {
-    "stand": "14.12.2026 16:05",
+    "stand": "14.12.2026 18:21",
     "tage": [
       {
         "datum": "2026-12-14",
@@ -2731,7 +2731,7 @@ window.NOTION_DATA = {
       ],
       "fach": "Zivilrecht",
       "typ": "Klausurenkurs",
-      "bewertung": null,
+      "bewertung": 5,
       "abgegeben": true,
       "url": "https://app.notion.com/p/KW-13-lgem-lde-und-Wein-3e5539e733aa8126b33ded6e6da4958c"
     },
