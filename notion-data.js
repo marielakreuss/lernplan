@@ -1,6 +1,6 @@
 // Automatisch generiert von sync-notion.py
 window.NOTION_DATA = {
-  "lastSync": "14.12.2026 18:21",
+  "lastSync": "14.12.2026 21:53",
   "anki": {
     "reviewedToday": 0,
     "dueNow": 5845,
@@ -1433,7 +1433,7 @@ window.NOTION_DATA = {
     "stand": "2026-12-14"
   },
   "ankiFach": {
-    "stand": "14.12.2026 18:21",
+    "stand": "14.12.2026 21:53",
     "faecher": {
       "Zivilrecht": {
         "total": 2436,
@@ -1490,7 +1490,7 @@ window.NOTION_DATA = {
     ]
   },
   "ankiVerlauf": {
-    "stand": "14.12.2026 18:21",
+    "stand": "14.12.2026 21:53",
     "tage": [
       {
         "datum": "2026-12-14",
@@ -2815,12 +2815,12 @@ window.NOTION_DATA = {
       "title": "KW 16 - Datenschutz im Landtag",
       "status": "Nicht nachbereitet",
       "woche": 64,
-      "datum": "2026-12-15",
+      "datum": "2026-12-14",
       "rechtsgebiet": [],
       "fach": "Öffentliches Recht",
       "typ": "Klausurenkurs",
       "bewertung": null,
-      "abgegeben": false,
+      "abgegeben": true,
       "url": "https://app.notion.com/p/KW-16-Datenschutz-im-Landtag-3e5539e733aa8187838bd771368f85d9"
     },
     {
@@ -7662,6 +7662,6 @@ window.NOTION_DATA = {
     "inBearbeitung": 8,
     "total": 352,
     "klkGesamt": 97,
-    "klkAbgegeben": 44
+    "klkAbgegeben": 45
   }
 };
