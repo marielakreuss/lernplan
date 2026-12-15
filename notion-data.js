@@ -1,6 +1,6 @@
-// Automatisch generiert von sync-notion.py
+// Automatisch generiert von GitHub Actions
 window.NOTION_DATA = {
-  "lastSync": "15.12.2026 15:22",
+  "lastSync": "15.12.2026 14:51",
   "anki": {
     "reviewedToday": 0,
     "dueNow": 5856,
@@ -2612,7 +2612,7 @@ window.NOTION_DATA = {
     },
     {
       "title": "KW 13 - Ölgemälde und Wein",
-      "status": "Nicht nachbereitet",
+      "status": "Nachbereitet",
       "woche": 60,
       "datum": "2026-11-19",
       "rechtsgebiet": [
@@ -7551,7 +7551,7 @@ window.NOTION_DATA = {
     }
   ],
   "stats": {
-    "nachbereitet": 208,
+    "nachbereitet": 209,
     "inBearbeitung": 8,
     "total": 352,
     "klkGesamt": 97,
