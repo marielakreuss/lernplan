@@ -1,6 +1,6 @@
-// Automatisch generiert von sync-notion.py
+// Automatisch generiert von GitHub Actions
 window.NOTION_DATA = {
-  "lastSync": "15.12.2026 18:29",
+  "lastSync": "15.12.2026 17:42",
   "anki": {
     "reviewedToday": 105,
     "dueNow": 5859,
@@ -2621,7 +2621,7 @@ window.NOTION_DATA = {
   },
   "rhythmCheck": {
     "currentWeek": 64,
-    "nachbereitet": 200
+    "nachbereitet": 201
   },
   "cases": [
     {
@@ -4145,7 +4145,7 @@ window.NOTION_DATA = {
     },
     {
       "title": "Strafrecht AT Fall14",
-      "status": "Nicht nachbereitet",
+      "status": "Nachbereitet",
       "woche": 64,
       "datum": "2026-12-14",
       "rechtsgebiet": [
@@ -7597,7 +7597,7 @@ window.NOTION_DATA = {
     }
   ],
   "stats": {
-    "nachbereitet": 210,
+    "nachbereitet": 211,
     "inBearbeitung": 8,
     "total": 352,
     "klkGesamt": 97,
