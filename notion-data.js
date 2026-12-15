@@ -1,6 +1,6 @@
-// Automatisch generiert von GitHub Actions
+// Automatisch generiert von sync-notion.py
 window.NOTION_DATA = {
-  "lastSync": "15.12.2026 17:42",
+  "lastSync": "15.12.2026 20:47",
   "anki": {
     "reviewedToday": 105,
     "dueNow": 5859,
@@ -2624,6 +2624,18 @@ window.NOTION_DATA = {
     "nachbereitet": 201
   },
   "cases": [
+    {
+      "title": "UKK 2314a (Weihnachtsklausur)",
+      "status": "Nicht nachbereitet",
+      "woche": 65,
+      "datum": "2026-12-27",
+      "rechtsgebiet": [],
+      "fach": "Öffentliches Recht",
+      "typ": "Klausurenkurs",
+      "bewertung": null,
+      "abgegeben": false,
+      "url": "https://app.notion.com/p/UKK-2314a-Weihnachtsklausur-437539e733aa80f48579df0c06cc29fe"
+    },
     {
       "title": "KW 8 - Strafbarkeitsrisiken II",
       "status": "Nachbereitet",
@@ -7599,8 +7611,8 @@ window.NOTION_DATA = {
   "stats": {
     "nachbereitet": 211,
     "inBearbeitung": 8,
-    "total": 352,
-    "klkGesamt": 97,
+    "total": 353,
+    "klkGesamt": 98,
     "klkAbgegeben": 45
   }
 };
