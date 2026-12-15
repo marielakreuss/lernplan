@@ -1,6 +1,6 @@
 // Automatisch generiert von sync-notion.py
 window.NOTION_DATA = {
-  "lastSync": "15.12.2026 17:27",
+  "lastSync": "15.12.2026 18:29",
   "anki": {
     "reviewedToday": 105,
     "dueNow": 5859,
@@ -1437,7 +1437,7 @@ window.NOTION_DATA = {
     "stand": "2026-12-15"
   },
   "ankiFach": {
-    "stand": "15.12.2026 17:27",
+    "stand": "15.12.2026 18:29",
     "faecher": {
       "Zivilrecht": {
         "total": 2459,
@@ -1456,8 +1456,8 @@ window.NOTION_DATA = {
         "faellig": 1083
       },
       "Strafrecht": {
-        "total": 802,
-        "neu": 0,
+        "total": 815,
+        "neu": 13,
         "lernen": 691,
         "aufbau": 15,
         "sitzt": 96,
@@ -1494,13 +1494,13 @@ window.NOTION_DATA = {
     ]
   },
   "ankiVerlauf": {
-    "stand": "15.12.2026 17:27",
+    "stand": "15.12.2026 18:29",
     "tage": [
       {
         "datum": "2026-12-15",
         "karten": 65,
         "neu": 65,
-        "angelegt": 44,
+        "angelegt": 57,
         "gebiete": [
           {
             "fach": "Öffentliches Recht",
@@ -1545,6 +1545,10 @@ window.NOTION_DATA = {
           {
             "name": "VerfR · Fall 13",
             "n": 21
+          },
+          {
+            "name": "StGB · Fall 14",
+            "n": 13
           }
         ]
       },
@@ -2617,7 +2621,7 @@ window.NOTION_DATA = {
   },
   "rhythmCheck": {
     "currentWeek": 64,
-    "nachbereitet": 199
+    "nachbereitet": 200
   },
   "cases": [
     {
@@ -6691,7 +6695,7 @@ window.NOTION_DATA = {
     },
     {
       "title": "VerfassungsR Fall13 (Vertiefungsfall)",
-      "status": "Nicht nachbereitet",
+      "status": "Nachbereitet",
       "woche": 64,
       "datum": "2026-12-14",
       "rechtsgebiet": [
@@ -7593,7 +7597,7 @@ window.NOTION_DATA = {
     }
   ],
   "stats": {
-    "nachbereitet": 209,
+    "nachbereitet": 210,
     "inBearbeitung": 8,
     "total": 352,
     "klkGesamt": 97,
