@@ -1,9 +1,9 @@
-// Automatisch generiert von GitHub Actions
+// Automatisch generiert von sync-notion.py
 window.NOTION_DATA = {
-  "lastSync": "15.12.2026 14:02",
+  "lastSync": "15.12.2026 15:22",
   "anki": {
     "reviewedToday": 0,
-    "dueNow": 5845,
+    "dueNow": 5856,
     "history": [
       {
         "date": "2025-09-29",
@@ -1430,18 +1430,18 @@ window.NOTION_DATA = {
         "count": 3
       }
     ],
-    "stand": "2026-12-14"
+    "stand": "2026-12-15"
   },
   "ankiFach": {
-    "stand": "14.12.2026 21:53",
+    "stand": "15.12.2026 15:22",
     "faecher": {
       "Zivilrecht": {
-        "total": 2436,
-        "neu": 0,
+        "total": 2447,
+        "neu": 11,
         "lernen": 1246,
         "aufbau": 134,
         "sitzt": 1056,
-        "faellig": 2226
+        "faellig": 2232
       },
       "Öffentliches Recht": {
         "total": 1238,
@@ -1449,7 +1449,7 @@ window.NOTION_DATA = {
         "lernen": 763,
         "aufbau": 160,
         "sitzt": 250,
-        "faellig": 1078
+        "faellig": 1080
       },
       "Strafrecht": {
         "total": 802,
@@ -1457,7 +1457,7 @@ window.NOTION_DATA = {
         "lernen": 691,
         "aufbau": 15,
         "sitzt": 96,
-        "faellig": 776
+        "faellig": 779
       }
     }
   },
@@ -1490,8 +1490,22 @@ window.NOTION_DATA = {
     ]
   },
   "ankiVerlauf": {
-    "stand": "14.12.2026 21:53",
+    "stand": "15.12.2026 15:22",
     "tage": [
+      {
+        "datum": "2026-12-15",
+        "karten": 0,
+        "neu": 0,
+        "angelegt": 11,
+        "gebiete": [],
+        "faelle": [],
+        "faelleAngelegt": [
+          {
+            "name": "ZR · 13",
+            "n": 11
+          }
+        ]
+      },
       {
         "datum": "2026-12-14",
         "karten": 3,
@@ -2554,130 +2568,6 @@ window.NOTION_DATA = {
           {
             "name": "StGB · Fall 12",
             "n": 7
-          }
-        ]
-      },
-      {
-        "datum": "2026-11-24",
-        "karten": 65,
-        "neu": 17,
-        "angelegt": 49,
-        "gebiete": [
-          {
-            "fach": "Zivilrecht",
-            "gebiet": "3 SachenR",
-            "n": 23
-          },
-          {
-            "fach": "Öffentliches Recht",
-            "gebiet": "8 Polizei- und SicherheitsR",
-            "n": 12
-          },
-          {
-            "fach": "Strafrecht",
-            "gebiet": "StrafR BT",
-            "n": 7
-          },
-          {
-            "fach": "Zivilrecht",
-            "gebiet": "2 SchuldR BT",
-            "n": 6
-          },
-          {
-            "fach": "Strafrecht",
-            "gebiet": "StrafR AT",
-            "n": 4
-          },
-          {
-            "fach": "Zivilrecht",
-            "gebiet": "2 SchuldR AT",
-            "n": 3
-          },
-          {
-            "fach": "Öffentliches Recht",
-            "gebiet": "6 KommunalR",
-            "n": 3
-          },
-          {
-            "fach": "Zivilrecht",
-            "gebiet": "6 ZPO I",
-            "n": 2
-          },
-          {
-            "fach": "Öffentliches Recht",
-            "gebiet": "5 VerwaltungsR AT",
-            "n": 2
-          },
-          {
-            "fach": "Strafrecht",
-            "gebiet": "StPO",
-            "n": 1
-          },
-          {
-            "fach": "Öffentliches Recht",
-            "gebiet": "3 Grundrechte",
-            "n": 1
-          },
-          {
-            "fach": "Öffentliches Recht",
-            "gebiet": "7 BauR",
-            "n": 1
-          }
-        ],
-        "faelle": [
-          {
-            "name": "StGB · Fall 10",
-            "n": 10
-          },
-          {
-            "name": "SachenR · Fall 17",
-            "n": 10
-          },
-          {
-            "name": "StrafR · 05",
-            "n": 7
-          },
-          {
-            "name": "SachenR · Fall 16",
-            "n": 7
-          },
-          {
-            "name": "PolR · Fall 04",
-            "n": 7
-          },
-          {
-            "name": "PolR · Fall 02",
-            "n": 6
-          },
-          {
-            "name": "SachenR · Fall 10",
-            "n": 4
-          },
-          {
-            "name": "UKK · 1485",
-            "n": 3
-          }
-        ],
-        "faelleAngelegt": [
-          {
-            "name": "SachenR · Fall 19",
-            "n": 14
-          },
-          {
-            "name": "KLK · 2160",
-            "n": 13
-          },
-          {
-            "name": "SachenR · Fall 17",
-            "n": 11
-          },
-          {
-            "name": "SachenR · Fall 16",
-            "n": 7
-          },
-          {
-            "name": "SachenR · Fall 18",
-            "n": 4
           }
         ]
       }
