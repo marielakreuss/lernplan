@@ -1,9 +1,9 @@
-// Automatisch generiert von GitHub Actions
+// Automatisch generiert von sync-notion.py
 window.NOTION_DATA = {
-  "lastSync": "15.12.2026 14:51",
+  "lastSync": "15.12.2026 16:25",
   "anki": {
-    "reviewedToday": 0,
-    "dueNow": 5856,
+    "reviewedToday": 37,
+    "dueNow": 5863,
     "history": [
       {
         "date": "2025-09-29",
@@ -1428,16 +1428,20 @@ window.NOTION_DATA = {
       {
         "date": "2026-12-14",
         "count": 3
+      },
+      {
+        "date": "2026-12-15",
+        "count": 37
       }
     ],
     "stand": "2026-12-15"
   },
   "ankiFach": {
-    "stand": "15.12.2026 15:22",
+    "stand": "15.12.2026 16:25",
     "faecher": {
       "Zivilrecht": {
-        "total": 2447,
-        "neu": 11,
+        "total": 2459,
+        "neu": 23,
         "lernen": 1246,
         "aufbau": 134,
         "sitzt": 1056,
@@ -1445,11 +1449,11 @@ window.NOTION_DATA = {
       },
       "Öffentliches Recht": {
         "total": 1238,
-        "neu": 65,
-        "lernen": 763,
+        "neu": 34,
+        "lernen": 794,
         "aufbau": 160,
         "sitzt": 250,
-        "faellig": 1080
+        "faellig": 1088
       },
       "Strafrecht": {
         "total": 802,
@@ -1490,19 +1494,49 @@ window.NOTION_DATA = {
     ]
   },
   "ankiVerlauf": {
-    "stand": "15.12.2026 15:22",
+    "stand": "15.12.2026 16:25",
     "tage": [
       {
         "datum": "2026-12-15",
-        "karten": 0,
-        "neu": 0,
-        "angelegt": 11,
-        "gebiete": [],
-        "faelle": [],
+        "karten": 31,
+        "neu": 31,
+        "angelegt": 23,
+        "gebiete": [
+          {
+            "fach": "Öffentliches Recht",
+            "gebiet": "5 VerwaltungsR AT",
+            "n": 9
+          },
+          {
+            "fach": "Öffentliches Recht",
+            "gebiet": "2 Staatsrecht",
+            "n": 8
+          },
+          {
+            "fach": "Öffentliches Recht",
+            "gebiet": "3 Grundrechte",
+            "n": 8
+          },
+          {
+            "fach": "Öffentliches Recht",
+            "gebiet": "8 Polizei- und SicherheitsR",
+            "n": 6
+          }
+        ],
+        "faelle": [
+          {
+            "name": "VerfR · Fall 06",
+            "n": 24
+          },
+          {
+            "name": "VerfR · Fall 07",
+            "n": 5
+          }
+        ],
         "faelleAngelegt": [
           {
             "name": "ZR · 13",
-            "n": 11
+            "n": 23
           }
         ]
       },
