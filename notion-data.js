@@ -1,6 +1,6 @@
 // Automatisch generiert von GitHub Actions
 window.NOTION_DATA = {
-  "lastSync": "15.12.2026 00:01",
+  "lastSync": "15.12.2026 14:02",
   "anki": {
     "reviewedToday": 0,
     "dueNow": 5845,
@@ -2816,7 +2816,10 @@ window.NOTION_DATA = {
       "status": "Nicht nachbereitet",
       "woche": 64,
       "datum": "2026-12-14",
-      "rechtsgebiet": [],
+      "rechtsgebiet": [
+        "VerfassungsR",
+        "VerwaltungsR AT"
+      ],
       "fach": "Öffentliches Recht",
       "typ": "Klausurenkurs",
       "bewertung": null,
