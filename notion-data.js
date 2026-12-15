@@ -1,9 +1,9 @@
 // Automatisch generiert von sync-notion.py
 window.NOTION_DATA = {
-  "lastSync": "15.12.2026 16:25",
+  "lastSync": "15.12.2026 17:27",
   "anki": {
-    "reviewedToday": 37,
-    "dueNow": 5863,
+    "reviewedToday": 105,
+    "dueNow": 5859,
     "history": [
       {
         "date": "2025-09-29",
@@ -1431,13 +1431,13 @@ window.NOTION_DATA = {
       },
       {
         "date": "2026-12-15",
-        "count": 37
+        "count": 105
       }
     ],
     "stand": "2026-12-15"
   },
   "ankiFach": {
-    "stand": "15.12.2026 16:25",
+    "stand": "15.12.2026 17:27",
     "faecher": {
       "Zivilrecht": {
         "total": 2459,
@@ -1448,12 +1448,12 @@ window.NOTION_DATA = {
         "faellig": 2232
       },
       "Öffentliches Recht": {
-        "total": 1238,
-        "neu": 34,
-        "lernen": 794,
+        "total": 1259,
+        "neu": 21,
+        "lernen": 828,
         "aufbau": 160,
         "sitzt": 250,
-        "faellig": 1088
+        "faellig": 1083
       },
       "Strafrecht": {
         "total": 802,
@@ -1494,33 +1494,33 @@ window.NOTION_DATA = {
     ]
   },
   "ankiVerlauf": {
-    "stand": "15.12.2026 16:25",
+    "stand": "15.12.2026 17:27",
     "tage": [
       {
         "datum": "2026-12-15",
-        "karten": 31,
-        "neu": 31,
-        "angelegt": 23,
+        "karten": 65,
+        "neu": 65,
+        "angelegt": 44,
         "gebiete": [
           {
             "fach": "Öffentliches Recht",
-            "gebiet": "5 VerwaltungsR AT",
-            "n": 9
-          },
-          {
-            "fach": "Öffentliches Recht",
             "gebiet": "2 Staatsrecht",
-            "n": 8
+            "n": 31
           },
           {
             "fach": "Öffentliches Recht",
             "gebiet": "3 Grundrechte",
-            "n": 8
+            "n": 15
           },
           {
             "fach": "Öffentliches Recht",
             "gebiet": "8 Polizei- und SicherheitsR",
-            "n": 6
+            "n": 10
+          },
+          {
+            "fach": "Öffentliches Recht",
+            "gebiet": "5 VerwaltungsR AT",
+            "n": 9
           }
         ],
         "faelle": [
@@ -1530,13 +1530,21 @@ window.NOTION_DATA = {
           },
           {
             "name": "VerfR · Fall 07",
-            "n": 5
+            "n": 22
+          },
+          {
+            "name": "VerfR · Fall 09",
+            "n": 17
           }
         ],
         "faelleAngelegt": [
           {
             "name": "ZR · 13",
             "n": 23
+          },
+          {
+            "name": "VerfR · Fall 13",
+            "n": 21
           }
         ]
       },
