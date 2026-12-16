@@ -1,9 +1,9 @@
-// Automatisch generiert von GitHub Actions
+// Automatisch generiert von sync-notion.py
 window.NOTION_DATA = {
-  "lastSync": "16.12.2026 09:00",
+  "lastSync": "16.12.2026 10:39",
   "anki": {
-    "reviewedToday": 105,
-    "dueNow": 5859,
+    "reviewedToday": 0,
+    "dueNow": 5949,
     "history": [
       {
         "date": "2025-09-29",
@@ -1431,13 +1431,13 @@ window.NOTION_DATA = {
       },
       {
         "date": "2026-12-15",
-        "count": 105
+        "count": 152
       }
     ],
-    "stand": "2026-12-15"
+    "stand": "2026-12-16"
   },
   "ankiFach": {
-    "stand": "15.12.2026 18:29",
+    "stand": "16.12.2026 10:39",
     "faecher": {
       "Zivilrecht": {
         "total": 2459,
@@ -1445,7 +1445,7 @@ window.NOTION_DATA = {
         "lernen": 1246,
         "aufbau": 134,
         "sitzt": 1056,
-        "faellig": 2232
+        "faellig": 2234
       },
       "Öffentliches Recht": {
         "total": 1259,
@@ -1453,15 +1453,15 @@ window.NOTION_DATA = {
         "lernen": 828,
         "aufbau": 160,
         "sitzt": 250,
-        "faellig": 1083
+        "faellig": 1146
       },
       "Strafrecht": {
-        "total": 815,
-        "neu": 13,
-        "lernen": 691,
+        "total": 827,
+        "neu": 0,
+        "lernen": 716,
         "aufbau": 15,
         "sitzt": 96,
-        "faellig": 779
+        "faellig": 804
       }
     }
   },
@@ -1494,18 +1494,23 @@ window.NOTION_DATA = {
     ]
   },
   "ankiVerlauf": {
-    "stand": "15.12.2026 18:29",
+    "stand": "16.12.2026 10:39",
     "tage": [
       {
         "datum": "2026-12-15",
-        "karten": 65,
-        "neu": 65,
-        "angelegt": 57,
+        "karten": 90,
+        "neu": 90,
+        "angelegt": 69,
         "gebiete": [
           {
             "fach": "Öffentliches Recht",
             "gebiet": "2 Staatsrecht",
             "n": 31
+          },
+          {
+            "fach": "Strafrecht",
+            "gebiet": "StrafR BT",
+            "n": 25
           },
           {
             "fach": "Öffentliches Recht",
@@ -1525,6 +1530,10 @@ window.NOTION_DATA = {
         ],
         "faelle": [
           {
+            "name": "StGB · Fall 14",
+            "n": 25
+          },
+          {
             "name": "VerfR · Fall 06",
             "n": 24
           },
@@ -1539,16 +1548,16 @@ window.NOTION_DATA = {
         ],
         "faelleAngelegt": [
           {
+            "name": "StGB · Fall 14",
+            "n": 25
+          },
+          {
             "name": "ZR · 13",
             "n": 23
           },
           {
             "name": "VerfR · Fall 13",
             "n": 21
-          },
-          {
-            "name": "StGB · Fall 14",
-            "n": 13
           }
         ]
       },
