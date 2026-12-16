@@ -1,6 +1,6 @@
 // Automatisch generiert von sync-notion.py
 window.NOTION_DATA = {
-  "lastSync": "16.12.2026 20:00",
+  "lastSync": "16.12.2026 22:05",
   "anki": {
     "reviewedToday": 0,
     "dueNow": 5949,
@@ -1437,11 +1437,11 @@ window.NOTION_DATA = {
     "stand": "2026-12-16"
   },
   "ankiFach": {
-    "stand": "16.12.2026 20:00",
+    "stand": "16.12.2026 22:05",
     "faecher": {
       "Zivilrecht": {
-        "total": 2493,
-        "neu": 57,
+        "total": 2498,
+        "neu": 62,
         "lernen": 1246,
         "aufbau": 134,
         "sitzt": 1056,
@@ -1494,13 +1494,13 @@ window.NOTION_DATA = {
     ]
   },
   "ankiVerlauf": {
-    "stand": "16.12.2026 20:00",
+    "stand": "16.12.2026 22:05",
     "tage": [
       {
         "datum": "2026-12-16",
         "karten": 0,
         "neu": 0,
-        "angelegt": 34,
+        "angelegt": 39,
         "gebiete": [],
         "faelle": [],
         "faelleAngelegt": [
@@ -1515,6 +1515,10 @@ window.NOTION_DATA = {
           {
             "name": "SchuldRAT · Fall 13",
             "n": 9
+          },
+          {
+            "name": "SchuldRAT · Fall 21",
+            "n": 7
           }
         ]
       },
