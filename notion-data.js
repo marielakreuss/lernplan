@@ -1,9 +1,9 @@
 // Automatisch generiert von sync-notion.py
 window.NOTION_DATA = {
-  "lastSync": "16.12.2026 23:07",
+  "lastSync": "17.12.2026 00:10",
   "anki": {
-    "reviewedToday": 0,
-    "dueNow": 5949,
+    "reviewedToday": 3,
+    "dueNow": 5950,
     "history": [
       {
         "date": "2025-09-29",
@@ -1432,20 +1432,24 @@ window.NOTION_DATA = {
       {
         "date": "2026-12-15",
         "count": 152
+      },
+      {
+        "date": "2026-12-17",
+        "count": 3
       }
     ],
-    "stand": "2026-12-16"
+    "stand": "2026-12-17"
   },
   "ankiFach": {
-    "stand": "16.12.2026 23:07",
+    "stand": "17.12.2026 00:10",
     "faecher": {
       "Zivilrecht": {
         "total": 2503,
-        "neu": 67,
-        "lernen": 1246,
-        "aufbau": 134,
+        "neu": 64,
+        "lernen": 1248,
+        "aufbau": 135,
         "sitzt": 1056,
-        "faellig": 2234
+        "faellig": 2235
       },
       "Öffentliches Recht": {
         "total": 1259,
@@ -1494,8 +1498,33 @@ window.NOTION_DATA = {
     ]
   },
   "ankiVerlauf": {
-    "stand": "16.12.2026 23:07",
+    "stand": "17.12.2026 00:10",
     "tage": [
+      {
+        "datum": "2026-12-17",
+        "karten": 3,
+        "neu": 3,
+        "angelegt": 0,
+        "gebiete": [
+          {
+            "fach": "Zivilrecht",
+            "gebiet": "1 BGB AT",
+            "n": 2
+          },
+          {
+            "fach": "Zivilrecht",
+            "gebiet": "2 SchuldR BT",
+            "n": 1
+          }
+        ],
+        "faelle": [
+          {
+            "name": "ZR · 13",
+            "n": 3
+          }
+        ],
+        "faelleAngelegt": []
+      },
       {
         "datum": "2026-12-16",
         "karten": 0,
@@ -2585,66 +2614,6 @@ window.NOTION_DATA = {
           {
             "name": "PolR · Fall 05",
             "n": 17
-          }
-        ]
-      },
-      {
-        "datum": "2026-11-26",
-        "karten": 36,
-        "neu": 23,
-        "angelegt": 9,
-        "gebiete": [
-          {
-            "fach": "Zivilrecht",
-            "gebiet": "3 SachenR",
-            "n": 17
-          },
-          {
-            "fach": "Strafrecht",
-            "gebiet": "StrafR BT",
-            "n": 10
-          },
-          {
-            "fach": "Zivilrecht",
-            "gebiet": "1 BGB AT",
-            "n": 5
-          },
-          {
-            "fach": "Zivilrecht",
-            "gebiet": "2 SchuldR BT",
-            "n": 4
-          }
-        ],
-        "faelle": [
-          {
-            "name": "StGB · Fall 12",
-            "n": 7
-          },
-          {
-            "name": "SachenR · Fall 16",
-            "n": 7
-          },
-          {
-            "name": "SachenR · Fall 19",
-            "n": 7
-          },
-          {
-            "name": "KLK · 2160",
-            "n": 4
-          },
-          {
-            "name": "SachenR · Fall 18",
-            "n": 4
-          },
-          {
-            "name": "SachenR · Fall 17",
-            "n": 3
-          }
-        ],
-        "faelleAngelegt": [
-          {
-            "name": "StGB · Fall 12",
-            "n": 7
           }
         ]
       }
