@@ -1,6 +1,6 @@
-// Automatisch generiert von GitHub Actions
+// Automatisch generiert von sync-notion.py
 window.NOTION_DATA = {
-  "lastSync": "16.12.2026 16:31",
+  "lastSync": "16.12.2026 18:58",
   "anki": {
     "reviewedToday": 0,
     "dueNow": 5949,
@@ -1437,7 +1437,7 @@ window.NOTION_DATA = {
     "stand": "2026-12-16"
   },
   "ankiFach": {
-    "stand": "16.12.2026 15:51",
+    "stand": "16.12.2026 18:58",
     "faecher": {
       "Zivilrecht": {
         "total": 2491,
@@ -1494,7 +1494,7 @@ window.NOTION_DATA = {
     ]
   },
   "ankiVerlauf": {
-    "stand": "16.12.2026 15:51",
+    "stand": "16.12.2026 18:58",
     "tage": [
       {
         "datum": "2026-12-16",
@@ -2206,15 +2206,15 @@ window.NOTION_DATA = {
             "n": 8
           },
           {
-            "name": "ZPOI · Fall 01",
-            "n": 8
-          },
-          {
             "name": "KommunalR · Fall 05",
             "n": 8
           },
           {
             "name": "KLK · 2160",
+            "n": 7
+          },
+          {
+            "name": "ZPOI · Fall 01",
             "n": 7
           },
           {
@@ -2346,7 +2346,7 @@ window.NOTION_DATA = {
         "faelleAngelegt": [
           {
             "name": "ZPOI · Fall 01",
-            "n": 7
+            "n": 6
           }
         ]
       },
@@ -2574,10 +2574,6 @@ window.NOTION_DATA = {
           },
           {
             "name": "SchuldRAT · Fall 18",
-            "n": 3
-          },
-          {
-            "name": "SchuldRBT1 · Fall 01",
             "n": 3
           }
         ],
