@@ -1,6 +1,6 @@
 // Automatisch generiert von sync-notion.py
 window.NOTION_DATA = {
-  "lastSync": "16.12.2026 22:05",
+  "lastSync": "16.12.2026 23:07",
   "anki": {
     "reviewedToday": 0,
     "dueNow": 5949,
@@ -1437,11 +1437,11 @@ window.NOTION_DATA = {
     "stand": "2026-12-16"
   },
   "ankiFach": {
-    "stand": "16.12.2026 22:05",
+    "stand": "16.12.2026 23:07",
     "faecher": {
       "Zivilrecht": {
-        "total": 2498,
-        "neu": 62,
+        "total": 2503,
+        "neu": 67,
         "lernen": 1246,
         "aufbau": 134,
         "sitzt": 1056,
@@ -1494,13 +1494,13 @@ window.NOTION_DATA = {
     ]
   },
   "ankiVerlauf": {
-    "stand": "16.12.2026 22:05",
+    "stand": "16.12.2026 23:07",
     "tage": [
       {
         "datum": "2026-12-16",
         "karten": 0,
         "neu": 0,
-        "angelegt": 39,
+        "angelegt": 44,
         "gebiete": [],
         "faelle": [],
         "faelleAngelegt": [
@@ -1509,16 +1509,16 @@ window.NOTION_DATA = {
             "n": 13
           },
           {
+            "name": "SchuldRAT · Fall 21",
+            "n": 12
+          },
+          {
             "name": "SchuldRAT · Fall 16",
             "n": 10
           },
           {
             "name": "SchuldRAT · Fall 13",
             "n": 9
-          },
-          {
-            "name": "SchuldRAT · Fall 21",
-            "n": 7
           }
         ]
       },
@@ -2652,7 +2652,7 @@ window.NOTION_DATA = {
   },
   "rhythmCheck": {
     "currentWeek": 64,
-    "nachbereitet": 204
+    "nachbereitet": 205
   },
   "cases": [
     {
@@ -4102,8 +4102,8 @@ window.NOTION_DATA = {
     {
       "title": "StPO Fall03",
       "status": "Nicht nachbereitet",
-      "woche": 53,
-      "datum": "2026-10-02",
+      "woche": 65,
+      "datum": "2026-12-23",
       "rechtsgebiet": [
         "StPO"
       ],
@@ -4623,8 +4623,8 @@ window.NOTION_DATA = {
     {
       "title": "SchuldR AT Fall22",
       "status": "Nicht nachbereitet",
-      "woche": 64,
-      "datum": "2026-12-16",
+      "woche": 65,
+      "datum": "2026-12-21",
       "rechtsgebiet": [
         "SchuldR AT"
       ],
@@ -4636,7 +4636,7 @@ window.NOTION_DATA = {
     },
     {
       "title": "SchuldR AT Fall21",
-      "status": "Nicht nachbereitet",
+      "status": "Nachbereitet",
       "woche": 64,
       "datum": "2026-12-16",
       "rechtsgebiet": [
@@ -5085,8 +5085,8 @@ window.NOTION_DATA = {
     {
       "title": "BGB AT Fall08b",
       "status": "Nicht nachbereitet",
-      "woche": null,
-      "datum": null,
+      "woche": 65,
+      "datum": "2026-12-22",
       "rechtsgebiet": [
         "BGB AT"
       ],
@@ -5127,8 +5127,8 @@ window.NOTION_DATA = {
     {
       "title": "BGB AT Fall07",
       "status": "Nicht nachbereitet",
-      "woche": null,
-      "datum": null,
+      "woche": 65,
+      "datum": "2026-12-22",
       "rechtsgebiet": [
         "BGB AT"
       ],
@@ -5141,8 +5141,8 @@ window.NOTION_DATA = {
     {
       "title": "BGB AT Fall06",
       "status": "Nicht nachbereitet",
-      "woche": null,
-      "datum": null,
+      "woche": 65,
+      "datum": "2026-12-21",
       "rechtsgebiet": [
         "BGB AT"
       ],
@@ -5802,8 +5802,8 @@ window.NOTION_DATA = {
     {
       "title": "Europarecht Fall09",
       "status": "Nicht nachbereitet",
-      "woche": null,
-      "datum": null,
+      "woche": 65,
+      "datum": "2026-12-23",
       "rechtsgebiet": [
         "Europarecht"
       ],
@@ -5816,8 +5816,8 @@ window.NOTION_DATA = {
     {
       "title": "Europarecht Fall08",
       "status": "Nicht nachbereitet",
-      "woche": null,
-      "datum": null,
+      "woche": 65,
+      "datum": "2026-12-23",
       "rechtsgebiet": [
         "Europarecht"
       ],
@@ -5830,8 +5830,8 @@ window.NOTION_DATA = {
     {
       "title": "Europarecht Fall07",
       "status": "Nicht nachbereitet",
-      "woche": 28,
-      "datum": "2026-04-10",
+      "woche": 65,
+      "datum": "2026-12-23",
       "rechtsgebiet": [
         "Europarecht"
       ],
@@ -5844,8 +5844,8 @@ window.NOTION_DATA = {
     {
       "title": "Europarecht Fall06",
       "status": "Nicht nachbereitet",
-      "woche": 28,
-      "datum": "2026-04-10",
+      "woche": 65,
+      "datum": "2026-12-23",
       "rechtsgebiet": [
         "Europarecht"
       ],
@@ -7640,7 +7640,7 @@ window.NOTION_DATA = {
     }
   ],
   "stats": {
-    "nachbereitet": 214,
+    "nachbereitet": 215,
     "inBearbeitung": 8,
     "total": 353,
     "klkGesamt": 98,
