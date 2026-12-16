@@ -1,6 +1,6 @@
 // Automatisch generiert von sync-notion.py
 window.NOTION_DATA = {
-  "lastSync": "16.12.2026 12:44",
+  "lastSync": "16.12.2026 13:46",
   "anki": {
     "reviewedToday": 0,
     "dueNow": 5949,
@@ -1437,11 +1437,11 @@ window.NOTION_DATA = {
     "stand": "2026-12-16"
   },
   "ankiFach": {
-    "stand": "16.12.2026 12:44",
+    "stand": "16.12.2026 13:46",
     "faecher": {
       "Zivilrecht": {
-        "total": 2467,
-        "neu": 31,
+        "total": 2478,
+        "neu": 42,
         "lernen": 1246,
         "aufbau": 134,
         "sitzt": 1056,
@@ -1494,19 +1494,23 @@ window.NOTION_DATA = {
     ]
   },
   "ankiVerlauf": {
-    "stand": "16.12.2026 12:44",
+    "stand": "16.12.2026 13:46",
     "tage": [
       {
         "datum": "2026-12-16",
         "karten": 0,
         "neu": 0,
-        "angelegt": 8,
+        "angelegt": 19,
         "gebiete": [],
         "faelle": [],
         "faelleAngelegt": [
           {
+            "name": "SchuldRAT · Fall 16",
+            "n": 10
+          },
+          {
             "name": "SchuldRAT · Fall 13",
-            "n": 8
+            "n": 9
           }
         ]
       },
@@ -2644,7 +2648,7 @@ window.NOTION_DATA = {
   },
   "rhythmCheck": {
     "currentWeek": 64,
-    "nachbereitet": 201
+    "nachbereitet": 203
   },
   "cases": [
     {
@@ -4615,8 +4619,8 @@ window.NOTION_DATA = {
     {
       "title": "SchuldR AT Fall22",
       "status": "Nicht nachbereitet",
-      "woche": null,
-      "datum": null,
+      "woche": 64,
+      "datum": "2026-12-16",
       "rechtsgebiet": [
         "SchuldR AT"
       ],
@@ -4698,7 +4702,7 @@ window.NOTION_DATA = {
     },
     {
       "title": "SchuldR AT Fall16",
-      "status": "Nicht nachbereitet",
+      "status": "Nachbereitet",
       "woche": 64,
       "datum": "2026-12-16",
       "rechtsgebiet": [
@@ -4740,7 +4744,7 @@ window.NOTION_DATA = {
     },
     {
       "title": "SchuldR AT Fall13",
-      "status": "Nicht nachbereitet",
+      "status": "Nachbereitet",
       "woche": 64,
       "datum": "2026-12-16",
       "rechtsgebiet": [
@@ -7632,7 +7636,7 @@ window.NOTION_DATA = {
     }
   ],
   "stats": {
-    "nachbereitet": 211,
+    "nachbereitet": 213,
     "inBearbeitung": 8,
     "total": 353,
     "klkGesamt": 98,
