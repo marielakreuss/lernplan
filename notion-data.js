@@ -1,6 +1,6 @@
 // Automatisch generiert von sync-notion.py
 window.NOTION_DATA = {
-  "lastSync": "16.12.2026 14:49",
+  "lastSync": "16.12.2026 15:51",
   "anki": {
     "reviewedToday": 0,
     "dueNow": 5949,
@@ -1437,11 +1437,11 @@ window.NOTION_DATA = {
     "stand": "2026-12-16"
   },
   "ankiFach": {
-    "stand": "16.12.2026 14:49",
+    "stand": "16.12.2026 15:51",
     "faecher": {
       "Zivilrecht": {
-        "total": 2479,
-        "neu": 43,
+        "total": 2491,
+        "neu": 55,
         "lernen": 1246,
         "aufbau": 134,
         "sitzt": 1056,
@@ -1494,16 +1494,20 @@ window.NOTION_DATA = {
     ]
   },
   "ankiVerlauf": {
-    "stand": "16.12.2026 14:49",
+    "stand": "16.12.2026 15:51",
     "tage": [
       {
         "datum": "2026-12-16",
         "karten": 0,
         "neu": 0,
-        "angelegt": 20,
+        "angelegt": 32,
         "gebiete": [],
         "faelle": [],
         "faelleAngelegt": [
+          {
+            "name": "SchuldRAT · Fall 20",
+            "n": 13
+          },
           {
             "name": "SchuldRAT · Fall 16",
             "n": 10
@@ -2648,7 +2652,7 @@ window.NOTION_DATA = {
   },
   "rhythmCheck": {
     "currentWeek": 64,
-    "nachbereitet": 203
+    "nachbereitet": 204
   },
   "cases": [
     {
@@ -4646,7 +4650,7 @@ window.NOTION_DATA = {
     },
     {
       "title": "SchuldR AT Fall20",
-      "status": "Nicht nachbereitet",
+      "status": "Nachbereitet",
       "woche": 64,
       "datum": "2026-12-16",
       "rechtsgebiet": [
@@ -7636,7 +7640,7 @@ window.NOTION_DATA = {
     }
   ],
   "stats": {
-    "nachbereitet": 213,
+    "nachbereitet": 214,
     "inBearbeitung": 8,
     "total": 353,
     "klkGesamt": 98,
