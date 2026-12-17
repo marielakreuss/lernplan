@@ -1,9 +1,9 @@
-// Automatisch generiert von GitHub Actions
+// Automatisch generiert von sync-notion.py
 window.NOTION_DATA = {
-  "lastSync": "17.12.2026 12:09",
+  "lastSync": "17.12.2026 13:57",
   "anki": {
-    "reviewedToday": 0,
-    "dueNow": 6006,
+    "reviewedToday": 19,
+    "dueNow": 6002,
     "history": [
       {
         "date": "2025-09-29",
@@ -1435,13 +1435,13 @@ window.NOTION_DATA = {
       },
       {
         "date": "2026-12-17",
-        "count": 57
+        "count": 76
       }
     ],
     "stand": "2026-12-17"
   },
   "ankiFach": {
-    "stand": "17.12.2026 11:03",
+    "stand": "17.12.2026 13:57",
     "faecher": {
       "Zivilrecht": {
         "total": 2503,
@@ -1454,10 +1454,10 @@ window.NOTION_DATA = {
       "Öffentliches Recht": {
         "total": 1259,
         "neu": 21,
-        "lernen": 828,
-        "aufbau": 160,
+        "lernen": 830,
+        "aufbau": 158,
         "sitzt": 250,
-        "faellig": 1146
+        "faellig": 1142
       },
       "Strafrecht": {
         "total": 827,
@@ -1498,11 +1498,11 @@ window.NOTION_DATA = {
     ]
   },
   "ankiVerlauf": {
-    "stand": "17.12.2026 11:03",
+    "stand": "17.12.2026 13:57",
     "tage": [
       {
         "datum": "2026-12-17",
-        "karten": 55,
+        "karten": 69,
         "neu": 55,
         "angelegt": 0,
         "gebiete": [
@@ -1515,6 +1515,11 @@ window.NOTION_DATA = {
             "fach": "Zivilrecht",
             "gebiet": "2 SchuldR BT",
             "n": 17
+          },
+          {
+            "fach": "Öffentliches Recht",
+            "gebiet": "2 Staatsrecht",
+            "n": 14
           },
           {
             "fach": "Zivilrecht",
@@ -1548,6 +1553,18 @@ window.NOTION_DATA = {
           {
             "name": "SchuldRAT · Fall 13",
             "n": 9
+          },
+          {
+            "name": "EuropaR · Fall 05",
+            "n": 5
+          },
+          {
+            "name": "VerfR · Fall 02",
+            "n": 4
+          },
+          {
+            "name": "VerfR · Fall 05",
+            "n": 3
           }
         ],
         "faelleAngelegt": []
