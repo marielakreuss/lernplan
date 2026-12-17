@@ -1,6 +1,6 @@
-// Automatisch generiert von GitHub Actions
+// Automatisch generiert von sync-notion.py
 window.NOTION_DATA = {
-  "lastSync": "17.12.2026 08:35",
+  "lastSync": "17.12.2026 11:03",
   "anki": {
     "reviewedToday": 0,
     "dueNow": 6006,
@@ -1441,7 +1441,7 @@ window.NOTION_DATA = {
     "stand": "2026-12-17"
   },
   "ankiFach": {
-    "stand": "17.12.2026 08:58",
+    "stand": "17.12.2026 11:03",
     "faecher": {
       "Zivilrecht": {
         "total": 2503,
@@ -1498,7 +1498,7 @@ window.NOTION_DATA = {
     ]
   },
   "ankiVerlauf": {
-    "stand": "17.12.2026 08:58",
+    "stand": "17.12.2026 11:03",
     "tage": [
       {
         "datum": "2026-12-17",
@@ -3016,7 +3016,7 @@ window.NOTION_DATA = {
       ],
       "fach": "Öffentliches Recht",
       "typ": "Klausurenkurs",
-      "bewertung": null,
+      "bewertung": 4,
       "abgegeben": true,
       "url": "https://app.notion.com/p/Konrad-5-Landwirtschaft-und-Geld-3e5539e733aa81d4a6f3d7f3ef8b1164"
     },
@@ -3093,7 +3093,7 @@ window.NOTION_DATA = {
       ],
       "fach": "Öffentliches Recht",
       "typ": "Klausurenkurs",
-      "bewertung": null,
+      "bewertung": 4,
       "abgegeben": true,
       "url": "https://app.notion.com/p/Konrad-6-Kampfhund-Leila-3e5539e733aa81eb943dfabd655fd9d1"
     },
