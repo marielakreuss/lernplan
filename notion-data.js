@@ -1,6 +1,6 @@
-// Automatisch generiert von sync-notion.py
+// Automatisch generiert von GitHub Actions
 window.NOTION_DATA = {
-  "lastSync": "17.12.2026 08:58",
+  "lastSync": "17.12.2026 08:35",
   "anki": {
     "reviewedToday": 0,
     "dueNow": 6006,
@@ -2735,7 +2735,11 @@ window.NOTION_DATA = {
       "status": "Nicht nachbereitet",
       "woche": 64,
       "datum": "2026-12-17",
-      "rechtsgebiet": [],
+      "rechtsgebiet": [
+        "HGB",
+        "BGB AT",
+        "SchuldR AT"
+      ],
       "fach": "Zivilrecht",
       "typ": "Klausurenkurs",
       "bewertung": null,
