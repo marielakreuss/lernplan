@@ -1,9 +1,9 @@
-// Automatisch generiert von GitHub Actions
+// Automatisch generiert von sync-notion.py
 window.NOTION_DATA = {
-  "lastSync": "17.12.2026 01:12",
+  "lastSync": "17.12.2026 08:58",
   "anki": {
-    "reviewedToday": 3,
-    "dueNow": 5950,
+    "reviewedToday": 0,
+    "dueNow": 6006,
     "history": [
       {
         "date": "2025-09-29",
@@ -1435,21 +1435,21 @@ window.NOTION_DATA = {
       },
       {
         "date": "2026-12-17",
-        "count": 3
+        "count": 57
       }
     ],
     "stand": "2026-12-17"
   },
   "ankiFach": {
-    "stand": "17.12.2026 00:10",
+    "stand": "17.12.2026 08:58",
     "faecher": {
       "Zivilrecht": {
         "total": 2503,
-        "neu": 64,
-        "lernen": 1248,
+        "neu": 12,
+        "lernen": 1300,
         "aufbau": 135,
         "sitzt": 1056,
-        "faellig": 2235
+        "faellig": 2290
       },
       "Öffentliches Recht": {
         "total": 1259,
@@ -1465,7 +1465,7 @@ window.NOTION_DATA = {
         "lernen": 716,
         "aufbau": 15,
         "sitzt": 96,
-        "faellig": 804
+        "faellig": 805
       }
     }
   },
@@ -1498,29 +1498,56 @@ window.NOTION_DATA = {
     ]
   },
   "ankiVerlauf": {
-    "stand": "17.12.2026 00:10",
+    "stand": "17.12.2026 08:58",
     "tage": [
       {
         "datum": "2026-12-17",
-        "karten": 3,
-        "neu": 3,
+        "karten": 55,
+        "neu": 55,
         "angelegt": 0,
         "gebiete": [
           {
             "fach": "Zivilrecht",
-            "gebiet": "1 BGB AT",
-            "n": 2
+            "gebiet": "2 SchuldR AT",
+            "n": 18
           },
           {
             "fach": "Zivilrecht",
             "gebiet": "2 SchuldR BT",
-            "n": 1
+            "n": 17
+          },
+          {
+            "fach": "Zivilrecht",
+            "gebiet": "1 BGB AT",
+            "n": 9
+          },
+          {
+            "fach": "Zivilrecht",
+            "gebiet": "9 GesellschaftsR",
+            "n": 7
+          },
+          {
+            "fach": "Zivilrecht",
+            "gebiet": "3 SachenR",
+            "n": 4
           }
         ],
         "faelle": [
           {
             "name": "ZR · 13",
-            "n": 3
+            "n": 23
+          },
+          {
+            "name": "SchuldRAT · Fall 20",
+            "n": 13
+          },
+          {
+            "name": "SchuldRAT · Fall 16",
+            "n": 10
+          },
+          {
+            "name": "SchuldRAT · Fall 13",
+            "n": 9
           }
         ],
         "faelleAngelegt": []
@@ -2549,14 +2576,14 @@ window.NOTION_DATA = {
       },
       {
         "datum": "2026-11-27",
-        "karten": 60,
-        "neu": 31,
+        "karten": 52,
+        "neu": 28,
         "angelegt": 18,
         "gebiete": [
           {
             "fach": "Zivilrecht",
             "gebiet": "2 SchuldR AT",
-            "n": 21
+            "n": 20
           },
           {
             "fach": "Öffentliches Recht",
@@ -2566,12 +2593,12 @@ window.NOTION_DATA = {
           {
             "fach": "Zivilrecht",
             "gebiet": "3 SachenR",
-            "n": 15
+            "n": 10
           },
           {
             "fach": "Zivilrecht",
             "gebiet": "2 SchuldR BT",
-            "n": 5
+            "n": 3
           },
           {
             "fach": "Zivilrecht",
@@ -2590,16 +2617,12 @@ window.NOTION_DATA = {
             "n": 17
           },
           {
-            "name": "KLK · 2160",
-            "n": 7
-          },
-          {
             "name": "SachenR · Fall 19",
-            "n": 7
+            "n": 6
           },
           {
-            "name": "SachenR · Fall 17",
-            "n": 6
+            "name": "KLK · 2160",
+            "n": 5
           },
           {
             "name": "SchuldRAT · Fall 11",
