@@ -1,6 +1,6 @@
 // Automatisch generiert von sync-notion.py
 window.NOTION_DATA = {
-  "lastSync": "18.12.2026 07:06",
+  "lastSync": "18.12.2026 10:49",
   "anki": {
     "reviewedToday": 0,
     "dueNow": 6011,
@@ -1441,7 +1441,7 @@ window.NOTION_DATA = {
     "stand": "2026-12-18"
   },
   "ankiFach": {
-    "stand": "18.12.2026 07:06",
+    "stand": "18.12.2026 10:49",
     "faecher": {
       "Zivilrecht": {
         "total": 2503,
@@ -1452,8 +1452,8 @@ window.NOTION_DATA = {
         "faellig": 2293
       },
       "Öffentliches Recht": {
-        "total": 1259,
-        "neu": 21,
+        "total": 1260,
+        "neu": 22,
         "lernen": 830,
         "aufbau": 158,
         "sitzt": 250,
@@ -1498,8 +1498,17 @@ window.NOTION_DATA = {
     ]
   },
   "ankiVerlauf": {
-    "stand": "18.12.2026 07:06",
+    "stand": "18.12.2026 10:49",
     "tage": [
+      {
+        "datum": "2026-12-18",
+        "karten": 0,
+        "neu": 0,
+        "angelegt": 1,
+        "gebiete": [],
+        "faelle": [],
+        "faelleAngelegt": []
+      },
       {
         "datum": "2026-12-17",
         "karten": 69,
