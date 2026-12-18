@@ -1,9 +1,9 @@
-// Automatisch generiert von GitHub Actions
+// Automatisch generiert von sync-notion.py
 window.NOTION_DATA = {
-  "lastSync": "17.12.2026 23:15",
+  "lastSync": "18.12.2026 07:06",
   "anki": {
-    "reviewedToday": 19,
-    "dueNow": 6002,
+    "reviewedToday": 0,
+    "dueNow": 6011,
     "history": [
       {
         "date": "2025-09-29",
@@ -1438,10 +1438,10 @@ window.NOTION_DATA = {
         "count": 76
       }
     ],
-    "stand": "2026-12-17"
+    "stand": "2026-12-18"
   },
   "ankiFach": {
-    "stand": "17.12.2026 23:23",
+    "stand": "18.12.2026 07:06",
     "faecher": {
       "Zivilrecht": {
         "total": 2503,
@@ -1449,7 +1449,7 @@ window.NOTION_DATA = {
         "lernen": 1300,
         "aufbau": 135,
         "sitzt": 1056,
-        "faellig": 2290
+        "faellig": 2293
       },
       "Öffentliches Recht": {
         "total": 1259,
@@ -1457,7 +1457,7 @@ window.NOTION_DATA = {
         "lernen": 830,
         "aufbau": 158,
         "sitzt": 250,
-        "faellig": 1142
+        "faellig": 1148
       },
       "Strafrecht": {
         "total": 827,
@@ -1498,7 +1498,7 @@ window.NOTION_DATA = {
     ]
   },
   "ankiVerlauf": {
-    "stand": "17.12.2026 23:23",
+    "stand": "18.12.2026 07:06",
     "tage": [
       {
         "datum": "2026-12-17",
@@ -2590,72 +2590,6 @@ window.NOTION_DATA = {
           }
         ],
         "faelleAngelegt": []
-      },
-      {
-        "datum": "2026-11-27",
-        "karten": 52,
-        "neu": 28,
-        "angelegt": 18,
-        "gebiete": [
-          {
-            "fach": "Zivilrecht",
-            "gebiet": "2 SchuldR AT",
-            "n": 20
-          },
-          {
-            "fach": "Öffentliches Recht",
-            "gebiet": "8 Polizei- und SicherheitsR",
-            "n": 16
-          },
-          {
-            "fach": "Zivilrecht",
-            "gebiet": "3 SachenR",
-            "n": 10
-          },
-          {
-            "fach": "Zivilrecht",
-            "gebiet": "2 SchuldR BT",
-            "n": 3
-          },
-          {
-            "fach": "Zivilrecht",
-            "gebiet": "1 BGB AT",
-            "n": 2
-          },
-          {
-            "fach": "Öffentliches Recht",
-            "gebiet": "5 VerwaltungsR AT",
-            "n": 1
-          }
-        ],
-        "faelle": [
-          {
-            "name": "PolR · Fall 05",
-            "n": 17
-          },
-          {
-            "name": "SachenR · Fall 19",
-            "n": 6
-          },
-          {
-            "name": "KLK · 2160",
-            "n": 5
-          },
-          {
-            "name": "SchuldRAT · Fall 11",
-            "n": 3
-          },
-          {
-            "name": "SchuldRAT · Fall 18",
-            "n": 3
-          }
-        ],
-        "faelleAngelegt": [
-          {
-            "name": "PolR · Fall 05",
-            "n": 17
-          }
-        ]
       }
     ]
   },
