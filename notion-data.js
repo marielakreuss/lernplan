@@ -1,9 +1,9 @@
-// Automatisch generiert von GitHub Actions
+// Automatisch generiert von sync-notion.py
 window.NOTION_DATA = {
-  "lastSync": "19.12.2026 11:16",
+  "lastSync": "19.12.2026 21:44",
   "anki": {
     "reviewedToday": 0,
-    "dueNow": 6014,
+    "dueNow": 6025,
     "history": [
       {
         "date": "2025-09-29",
@@ -1441,7 +1441,7 @@ window.NOTION_DATA = {
     "stand": "2026-12-19"
   },
   "ankiFach": {
-    "stand": "19.12.2026 09:40",
+    "stand": "19.12.2026 21:44",
     "faecher": {
       "Zivilrecht": {
         "total": 2503,
@@ -1449,7 +1449,7 @@ window.NOTION_DATA = {
         "lernen": 1300,
         "aufbau": 135,
         "sitzt": 1056,
-        "faellig": 2295
+        "faellig": 2306
       },
       "Öffentliches Recht": {
         "total": 1260,
@@ -1498,7 +1498,7 @@ window.NOTION_DATA = {
     ]
   },
   "ankiVerlauf": {
-    "stand": "19.12.2026 09:40",
+    "stand": "19.12.2026 21:44",
     "tage": [
       {
         "datum": "2026-12-18",
