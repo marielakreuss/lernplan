@@ -1,6 +1,6 @@
-// Automatisch generiert von sync-notion.py
+// Automatisch generiert von GitHub Actions
 window.NOTION_DATA = {
-  "lastSync": "19.12.2026 21:44",
+  "lastSync": "19.12.2026 22:38",
   "anki": {
     "reviewedToday": 0,
     "dueNow": 6025,
@@ -2886,11 +2886,15 @@ window.NOTION_DATA = {
       "status": "Nicht nachbereitet",
       "woche": 64,
       "datum": "2026-12-19",
-      "rechtsgebiet": [],
+      "rechtsgebiet": [
+        "SachenR",
+        "SchuldR BT 2",
+        "SchuldR AT"
+      ],
       "fach": "Zivilrecht",
       "typ": "Klausurenkurs",
       "bewertung": null,
-      "abgegeben": false,
+      "abgegeben": true,
       "url": "https://app.notion.com/p/UKK-1492-3e5539e733aa81d18908ed8499dfe8d3"
     },
     {
@@ -7529,6 +7533,6 @@ window.NOTION_DATA = {
     "inBearbeitung": 8,
     "total": 353,
     "klkGesamt": 98,
-    "klkAbgegeben": 45
+    "klkAbgegeben": 46
   }
 };
