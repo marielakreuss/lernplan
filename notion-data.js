@@ -1,9 +1,9 @@
-// Automatisch generiert von GitHub Actions
+// Automatisch generiert von sync-notion.py
 window.NOTION_DATA = {
-  "lastSync": "18.12.2026 23:13",
+  "lastSync": "19.12.2026 09:40",
   "anki": {
     "reviewedToday": 0,
-    "dueNow": 6011,
+    "dueNow": 6014,
     "history": [
       {
         "date": "2025-09-29",
@@ -1438,10 +1438,10 @@ window.NOTION_DATA = {
         "count": 76
       }
     ],
-    "stand": "2026-12-18"
+    "stand": "2026-12-19"
   },
   "ankiFach": {
-    "stand": "18.12.2026 17:52",
+    "stand": "19.12.2026 09:40",
     "faecher": {
       "Zivilrecht": {
         "total": 2503,
@@ -1449,7 +1449,7 @@ window.NOTION_DATA = {
         "lernen": 1300,
         "aufbau": 135,
         "sitzt": 1056,
-        "faellig": 2293
+        "faellig": 2295
       },
       "Öffentliches Recht": {
         "total": 1260,
@@ -1457,7 +1457,7 @@ window.NOTION_DATA = {
         "lernen": 830,
         "aufbau": 158,
         "sitzt": 250,
-        "faellig": 1148
+        "faellig": 1149
       },
       "Strafrecht": {
         "total": 827,
@@ -1498,7 +1498,7 @@ window.NOTION_DATA = {
     ]
   },
   "ankiVerlauf": {
-    "stand": "18.12.2026 17:52",
+    "stand": "19.12.2026 09:40",
     "tage": [
       {
         "datum": "2026-12-18",
@@ -2524,77 +2524,6 @@ window.NOTION_DATA = {
           },
           {
             "name": "KLK · 2160",
-            "n": 3
-          }
-        ],
-        "faelleAngelegt": []
-      },
-      {
-        "datum": "2026-11-28",
-        "karten": 60,
-        "neu": 5,
-        "angelegt": 0,
-        "gebiete": [
-          {
-            "fach": "Öffentliches Recht",
-            "gebiet": "8 Polizei- und SicherheitsR",
-            "n": 28
-          },
-          {
-            "fach": "Öffentliches Recht",
-            "gebiet": "6 KommunalR",
-            "n": 12
-          },
-          {
-            "fach": "Öffentliches Recht",
-            "gebiet": "5 VerwaltungsR AT",
-            "n": 11
-          },
-          {
-            "fach": "Zivilrecht",
-            "gebiet": "3 SachenR",
-            "n": 4
-          },
-          {
-            "fach": "Öffentliches Recht",
-            "gebiet": "3 Grundrechte",
-            "n": 2
-          },
-          {
-            "fach": "Strafrecht",
-            "gebiet": "StPO",
-            "n": 1
-          },
-          {
-            "fach": "Strafrecht",
-            "gebiet": "StrafR BT",
-            "n": 1
-          },
-          {
-            "fach": "Zivilrecht",
-            "gebiet": "2 SchuldR BT",
-            "n": 1
-          }
-        ],
-        "faelle": [
-          {
-            "name": "PolR · Fall 05",
-            "n": 18
-          },
-          {
-            "name": "KommunalR · Fall 09",
-            "n": 11
-          },
-          {
-            "name": "UKK · 2309",
-            "n": 9
-          },
-          {
-            "name": "PolR · Fall 04",
-            "n": 6
-          },
-          {
-            "name": "PolR · Fall 01",
             "n": 3
           }
         ],
