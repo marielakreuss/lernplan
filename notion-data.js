@@ -1,17 +1,25 @@
-// Automatisch generiert von GitHub Actions
+// Automatisch generiert von sync-notion.py
 window.NOTION_DATA = {
-  "lastSync": "21.12.2026 13:54",
+  "lastSync": "21.12.2026 16:25",
   "anki": {
-    "reviewedToday": 77,
-    "dueNow": 5989,
+    "reviewedToday": 4,
+    "dueNow": 6009,
     "history": [
       {
+        "date": "2025-09-29",
+        "count": 53
+      },
+      {
+        "date": "2025-09-30",
+        "count": 55
+      },
+      {
         "date": "2025-10-01",
-        "count": 2
+        "count": 66
       },
       {
         "date": "2025-10-02",
-        "count": 7
+        "count": 46
       },
       {
         "date": "2025-10-04",
@@ -19,171 +27,175 @@ window.NOTION_DATA = {
       },
       {
         "date": "2025-10-05",
-        "count": 102
+        "count": 161
       },
       {
         "date": "2025-10-06",
-        "count": 57
-      },
-      {
-        "date": "2025-10-07",
-        "count": 30
-      },
-      {
-        "date": "2025-10-08",
-        "count": 46
-      },
-      {
-        "date": "2025-10-09",
-        "count": 104
-      },
-      {
-        "date": "2025-10-10",
         "count": 75
       },
       {
+        "date": "2025-10-07",
+        "count": 60
+      },
+      {
+        "date": "2025-10-08",
+        "count": 113
+      },
+      {
+        "date": "2025-10-09",
+        "count": 149
+      },
+      {
+        "date": "2025-10-10",
+        "count": 126
+      },
+      {
         "date": "2025-10-12",
-        "count": 23
+        "count": 55
       },
       {
         "date": "2025-10-13",
-        "count": 19
+        "count": 49
       },
       {
         "date": "2025-10-14",
-        "count": 68
+        "count": 139
       },
       {
         "date": "2025-10-15",
-        "count": 27
+        "count": 54
       },
       {
         "date": "2025-10-16",
-        "count": 23
+        "count": 31
       },
       {
         "date": "2025-10-17",
-        "count": 18
+        "count": 31
       },
       {
         "date": "2025-10-19",
-        "count": 29
-      },
-      {
-        "date": "2025-10-20",
-        "count": 2
-      },
-      {
-        "date": "2025-10-21",
-        "count": 74
-      },
-      {
-        "date": "2025-10-22",
-        "count": 133
-      },
-      {
-        "date": "2025-10-23",
-        "count": 30
-      },
-      {
-        "date": "2025-10-24",
-        "count": 103
-      },
-      {
-        "date": "2025-10-26",
-        "count": 77
-      },
-      {
-        "date": "2025-10-27",
-        "count": 39
-      },
-      {
-        "date": "2025-10-28",
-        "count": 26
-      },
-      {
-        "date": "2025-10-29",
-        "count": 37
-      },
-      {
-        "date": "2025-10-30",
-        "count": 72
-      },
-      {
-        "date": "2025-10-31",
-        "count": 52
-      },
-      {
-        "date": "2025-11-02",
         "count": 58
       },
       {
-        "date": "2025-11-03",
-        "count": 59
+        "date": "2025-10-20",
+        "count": 6
       },
       {
-        "date": "2025-11-04",
-        "count": 155
+        "date": "2025-10-21",
+        "count": 141
       },
       {
-        "date": "2025-11-05",
-        "count": 137
+        "date": "2025-10-22",
+        "count": 170
       },
       {
-        "date": "2025-11-06",
-        "count": 94
+        "date": "2025-10-23",
+        "count": 36
       },
       {
-        "date": "2025-11-07",
-        "count": 42
+        "date": "2025-10-24",
+        "count": 172
       },
       {
-        "date": "2025-11-09",
-        "count": 128
+        "date": "2025-10-26",
+        "count": 120
       },
       {
-        "date": "2025-11-10",
-        "count": 70
+        "date": "2025-10-27",
+        "count": 62
       },
       {
-        "date": "2025-11-11",
+        "date": "2025-10-28",
+        "count": 38
+      },
+      {
+        "date": "2025-10-29",
+        "count": 60
+      },
+      {
+        "date": "2025-10-30",
+        "count": 101
+      },
+      {
+        "date": "2025-10-31",
+        "count": 63
+      },
+      {
+        "date": "2025-11-02",
         "count": 61
       },
       {
+        "date": "2025-11-03",
+        "count": 102
+      },
+      {
+        "date": "2025-11-04",
+        "count": 168
+      },
+      {
+        "date": "2025-11-05",
+        "count": 164
+      },
+      {
+        "date": "2025-11-06",
+        "count": 133
+      },
+      {
+        "date": "2025-11-07",
+        "count": 62
+      },
+      {
+        "date": "2025-11-09",
+        "count": 130
+      },
+      {
+        "date": "2025-11-10",
+        "count": 125
+      },
+      {
+        "date": "2025-11-11",
+        "count": 83
+      },
+      {
         "date": "2025-11-12",
-        "count": 4
+        "count": 22
       },
       {
         "date": "2025-11-13",
-        "count": 108
+        "count": 196
       },
       {
         "date": "2025-11-14",
         "count": 79
       },
       {
+        "date": "2025-11-16",
+        "count": 17
+      },
+      {
         "date": "2025-11-17",
-        "count": 124
+        "count": 203
       },
       {
         "date": "2025-11-18",
-        "count": 55
+        "count": 116
       },
       {
         "date": "2025-11-19",
-        "count": 19
+        "count": 38
       },
       {
         "date": "2025-11-20",
-        "count": 61
+        "count": 86
       },
       {
         "date": "2025-11-21",
-        "count": 1
+        "count": 90
       },
       {
         "date": "2025-11-23",
-        "count": 8
+        "count": 57
       },
       {
         "date": "2025-11-24",
@@ -191,23 +203,23 @@ window.NOTION_DATA = {
       },
       {
         "date": "2025-11-25",
-        "count": 25
+        "count": 66
       },
       {
         "date": "2025-11-26",
-        "count": 38
+        "count": 71
       },
       {
         "date": "2025-11-28",
-        "count": 2
+        "count": 66
       },
       {
         "date": "2025-11-29",
-        "count": 132
+        "count": 208
       },
       {
         "date": "2025-11-30",
-        "count": 11
+        "count": 98
       },
       {
         "date": "2025-12-01",
@@ -215,11 +227,11 @@ window.NOTION_DATA = {
       },
       {
         "date": "2025-12-02",
-        "count": 1
+        "count": 46
       },
       {
         "date": "2025-12-03",
-        "count": 80
+        "count": 82
       },
       {
         "date": "2025-12-04",
@@ -227,7 +239,7 @@ window.NOTION_DATA = {
       },
       {
         "date": "2025-12-05",
-        "count": 57
+        "count": 64
       },
       {
         "date": "2025-12-07",
@@ -239,15 +251,23 @@ window.NOTION_DATA = {
       },
       {
         "date": "2025-12-09",
-        "count": 3
+        "count": 114
       },
       {
         "date": "2025-12-10",
         "count": 103
       },
       {
+        "date": "2025-12-12",
+        "count": 22
+      },
+      {
         "date": "2025-12-13",
         "count": 135
+      },
+      {
+        "date": "2025-12-14",
+        "count": 100
       },
       {
         "date": "2025-12-15",
@@ -255,7 +275,11 @@ window.NOTION_DATA = {
       },
       {
         "date": "2025-12-16",
-        "count": 2
+        "count": 81
+      },
+      {
+        "date": "2025-12-17",
+        "count": 97
       },
       {
         "date": "2025-12-19",
@@ -282,16 +306,32 @@ window.NOTION_DATA = {
         "count": 188
       },
       {
+        "date": "2025-12-29",
+        "count": 101
+      },
+      {
         "date": "2025-12-30",
         "count": 9
       },
       {
         "date": "2025-12-31",
-        "count": 66
+        "count": 85
+      },
+      {
+        "date": "2026-01-02",
+        "count": 108
+      },
+      {
+        "date": "2026-01-04",
+        "count": 81
       },
       {
         "date": "2026-01-05",
         "count": 54
+      },
+      {
+        "date": "2026-01-06",
+        "count": 73
       },
       {
         "date": "2026-01-07",
@@ -303,7 +343,7 @@ window.NOTION_DATA = {
       },
       {
         "date": "2026-01-10",
-        "count": 89
+        "count": 91
       },
       {
         "date": "2026-01-11",
@@ -331,7 +371,7 @@ window.NOTION_DATA = {
       },
       {
         "date": "2026-01-19",
-        "count": 18
+        "count": 116
       },
       {
         "date": "2026-01-20",
@@ -375,7 +415,7 @@ window.NOTION_DATA = {
       },
       {
         "date": "2026-02-01",
-        "count": 8
+        "count": 41
       },
       {
         "date": "2026-02-02",
@@ -407,59 +447,59 @@ window.NOTION_DATA = {
       },
       {
         "date": "2026-02-10",
-        "count": 64
-      },
-      {
-        "date": "2026-02-11",
-        "count": 64
-      },
-      {
-        "date": "2026-02-12",
-        "count": 42
-      },
-      {
-        "date": "2026-02-14",
-        "count": 93
-      },
-      {
-        "date": "2026-02-15",
-        "count": 59
-      },
-      {
-        "date": "2026-02-16",
-        "count": 104
-      },
-      {
-        "date": "2026-02-17",
         "count": 131
       },
       {
+        "date": "2026-02-11",
+        "count": 90
+      },
+      {
+        "date": "2026-02-12",
+        "count": 60
+      },
+      {
+        "date": "2026-02-14",
+        "count": 100
+      },
+      {
+        "date": "2026-02-15",
+        "count": 69
+      },
+      {
+        "date": "2026-02-16",
+        "count": 106
+      },
+      {
+        "date": "2026-02-17",
+        "count": 158
+      },
+      {
         "date": "2026-02-19",
-        "count": 107
+        "count": 124
       },
       {
         "date": "2026-02-20",
-        "count": 111
+        "count": 124
       },
       {
         "date": "2026-02-21",
-        "count": 37
+        "count": 40
       },
       {
         "date": "2026-02-22",
-        "count": 36
+        "count": 47
       },
       {
         "date": "2026-02-23",
-        "count": 63
+        "count": 70
       },
       {
         "date": "2026-02-24",
-        "count": 92
+        "count": 101
       },
       {
         "date": "2026-02-25",
-        "count": 140
+        "count": 149
       },
       {
         "date": "2026-02-26",
@@ -467,23 +507,23 @@ window.NOTION_DATA = {
       },
       {
         "date": "2026-02-27",
-        "count": 76
+        "count": 87
       },
       {
         "date": "2026-02-28",
-        "count": 57
+        "count": 58
       },
       {
         "date": "2026-03-02",
-        "count": 56
+        "count": 61
       },
       {
         "date": "2026-03-03",
-        "count": 19
+        "count": 80
       },
       {
         "date": "2026-03-04",
-        "count": 40
+        "count": 80
       },
       {
         "date": "2026-03-05",
@@ -491,15 +531,15 @@ window.NOTION_DATA = {
       },
       {
         "date": "2026-03-06",
-        "count": 123
+        "count": 153
       },
       {
         "date": "2026-03-07",
-        "count": 158
+        "count": 181
       },
       {
         "date": "2026-03-09",
-        "count": 149
+        "count": 164
       },
       {
         "date": "2026-03-10",
@@ -515,15 +555,15 @@ window.NOTION_DATA = {
       },
       {
         "date": "2026-03-13",
-        "count": 42
+        "count": 84
       },
       {
         "date": "2026-03-15",
-        "count": 184
+        "count": 204
       },
       {
         "date": "2026-03-16",
-        "count": 171
+        "count": 183
       },
       {
         "date": "2026-03-17",
@@ -531,19 +571,19 @@ window.NOTION_DATA = {
       },
       {
         "date": "2026-03-18",
-        "count": 175
+        "count": 187
       },
       {
         "date": "2026-03-19",
-        "count": 145
+        "count": 150
       },
       {
         "date": "2026-03-20",
-        "count": 142
+        "count": 145
       },
       {
         "date": "2026-03-21",
-        "count": 145
+        "count": 151
       },
       {
         "date": "2026-03-22",
@@ -551,11 +591,11 @@ window.NOTION_DATA = {
       },
       {
         "date": "2026-03-23",
-        "count": 90
+        "count": 93
       },
       {
         "date": "2026-03-24",
-        "count": 82
+        "count": 91
       },
       {
         "date": "2026-03-25",
@@ -575,19 +615,19 @@ window.NOTION_DATA = {
       },
       {
         "date": "2026-03-29",
-        "count": 186
+        "count": 212
       },
       {
         "date": "2026-03-30",
-        "count": 86
+        "count": 94
       },
       {
         "date": "2026-03-31",
-        "count": 98
+        "count": 103
       },
       {
         "date": "2026-04-01",
-        "count": 91
+        "count": 96
       },
       {
         "date": "2026-04-02",
@@ -595,11 +635,11 @@ window.NOTION_DATA = {
       },
       {
         "date": "2026-04-03",
-        "count": 192
+        "count": 204
       },
       {
         "date": "2026-04-04",
-        "count": 166
+        "count": 172
       },
       {
         "date": "2026-04-05",
@@ -611,15 +651,15 @@ window.NOTION_DATA = {
       },
       {
         "date": "2026-04-07",
-        "count": 128
+        "count": 152
       },
       {
         "date": "2026-04-08",
-        "count": 82
+        "count": 171
       },
       {
         "date": "2026-04-09",
-        "count": 51
+        "count": 53
       },
       {
         "date": "2026-04-10",
@@ -627,7 +667,7 @@ window.NOTION_DATA = {
       },
       {
         "date": "2026-04-11",
-        "count": 18
+        "count": 72
       },
       {
         "date": "2026-04-13",
@@ -635,7 +675,7 @@ window.NOTION_DATA = {
       },
       {
         "date": "2026-04-14",
-        "count": 65
+        "count": 190
       },
       {
         "date": "2026-04-15",
@@ -667,7 +707,7 @@ window.NOTION_DATA = {
       },
       {
         "date": "2026-04-24",
-        "count": 121
+        "count": 123
       },
       {
         "date": "2026-04-25",
@@ -771,11 +811,11 @@ window.NOTION_DATA = {
       },
       {
         "date": "2026-05-22",
-        "count": 112
+        "count": 113
       },
       {
         "date": "2026-05-23",
-        "count": 128
+        "count": 129
       },
       {
         "date": "2026-05-25",
@@ -823,7 +863,7 @@ window.NOTION_DATA = {
       },
       {
         "date": "2026-06-07",
-        "count": 45
+        "count": 56
       },
       {
         "date": "2026-06-08",
@@ -883,11 +923,11 @@ window.NOTION_DATA = {
       },
       {
         "date": "2026-06-24",
-        "count": 73
+        "count": 111
       },
       {
         "date": "2026-06-25",
-        "count": 109
+        "count": 132
       },
       {
         "date": "2026-06-26",
@@ -907,11 +947,11 @@ window.NOTION_DATA = {
       },
       {
         "date": "2026-07-02",
-        "count": 119
+        "count": 143
       },
       {
         "date": "2026-07-03",
-        "count": 64
+        "count": 80
       },
       {
         "date": "2026-07-04",
@@ -919,15 +959,15 @@ window.NOTION_DATA = {
       },
       {
         "date": "2026-07-05",
-        "count": 142
+        "count": 170
       },
       {
         "date": "2026-07-06",
-        "count": 113
+        "count": 119
       },
       {
         "date": "2026-07-07",
-        "count": 91
+        "count": 113
       },
       {
         "date": "2026-07-08",
@@ -935,7 +975,7 @@ window.NOTION_DATA = {
       },
       {
         "date": "2026-07-09",
-        "count": 143
+        "count": 166
       },
       {
         "date": "2026-07-13",
@@ -943,43 +983,47 @@ window.NOTION_DATA = {
       },
       {
         "date": "2026-07-14",
-        "count": 37
+        "count": 63
       },
       {
         "date": "2026-07-15",
-        "count": 54
+        "count": 61
       },
       {
         "date": "2026-07-16",
-        "count": 107
+        "count": 111
       },
       {
         "date": "2026-07-17",
-        "count": 59
+        "count": 64
       },
       {
         "date": "2026-07-18",
-        "count": 39
+        "count": 75
+      },
+      {
+        "date": "2026-07-20",
+        "count": 8
       },
       {
         "date": "2026-07-21",
-        "count": 92
+        "count": 100
       },
       {
         "date": "2026-07-22",
-        "count": 40
+        "count": 105
       },
       {
         "date": "2026-07-23",
-        "count": 49
+        "count": 117
       },
       {
         "date": "2026-07-24",
-        "count": 42
+        "count": 86
       },
       {
         "date": "2026-07-25",
-        "count": 39
+        "count": 85
       },
       {
         "date": "2026-07-26",
@@ -987,15 +1031,15 @@ window.NOTION_DATA = {
       },
       {
         "date": "2026-07-27",
-        "count": 34
+        "count": 112
       },
       {
         "date": "2026-07-28",
-        "count": 96
+        "count": 101
       },
       {
         "date": "2026-07-29",
-        "count": 39
+        "count": 112
       },
       {
         "date": "2026-07-31",
@@ -1003,27 +1047,27 @@ window.NOTION_DATA = {
       },
       {
         "date": "2026-08-01",
-        "count": 29
+        "count": 105
       },
       {
         "date": "2026-08-02",
-        "count": 90
+        "count": 105
       },
       {
         "date": "2026-08-03",
-        "count": 109
+        "count": 135
       },
       {
         "date": "2026-08-04",
-        "count": 98
+        "count": 103
       },
       {
         "date": "2026-08-05",
-        "count": 51
+        "count": 103
       },
       {
         "date": "2026-08-07",
-        "count": 33
+        "count": 112
       },
       {
         "date": "2026-08-08",
@@ -1035,11 +1079,11 @@ window.NOTION_DATA = {
       },
       {
         "date": "2026-08-10",
-        "count": 131
+        "count": 208
       },
       {
         "date": "2026-08-11",
-        "count": 80
+        "count": 112
       },
       {
         "date": "2026-08-12",
@@ -1047,27 +1091,27 @@ window.NOTION_DATA = {
       },
       {
         "date": "2026-08-13",
-        "count": 72
+        "count": 129
       },
       {
         "date": "2026-08-14",
-        "count": 87
+        "count": 111
       },
       {
         "date": "2026-08-17",
-        "count": 78
+        "count": 108
       },
       {
         "date": "2026-08-18",
-        "count": 21
+        "count": 73
       },
       {
         "date": "2026-08-19",
-        "count": 23
+        "count": 27
       },
       {
         "date": "2026-08-20",
-        "count": 41
+        "count": 104
       },
       {
         "date": "2026-08-21",
@@ -1075,31 +1119,43 @@ window.NOTION_DATA = {
       },
       {
         "date": "2026-08-22",
-        "count": 64
+        "count": 65
       },
       {
         "date": "2026-08-23",
         "count": 66
       },
       {
+        "date": "2026-08-24",
+        "count": 73
+      },
+      {
         "date": "2026-08-25",
-        "count": 26
+        "count": 124
+      },
+      {
+        "date": "2026-08-26",
+        "count": 133
       },
       {
         "date": "2026-08-27",
-        "count": 2
+        "count": 86
+      },
+      {
+        "date": "2026-08-28",
+        "count": 96
       },
       {
         "date": "2026-08-30",
-        "count": 2
+        "count": 110
       },
       {
         "date": "2026-08-31",
-        "count": 4
+        "count": 107
       },
       {
         "date": "2026-09-02",
-        "count": 39
+        "count": 175
       },
       {
         "date": "2026-09-03",
@@ -1127,15 +1183,15 @@ window.NOTION_DATA = {
       },
       {
         "date": "2026-09-17",
-        "count": 99
+        "count": 101
       },
       {
         "date": "2026-09-18",
-        "count": 70
+        "count": 92
       },
       {
         "date": "2026-09-19",
-        "count": 167
+        "count": 183
       },
       {
         "date": "2026-09-20",
@@ -1143,11 +1199,11 @@ window.NOTION_DATA = {
       },
       {
         "date": "2026-09-21",
-        "count": 67
+        "count": 91
       },
       {
         "date": "2026-09-22",
-        "count": 67
+        "count": 99
       },
       {
         "date": "2026-09-23",
@@ -1159,31 +1215,31 @@ window.NOTION_DATA = {
       },
       {
         "date": "2026-09-27",
-        "count": 69
+        "count": 104
       },
       {
         "date": "2026-09-28",
-        "count": 100
+        "count": 152
       },
       {
         "date": "2026-09-29",
-        "count": 142
+        "count": 184
       },
       {
         "date": "2026-09-30",
-        "count": 92
+        "count": 99
       },
       {
         "date": "2026-10-02",
-        "count": 75
+        "count": 123
       },
       {
         "date": "2026-10-03",
-        "count": 43
+        "count": 64
       },
       {
         "date": "2026-10-04",
-        "count": 66
+        "count": 118
       },
       {
         "date": "2026-10-05",
@@ -1191,55 +1247,63 @@ window.NOTION_DATA = {
       },
       {
         "date": "2026-10-06",
-        "count": 107
+        "count": 109
       },
       {
         "date": "2026-10-07",
-        "count": 96
+        "count": 144
       },
       {
         "date": "2026-10-08",
-        "count": 82
+        "count": 87
+      },
+      {
+        "date": "2026-10-10",
+        "count": 17
       },
       {
         "date": "2026-10-11",
-        "count": 5
+        "count": 86
       },
       {
         "date": "2026-10-12",
-        "count": 113
+        "count": 146
+      },
+      {
+        "date": "2026-10-14",
+        "count": 1
       },
       {
         "date": "2026-10-15",
-        "count": 103
+        "count": 240
       },
       {
         "date": "2026-10-16",
-        "count": 26
+        "count": 69
       },
       {
         "date": "2026-10-17",
-        "count": 59
+        "count": 86
       },
       {
         "date": "2026-10-18",
-        "count": 37
+        "count": 62
       },
       {
         "date": "2026-10-19",
-        "count": 26
+        "count": 45
       },
       {
         "date": "2026-10-24",
-        "count": 3
+        "count": 61
       },
       {
         "date": "2026-10-25",
-        "count": 51
+        "count": 54
       },
       {
         "date": "2026-10-26",
-        "count": 25
+        "count": 58
       },
       {
         "date": "2026-10-27",
@@ -1247,11 +1311,11 @@ window.NOTION_DATA = {
       },
       {
         "date": "2026-10-28",
-        "count": 26
+        "count": 41
       },
       {
         "date": "2026-10-30",
-        "count": 75
+        "count": 78
       },
       {
         "date": "2026-11-04",
@@ -1271,19 +1335,19 @@ window.NOTION_DATA = {
       },
       {
         "date": "2026-11-14",
-        "count": 136
+        "count": 169
       },
       {
         "date": "2026-11-15",
-        "count": 17
+        "count": 46
       },
       {
         "date": "2026-11-16",
-        "count": 106
+        "count": 136
       },
       {
         "date": "2026-11-17",
-        "count": 88
+        "count": 95
       },
       {
         "date": "2026-11-18",
@@ -1295,19 +1359,19 @@ window.NOTION_DATA = {
       },
       {
         "date": "2026-11-21",
-        "count": 13
+        "count": 103
       },
       {
         "date": "2026-11-22",
-        "count": 51
+        "count": 66
       },
       {
         "date": "2026-11-23",
-        "count": 55
+        "count": 88
       },
       {
         "date": "2026-11-24",
-        "count": 58
+        "count": 84
       },
       {
         "date": "2026-11-26",
@@ -1315,35 +1379,35 @@ window.NOTION_DATA = {
       },
       {
         "date": "2026-11-27",
-        "count": 58
+        "count": 82
       },
       {
         "date": "2026-11-28",
-        "count": 12
+        "count": 88
       },
       {
         "date": "2026-11-29",
-        "count": 38
+        "count": 52
       },
       {
         "date": "2026-11-30",
-        "count": 53
+        "count": 71
       },
       {
         "date": "2026-12-01",
-        "count": 57
+        "count": 111
       },
       {
         "date": "2026-12-02",
-        "count": 49
+        "count": 128
       },
       {
         "date": "2026-12-06",
-        "count": 45
+        "count": 90
       },
       {
         "date": "2026-12-07",
-        "count": 62
+        "count": 82
       },
       {
         "date": "2026-12-09",
@@ -1355,11 +1419,11 @@ window.NOTION_DATA = {
       },
       {
         "date": "2026-12-11",
-        "count": 9
+        "count": 19
       },
       {
         "date": "2026-12-12",
-        "count": 78
+        "count": 157
       },
       {
         "date": "2026-12-14",
@@ -1367,37 +1431,41 @@ window.NOTION_DATA = {
       },
       {
         "date": "2026-12-15",
-        "count": 47
+        "count": 152
       },
       {
         "date": "2026-12-17",
-        "count": 57
+        "count": 76
       },
       {
         "date": "2026-12-19",
-        "count": 76
+        "count": 81
+      },
+      {
+        "date": "2026-12-21",
+        "count": 4
       }
     ],
-    "stand": "2026-12-19"
+    "stand": "2026-12-21"
   },
   "ankiFach": {
-    "stand": "19.12.2026 22:47",
+    "stand": "21.12.2026 16:25",
     "faecher": {
       "Zivilrecht": {
         "total": 2503,
-        "neu": 12,
-        "lernen": 1300,
-        "aufbau": 135,
-        "sitzt": 1056,
-        "faellig": 2306
+        "neu": 0,
+        "lernen": 1314,
+        "aufbau": 134,
+        "sitzt": 1055,
+        "faellig": 2288
       },
       "Öffentliches Recht": {
         "total": 1260,
-        "neu": 22,
-        "lernen": 830,
-        "aufbau": 158,
+        "neu": 17,
+        "lernen": 834,
+        "aufbau": 159,
         "sitzt": 250,
-        "faellig": 1149
+        "faellig": 1151
       },
       "Strafrecht": {
         "total": 827,
@@ -1438,8 +1506,92 @@ window.NOTION_DATA = {
     ]
   },
   "ankiVerlauf": {
-    "stand": "19.12.2026 22:47",
+    "stand": "21.12.2026 16:25",
     "tage": [
+      {
+        "datum": "2026-12-21",
+        "karten": 4,
+        "neu": 0,
+        "angelegt": 0,
+        "gebiete": [
+          {
+            "fach": "Zivilrecht",
+            "gebiet": "3 SachenR",
+            "n": 4
+          }
+        ],
+        "faelle": [],
+        "faelleAngelegt": []
+      },
+      {
+        "datum": "2026-12-19",
+        "karten": 69,
+        "neu": 17,
+        "angelegt": 0,
+        "gebiete": [
+          {
+            "fach": "Zivilrecht",
+            "gebiet": "2 SchuldR AT",
+            "n": 42
+          },
+          {
+            "fach": "Öffentliches Recht",
+            "gebiet": "7 BauR",
+            "n": 11
+          },
+          {
+            "fach": "Zivilrecht",
+            "gebiet": "2 SchuldR BT",
+            "n": 7
+          },
+          {
+            "fach": "Öffentliches Recht",
+            "gebiet": "2 Staatsrecht",
+            "n": 5
+          },
+          {
+            "fach": "Zivilrecht",
+            "gebiet": "1 BGB AT",
+            "n": 3
+          },
+          {
+            "fach": "Öffentliches Recht",
+            "gebiet": "5 VerwaltungsR AT",
+            "n": 1
+          }
+        ],
+        "faelle": [
+          {
+            "name": "SchuldRBT2 · Fall 10",
+            "n": 16
+          },
+          {
+            "name": "SchuldRAT · Fall 21",
+            "n": 12
+          },
+          {
+            "name": "ZR · 06",
+            "n": 7
+          },
+          {
+            "name": "BauR · Fall 10",
+            "n": 6
+          },
+          {
+            "name": "Konrad · 07",
+            "n": 5
+          },
+          {
+            "name": "BGBAT · Fall 08",
+            "n": 5
+          },
+          {
+            "name": "VerfR · Fall 13",
+            "n": 5
+          }
+        ],
+        "faelleAngelegt": []
+      },
       {
         "datum": "2026-12-18",
         "karten": 0,
@@ -2266,208 +2418,6 @@ window.NOTION_DATA = {
             "n": 25
           }
         ]
-      },
-      {
-        "datum": "2026-11-30",
-        "karten": 60,
-        "neu": 2,
-        "angelegt": 8,
-        "gebiete": [
-          {
-            "fach": "Strafrecht",
-            "gebiet": "StrafR BT",
-            "n": 13
-          },
-          {
-            "fach": "Zivilrecht",
-            "gebiet": "6 ZPO I",
-            "n": 11
-          },
-          {
-            "fach": "Öffentliches Recht",
-            "gebiet": "8 Polizei- und SicherheitsR",
-            "n": 10
-          },
-          {
-            "fach": "Zivilrecht",
-            "gebiet": "2 SchuldR BT",
-            "n": 7
-          },
-          {
-            "fach": "Zivilrecht",
-            "gebiet": "3 SachenR",
-            "n": 6
-          },
-          {
-            "fach": "Strafrecht",
-            "gebiet": "StrafR AT",
-            "n": 4
-          },
-          {
-            "fach": "Öffentliches Recht",
-            "gebiet": "5 VerwaltungsR AT",
-            "n": 3
-          },
-          {
-            "fach": "Strafrecht",
-            "gebiet": "StPO",
-            "n": 1
-          },
-          {
-            "fach": "Zivilrecht",
-            "gebiet": "1 BGB AT",
-            "n": 1
-          },
-          {
-            "fach": "Zivilrecht",
-            "gebiet": "2 SchuldR AT",
-            "n": 1
-          },
-          {
-            "fach": "Öffentliches Recht",
-            "gebiet": "3 Grundrechte",
-            "n": 1
-          },
-          {
-            "fach": "Öffentliches Recht",
-            "gebiet": "6 KommunalR",
-            "n": 1
-          },
-          {
-            "fach": "Öffentliches Recht",
-            "gebiet": "7 BauR",
-            "n": 1
-          }
-        ],
-        "faelle": [
-          {
-            "name": "ZPOI · Fall 06",
-            "n": 11
-          },
-          {
-            "name": "StrafR · 05",
-            "n": 8
-          },
-          {
-            "name": "StGB · Fall 10",
-            "n": 7
-          },
-          {
-            "name": "PolR · Fall 02",
-            "n": 7
-          },
-          {
-            "name": "PolR · Fall 04",
-            "n": 6
-          },
-          {
-            "name": "UKK · 1488",
-            "n": 3
-          },
-          {
-            "name": "SachenR · Fall 10",
-            "n": 3
-          }
-        ],
-        "faelleAngelegt": [
-          {
-            "name": "ZPOI · Fall 01",
-            "n": 6
-          }
-        ]
-      },
-      {
-        "datum": "2026-11-29",
-        "karten": 45,
-        "neu": 0,
-        "angelegt": 0,
-        "gebiete": [
-          {
-            "fach": "Zivilrecht",
-            "gebiet": "3 SachenR",
-            "n": 14
-          },
-          {
-            "fach": "Öffentliches Recht",
-            "gebiet": "8 Polizei- und SicherheitsR",
-            "n": 10
-          },
-          {
-            "fach": "Strafrecht",
-            "gebiet": "StrafR BT",
-            "n": 4
-          },
-          {
-            "fach": "Zivilrecht",
-            "gebiet": "1 BGB AT",
-            "n": 4
-          },
-          {
-            "fach": "Zivilrecht",
-            "gebiet": "2 SchuldR BT",
-            "n": 3
-          },
-          {
-            "fach": "Zivilrecht",
-            "gebiet": "6 ZPO I",
-            "n": 3
-          },
-          {
-            "fach": "Öffentliches Recht",
-            "gebiet": "5 VerwaltungsR AT",
-            "n": 3
-          },
-          {
-            "fach": "Strafrecht",
-            "gebiet": "StPO",
-            "n": 2
-          },
-          {
-            "fach": "Strafrecht",
-            "gebiet": "StrafR AT",
-            "n": 1
-          },
-          {
-            "fach": "Öffentliches Recht",
-            "gebiet": "3 Grundrechte",
-            "n": 1
-          }
-        ],
-        "faelle": [
-          {
-            "name": "UKK · 2309",
-            "n": 6
-          },
-          {
-            "name": "SachenR · Fall 19",
-            "n": 6
-          },
-          {
-            "name": "PolR · Fall 02",
-            "n": 5
-          },
-          {
-            "name": "StrafR · 05",
-            "n": 4
-          },
-          {
-            "name": "UKK · 1485",
-            "n": 4
-          },
-          {
-            "name": "StGB · Fall 10",
-            "n": 4
-          },
-          {
-            "name": "SachenR · Fall 18",
-            "n": 4
-          },
-          {
-            "name": "KLK · 2160",
-            "n": 3
-          }
-        ],
-        "faelleAngelegt": []
       }
     ]
   },
@@ -2562,8 +2512,8 @@ window.NOTION_DATA = {
     {
       "title": "KW 17 - An der Tankstelle",
       "status": "Nicht nachbereitet",
-      "woche": 64,
-      "datum": "2026-12-17",
+      "woche": 65,
+      "datum": "2026-12-21",
       "rechtsgebiet": [
         "HGB",
         "BGB AT",
@@ -2676,8 +2626,8 @@ window.NOTION_DATA = {
     {
       "title": "Konrad 7: Großdorf",
       "status": "Nicht nachbereitet",
-      "woche": 64,
-      "datum": "2026-12-18",
+      "woche": 65,
+      "datum": "2026-12-21",
       "rechtsgebiet": [
         "VerwaltungsR AT",
         "BauR"
