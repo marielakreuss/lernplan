@@ -1,6 +1,6 @@
-// Automatisch generiert von sync-notion.py
+// Automatisch generiert von GitHub Actions
 window.NOTION_DATA = {
-  "lastSync": "21.12.2026 17:27",
+  "lastSync": "21.12.2026 16:59",
   "anki": {
     "reviewedToday": 90,
     "dueNow": 5970,
@@ -2553,8 +2553,8 @@ window.NOTION_DATA = {
     {
       "title": "KW 17 - An der Tankstelle",
       "status": "Nicht nachbereitet",
-      "woche": 65,
-      "datum": "2026-12-21",
+      "woche": 64,
+      "datum": "2026-12-17",
       "rechtsgebiet": [
         "HGB",
         "BGB AT",
