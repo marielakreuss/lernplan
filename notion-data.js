@@ -1,9 +1,9 @@
-// Automatisch generiert von GitHub Actions
+// Automatisch generiert von sync-notion.py
 window.NOTION_DATA = {
-  "lastSync": "21.12.2026 16:59",
+  "lastSync": "21.12.2026 23:09",
   "anki": {
-    "reviewedToday": 90,
-    "dueNow": 5970,
+    "reviewedToday": 145,
+    "dueNow": 5926,
     "history": [
       {
         "date": "2025-09-29",
@@ -1443,13 +1443,13 @@ window.NOTION_DATA = {
       },
       {
         "date": "2026-12-21",
-        "count": 94
+        "count": 145
       }
     ],
     "stand": "2026-12-21"
   },
   "ankiFach": {
-    "stand": "21.12.2026 17:27",
+    "stand": "21.12.2026 23:09",
     "faecher": {
       "Zivilrecht": {
         "total": 2503,
@@ -1462,10 +1462,10 @@ window.NOTION_DATA = {
       "Öffentliches Recht": {
         "total": 1260,
         "neu": 0,
-        "lernen": 851,
-        "aufbau": 159,
+        "lernen": 855,
+        "aufbau": 155,
         "sitzt": 250,
-        "faellig": 1146
+        "faellig": 1106
       },
       "Strafrecht": {
         "total": 827,
@@ -1506,11 +1506,11 @@ window.NOTION_DATA = {
     ]
   },
   "ankiVerlauf": {
-    "stand": "21.12.2026 17:27",
+    "stand": "21.12.2026 23:09",
     "tage": [
       {
         "datum": "2026-12-21",
-        "karten": 62,
+        "karten": 102,
         "neu": 17,
         "angelegt": 0,
         "gebiete": [
@@ -1522,17 +1522,22 @@ window.NOTION_DATA = {
           {
             "fach": "Öffentliches Recht",
             "gebiet": "2 Staatsrecht",
-            "n": 16
+            "n": 24
           },
           {
             "fach": "Öffentliches Recht",
             "gebiet": "8 Polizei- und SicherheitsR",
-            "n": 3
+            "n": 21
           },
           {
             "fach": "Öffentliches Recht",
             "gebiet": "3 Grundrechte",
-            "n": 2
+            "n": 12
+          },
+          {
+            "fach": "Öffentliches Recht",
+            "gebiet": "5 VerwaltungsR AT",
+            "n": 4
           },
           {
             "fach": "Öffentliches Recht",
@@ -1546,8 +1551,28 @@ window.NOTION_DATA = {
             "n": 16
           },
           {
+            "name": "VerfR · Fall 03",
+            "n": 11
+          },
+          {
+            "name": "PolR · Fall 07",
+            "n": 10
+          },
+          {
+            "name": "PolR · Fall 09",
+            "n": 10
+          },
+          {
             "name": "SachenR · Fall 05",
             "n": 8
+          },
+          {
+            "name": "PolR · Fall 08",
+            "n": 7
+          },
+          {
+            "name": "VerfR · Fall 05",
+            "n": 7
           },
           {
             "name": "SachenR · Fall 01",
@@ -2578,7 +2603,7 @@ window.NOTION_DATA = {
       ],
       "fach": "Öffentliches Recht",
       "typ": "Klausurenkurs",
-      "bewertung": null,
+      "bewertung": 6,
       "abgegeben": true,
       "url": "https://app.notion.com/p/KW-14-Brand-mit-Folgen-3e5539e733aa8153adecc93b204ca410"
     },
