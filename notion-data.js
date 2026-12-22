@@ -1,6 +1,6 @@
 // Automatisch generiert von sync-notion.py
 window.NOTION_DATA = {
-  "lastSync": "22.12.2026 14:31",
+  "lastSync": "22.12.2026 16:36",
   "anki": {
     "reviewedToday": 0,
     "dueNow": 5971,
@@ -1449,11 +1449,11 @@ window.NOTION_DATA = {
     "stand": "2026-12-22"
   },
   "ankiFach": {
-    "stand": "22.12.2026 14:31",
+    "stand": "22.12.2026 16:35",
     "faecher": {
       "Zivilrecht": {
-        "total": 2503,
-        "neu": 0,
+        "total": 2506,
+        "neu": 3,
         "lernen": 1311,
         "aufbau": 133,
         "sitzt": 1059,
@@ -1506,8 +1506,22 @@ window.NOTION_DATA = {
     ]
   },
   "ankiVerlauf": {
-    "stand": "22.12.2026 14:31",
+    "stand": "22.12.2026 16:36",
     "tage": [
+      {
+        "datum": "2026-12-22",
+        "karten": 0,
+        "neu": 0,
+        "angelegt": 3,
+        "gebiete": [],
+        "faelle": [],
+        "faelleAngelegt": [
+          {
+            "name": "SchuldRAT · Fall 22",
+            "n": 3
+          }
+        ]
+      },
       {
         "datum": "2026-12-21",
         "karten": 102,
@@ -2585,7 +2599,7 @@ window.NOTION_DATA = {
       "fach": "Öffentliches Recht",
       "typ": "Klausurenkurs",
       "bewertung": null,
-      "abgegeben": false,
+      "abgegeben": true,
       "url": "https://app.notion.com/p/Konrad-7-Gro-dorf-3e5539e733aa81978f7bd13e82eb63d2"
     },
     {
@@ -7373,6 +7387,6 @@ window.NOTION_DATA = {
     "inBearbeitung": 8,
     "total": 353,
     "klkGesamt": 98,
-    "klkAbgegeben": 46
+    "klkAbgegeben": 47
   }
 };
