@@ -1,9 +1,9 @@
-// Automatisch generiert von GitHub Actions
+// Automatisch generiert von sync-notion.py
 window.NOTION_DATA = {
-  "lastSync": "22.12.2026 16:48",
+  "lastSync": "22.12.2026 21:57",
   "anki": {
-    "reviewedToday": 0,
-    "dueNow": 5971,
+    "reviewedToday": 44,
+    "dueNow": 5937,
     "history": [
       {
         "date": "2025-09-29",
@@ -1444,20 +1444,24 @@ window.NOTION_DATA = {
       {
         "date": "2026-12-21",
         "count": 145
+      },
+      {
+        "date": "2026-12-22",
+        "count": 44
       }
     ],
     "stand": "2026-12-22"
   },
   "ankiFach": {
-    "stand": "22.12.2026 17:38",
+    "stand": "22.12.2026 21:57",
     "faecher": {
       "Zivilrecht": {
-        "total": 2524,
-        "neu": 21,
-        "lernen": 1311,
-        "aufbau": 133,
-        "sitzt": 1059,
-        "faellig": 2270
+        "total": 2528,
+        "neu": 25,
+        "lernen": 1308,
+        "aufbau": 137,
+        "sitzt": 1058,
+        "faellig": 2235
       },
       "Öffentliches Recht": {
         "total": 1260,
@@ -1506,15 +1510,43 @@ window.NOTION_DATA = {
     ]
   },
   "ankiVerlauf": {
-    "stand": "22.12.2026 17:38",
+    "stand": "22.12.2026 21:57",
     "tage": [
       {
         "datum": "2026-12-22",
-        "karten": 0,
+        "karten": 39,
         "neu": 0,
-        "angelegt": 21,
-        "gebiete": [],
-        "faelle": [],
+        "angelegt": 25,
+        "gebiete": [
+          {
+            "fach": "Zivilrecht",
+            "gebiet": "2 SchuldR AT",
+            "n": 33
+          },
+          {
+            "fach": "Zivilrecht",
+            "gebiet": "3 SachenR",
+            "n": 6
+          }
+        ],
+        "faelle": [
+          {
+            "name": "SchuldRAT · Fall 09",
+            "n": 12
+          },
+          {
+            "name": "ZR · 13",
+            "n": 5
+          },
+          {
+            "name": "SchuldRAT · Fall 06",
+            "n": 3
+          },
+          {
+            "name": "SchuldRAT · Fall 11",
+            "n": 3
+          }
+        ],
         "faelleAngelegt": [
           {
             "name": "BGBAT · Fall 06",
@@ -1522,7 +1554,11 @@ window.NOTION_DATA = {
           },
           {
             "name": "SchuldRAT · Fall 22",
-            "n": 8
+            "n": 7
+          },
+          {
+            "name": "BGBAT · Fall 08b",
+            "n": 5
           }
         ]
       },
@@ -1647,7 +1683,7 @@ window.NOTION_DATA = {
         "faelle": [
           {
             "name": "SchuldRBT2 · Fall 10",
-            "n": 15
+            "n": 14
           },
           {
             "name": "SchuldRAT · Fall 21",
