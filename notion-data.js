@@ -1,6 +1,6 @@
 // Automatisch generiert von sync-notion.py
 window.NOTION_DATA = {
-  "lastSync": "22.12.2026 16:36",
+  "lastSync": "22.12.2026 17:38",
   "anki": {
     "reviewedToday": 0,
     "dueNow": 5971,
@@ -1449,11 +1449,11 @@ window.NOTION_DATA = {
     "stand": "2026-12-22"
   },
   "ankiFach": {
-    "stand": "22.12.2026 16:35",
+    "stand": "22.12.2026 17:38",
     "faecher": {
       "Zivilrecht": {
-        "total": 2506,
-        "neu": 3,
+        "total": 2524,
+        "neu": 21,
         "lernen": 1311,
         "aufbau": 133,
         "sitzt": 1059,
@@ -1506,19 +1506,23 @@ window.NOTION_DATA = {
     ]
   },
   "ankiVerlauf": {
-    "stand": "22.12.2026 16:36",
+    "stand": "22.12.2026 17:38",
     "tage": [
       {
         "datum": "2026-12-22",
         "karten": 0,
         "neu": 0,
-        "angelegt": 3,
+        "angelegt": 21,
         "gebiete": [],
         "faelle": [],
         "faelleAngelegt": [
           {
+            "name": "BGBAT · Fall 06",
+            "n": 13
+          },
+          {
             "name": "SchuldRAT · Fall 22",
-            "n": 3
+            "n": 8
           }
         ]
       },
@@ -1643,7 +1647,7 @@ window.NOTION_DATA = {
         "faelle": [
           {
             "name": "SchuldRBT2 · Fall 10",
-            "n": 16
+            "n": 15
           },
           {
             "name": "SchuldRAT · Fall 21",
@@ -2387,7 +2391,7 @@ window.NOTION_DATA = {
   },
   "rhythmCheck": {
     "currentWeek": 65,
-    "nachbereitet": 205
+    "nachbereitet": 207
   },
   "cases": [
     {
@@ -4365,7 +4369,7 @@ window.NOTION_DATA = {
     },
     {
       "title": "SchuldR AT Fall22",
-      "status": "Nicht nachbereitet",
+      "status": "Nachbereitet",
       "woche": 65,
       "datum": "2026-12-21",
       "rechtsgebiet": [
@@ -4883,7 +4887,7 @@ window.NOTION_DATA = {
     },
     {
       "title": "BGB AT Fall06",
-      "status": "Nicht nachbereitet",
+      "status": "Nachbereitet",
       "woche": 65,
       "datum": "2026-12-21",
       "rechtsgebiet": [
@@ -7383,7 +7387,7 @@ window.NOTION_DATA = {
     }
   ],
   "stats": {
-    "nachbereitet": 215,
+    "nachbereitet": 217,
     "inBearbeitung": 8,
     "total": 353,
     "klkGesamt": 98,
