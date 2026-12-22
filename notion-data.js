@@ -1,6 +1,6 @@
 // Automatisch generiert von GitHub Actions
 window.NOTION_DATA = {
-  "lastSync": "22.12.2026 01:55",
+  "lastSync": "22.12.2026 13:15",
   "anki": {
     "reviewedToday": 145,
     "dueNow": 5926,
@@ -2717,7 +2717,7 @@ window.NOTION_DATA = {
       "rechtsgebiet": [],
       "fach": "Strafrecht",
       "typ": "Klausurenkurs",
-      "bewertung": null,
+      "bewertung": 3,
       "abgegeben": true,
       "url": "https://app.notion.com/p/UKK-3213-3e5539e733aa81cb956dcedb2c3ee713"
     },
