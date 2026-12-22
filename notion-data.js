@@ -1,6 +1,6 @@
-// Automatisch generiert von sync-notion.py
+// Automatisch generiert von GitHub Actions
 window.NOTION_DATA = {
-  "lastSync": "22.12.2026 17:38",
+  "lastSync": "22.12.2026 16:48",
   "anki": {
     "reviewedToday": 0,
     "dueNow": 5971,
@@ -2391,7 +2391,7 @@ window.NOTION_DATA = {
   },
   "rhythmCheck": {
     "currentWeek": 65,
-    "nachbereitet": 207
+    "nachbereitet": 209
   },
   "cases": [
     {
@@ -4831,7 +4831,7 @@ window.NOTION_DATA = {
     },
     {
       "title": "BGB AT Fall08b",
-      "status": "Nicht nachbereitet",
+      "status": "Nachbereitet",
       "woche": 65,
       "datum": "2026-12-22",
       "rechtsgebiet": [
@@ -4873,7 +4873,7 @@ window.NOTION_DATA = {
     },
     {
       "title": "BGB AT Fall07",
-      "status": "Nicht nachbereitet",
+      "status": "Nachbereitet",
       "woche": 65,
       "datum": "2026-12-22",
       "rechtsgebiet": [
@@ -7387,7 +7387,7 @@ window.NOTION_DATA = {
     }
   ],
   "stats": {
-    "nachbereitet": 217,
+    "nachbereitet": 219,
     "inBearbeitung": 8,
     "total": 353,
     "klkGesamt": 98,
