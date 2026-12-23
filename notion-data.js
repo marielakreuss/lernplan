@@ -1,6 +1,6 @@
 // Automatisch generiert von sync-notion.py
 window.NOTION_DATA = {
-  "lastSync": "23.12.2026 15:11",
+  "lastSync": "23.12.2026 18:02",
   "anki": {
     "reviewedToday": 0,
     "dueNow": 5950,
@@ -1453,7 +1453,7 @@ window.NOTION_DATA = {
     "stand": "2026-12-23"
   },
   "ankiFach": {
-    "stand": "23.12.2026 15:11",
+    "stand": "23.12.2026 18:02",
     "faecher": {
       "Zivilrecht": {
         "total": 2528,
@@ -1464,8 +1464,8 @@ window.NOTION_DATA = {
         "faellig": 2239
       },
       "Öffentliches Recht": {
-        "total": 1277,
-        "neu": 17,
+        "total": 1288,
+        "neu": 28,
         "lernen": 855,
         "aufbau": 155,
         "sitzt": 250,
@@ -1510,19 +1510,19 @@ window.NOTION_DATA = {
     ]
   },
   "ankiVerlauf": {
-    "stand": "23.12.2026 15:11",
+    "stand": "23.12.2026 18:02",
     "tage": [
       {
         "datum": "2026-12-23",
         "karten": 0,
         "neu": 0,
-        "angelegt": 17,
+        "angelegt": 28,
         "gebiete": [],
         "faelle": [],
         "faelleAngelegt": [
           {
             "name": "EuropaR · Fall 06",
-            "n": 17
+            "n": 28
           }
         ]
       },
@@ -2398,7 +2398,7 @@ window.NOTION_DATA = {
   },
   "rhythmCheck": {
     "currentWeek": 65,
-    "nachbereitet": 209
+    "nachbereitet": 210
   },
   "cases": [
     {
@@ -5597,7 +5597,7 @@ window.NOTION_DATA = {
     },
     {
       "title": "Europarecht Fall06",
-      "status": "Nicht nachbereitet",
+      "status": "Nachbereitet",
       "woche": 65,
       "datum": "2026-12-23",
       "rechtsgebiet": [
@@ -7394,7 +7394,7 @@ window.NOTION_DATA = {
     }
   ],
   "stats": {
-    "nachbereitet": 219,
+    "nachbereitet": 220,
     "inBearbeitung": 8,
     "total": 353,
     "klkGesamt": 98,
