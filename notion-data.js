@@ -1,6 +1,6 @@
 // Automatisch generiert von sync-notion.py
 window.NOTION_DATA = {
-  "lastSync": "23.12.2026 21:15",
+  "lastSync": "23.12.2026 22:17",
   "anki": {
     "reviewedToday": 0,
     "dueNow": 5950,
@@ -1453,7 +1453,7 @@ window.NOTION_DATA = {
     "stand": "2026-12-23"
   },
   "ankiFach": {
-    "stand": "23.12.2026 21:15",
+    "stand": "23.12.2026 22:17",
     "faecher": {
       "Zivilrecht": {
         "total": 2528,
@@ -1464,8 +1464,8 @@ window.NOTION_DATA = {
         "faellig": 2239
       },
       "Öffentliches Recht": {
-        "total": 1296,
-        "neu": 36,
+        "total": 1315,
+        "neu": 55,
         "lernen": 855,
         "aufbau": 155,
         "sitzt": 250,
@@ -1510,19 +1510,23 @@ window.NOTION_DATA = {
     ]
   },
   "ankiVerlauf": {
-    "stand": "23.12.2026 21:15",
+    "stand": "23.12.2026 22:17",
     "tage": [
       {
         "datum": "2026-12-23",
         "karten": 0,
         "neu": 0,
-        "angelegt": 36,
+        "angelegt": 55,
         "gebiete": [],
         "faelle": [],
         "faelleAngelegt": [
           {
             "name": "EuropaR · Fall 06",
             "n": 28
+          },
+          {
+            "name": "EuropaR · Fall 08",
+            "n": 19
           },
           {
             "name": "EuropaR · Fall 07",
@@ -2402,7 +2406,7 @@ window.NOTION_DATA = {
   },
   "rhythmCheck": {
     "currentWeek": 65,
-    "nachbereitet": 211
+    "nachbereitet": 212
   },
   "cases": [
     {
@@ -3846,8 +3850,8 @@ window.NOTION_DATA = {
     {
       "title": "StPO Fall04",
       "status": "Nicht nachbereitet",
-      "woche": null,
-      "datum": null,
+      "woche": 66,
+      "datum": "2027-01-02",
       "rechtsgebiet": [
         "StPO"
       ],
@@ -4689,8 +4693,8 @@ window.NOTION_DATA = {
     {
       "title": "BGB AT Fall20",
       "status": "Nicht nachbereitet",
-      "woche": null,
-      "datum": null,
+      "woche": 66,
+      "datum": "2027-01-02",
       "rechtsgebiet": [
         "BGB AT"
       ],
@@ -4745,8 +4749,8 @@ window.NOTION_DATA = {
     {
       "title": "BGB AT Fall15",
       "status": "Nicht nachbereitet",
-      "woche": null,
-      "datum": null,
+      "woche": 66,
+      "datum": "2026-12-30",
       "rechtsgebiet": [
         "BGB AT"
       ],
@@ -4773,8 +4777,8 @@ window.NOTION_DATA = {
     {
       "title": "BGB AT Fall13",
       "status": "Nicht nachbereitet",
-      "woche": null,
-      "datum": null,
+      "woche": 66,
+      "datum": "2026-12-30",
       "rechtsgebiet": [
         "BGB AT"
       ],
@@ -4815,8 +4819,8 @@ window.NOTION_DATA = {
     {
       "title": "BGB AT Fall10",
       "status": "Nicht nachbereitet",
-      "woche": null,
-      "datum": null,
+      "woche": 66,
+      "datum": "2026-12-30",
       "rechtsgebiet": [
         "BGB AT"
       ],
@@ -4829,8 +4833,8 @@ window.NOTION_DATA = {
     {
       "title": "BGB AT Fall09",
       "status": "Nicht nachbereitet",
-      "woche": null,
-      "datum": null,
+      "woche": 66,
+      "datum": "2026-12-30",
       "rechtsgebiet": [
         "BGB AT"
       ],
@@ -5532,8 +5536,8 @@ window.NOTION_DATA = {
     {
       "title": "Europarecht Fall11",
       "status": "Nicht nachbereitet",
-      "woche": null,
-      "datum": null,
+      "woche": 66,
+      "datum": "2026-12-29",
       "rechtsgebiet": [
         "Europarecht"
       ],
@@ -5546,8 +5550,8 @@ window.NOTION_DATA = {
     {
       "title": "Europarecht Fall10",
       "status": "Nicht nachbereitet",
-      "woche": null,
-      "datum": null,
+      "woche": 66,
+      "datum": "2026-12-29",
       "rechtsgebiet": [
         "Europarecht"
       ],
@@ -5560,8 +5564,8 @@ window.NOTION_DATA = {
     {
       "title": "Europarecht Fall09",
       "status": "Nicht nachbereitet",
-      "woche": 65,
-      "datum": "2026-12-23",
+      "woche": 66,
+      "datum": "2026-12-28",
       "rechtsgebiet": [
         "Europarecht"
       ],
@@ -5573,7 +5577,7 @@ window.NOTION_DATA = {
     },
     {
       "title": "Europarecht Fall08",
-      "status": "Nicht nachbereitet",
+      "status": "Nachbereitet",
       "woche": 65,
       "datum": "2026-12-23",
       "rechtsgebiet": [
@@ -7398,7 +7402,7 @@ window.NOTION_DATA = {
     }
   ],
   "stats": {
-    "nachbereitet": 221,
+    "nachbereitet": 222,
     "inBearbeitung": 8,
     "total": 353,
     "klkGesamt": 98,
