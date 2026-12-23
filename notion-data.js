@@ -1,6 +1,6 @@
 // Automatisch generiert von sync-notion.py
 window.NOTION_DATA = {
-  "lastSync": "23.12.2026 19:05",
+  "lastSync": "23.12.2026 21:15",
   "anki": {
     "reviewedToday": 0,
     "dueNow": 5950,
@@ -1453,7 +1453,7 @@ window.NOTION_DATA = {
     "stand": "2026-12-23"
   },
   "ankiFach": {
-    "stand": "23.12.2026 19:04",
+    "stand": "23.12.2026 21:15",
     "faecher": {
       "Zivilrecht": {
         "total": 2528,
@@ -1464,8 +1464,8 @@ window.NOTION_DATA = {
         "faellig": 2239
       },
       "Öffentliches Recht": {
-        "total": 1293,
-        "neu": 33,
+        "total": 1296,
+        "neu": 36,
         "lernen": 855,
         "aufbau": 155,
         "sitzt": 250,
@@ -1510,13 +1510,13 @@ window.NOTION_DATA = {
     ]
   },
   "ankiVerlauf": {
-    "stand": "23.12.2026 19:04",
+    "stand": "23.12.2026 21:15",
     "tage": [
       {
         "datum": "2026-12-23",
         "karten": 0,
         "neu": 0,
-        "angelegt": 33,
+        "angelegt": 36,
         "gebiete": [],
         "faelle": [],
         "faelleAngelegt": [
@@ -1526,7 +1526,7 @@ window.NOTION_DATA = {
           },
           {
             "name": "EuropaR · Fall 07",
-            "n": 5
+            "n": 8
           }
         ]
       },
@@ -2402,7 +2402,7 @@ window.NOTION_DATA = {
   },
   "rhythmCheck": {
     "currentWeek": 65,
-    "nachbereitet": 210
+    "nachbereitet": 211
   },
   "cases": [
     {
@@ -2468,7 +2468,7 @@ window.NOTION_DATA = {
       "title": "Konrad 9",
       "status": "Nicht nachbereitet",
       "woche": 66,
-      "datum": "2027-01-02",
+      "datum": "2027-01-03",
       "rechtsgebiet": [],
       "fach": "Öffentliches Recht",
       "typ": "Klausurenkurs",
@@ -2563,7 +2563,7 @@ window.NOTION_DATA = {
       "title": "Konrad 11",
       "status": "Nicht nachbereitet",
       "woche": 70,
-      "datum": "2027-01-30",
+      "datum": "2027-01-31",
       "rechtsgebiet": [],
       "fach": "Öffentliches Recht",
       "typ": "Klausurenkurs",
@@ -3860,8 +3860,8 @@ window.NOTION_DATA = {
     {
       "title": "StPO Fall03",
       "status": "Nicht nachbereitet",
-      "woche": 65,
-      "datum": "2026-12-23",
+      "woche": 66,
+      "datum": "2026-12-28",
       "rechtsgebiet": [
         "StPO"
       ],
@@ -5587,7 +5587,7 @@ window.NOTION_DATA = {
     },
     {
       "title": "Europarecht Fall07",
-      "status": "Nicht nachbereitet",
+      "status": "Nachbereitet",
       "woche": 65,
       "datum": "2026-12-23",
       "rechtsgebiet": [
@@ -7398,7 +7398,7 @@ window.NOTION_DATA = {
     }
   ],
   "stats": {
-    "nachbereitet": 220,
+    "nachbereitet": 221,
     "inBearbeitung": 8,
     "total": 353,
     "klkGesamt": 98,
