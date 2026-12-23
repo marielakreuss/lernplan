@@ -1,6 +1,6 @@
-// Automatisch generiert von GitHub Actions
+// Automatisch generiert von sync-notion.py
 window.NOTION_DATA = {
-  "lastSync": "23.12.2026 12:55",
+  "lastSync": "23.12.2026 15:11",
   "anki": {
     "reviewedToday": 0,
     "dueNow": 5950,
@@ -1453,7 +1453,7 @@ window.NOTION_DATA = {
     "stand": "2026-12-23"
   },
   "ankiFach": {
-    "stand": "23.12.2026 13:00",
+    "stand": "23.12.2026 15:11",
     "faecher": {
       "Zivilrecht": {
         "total": 2528,
@@ -1464,8 +1464,8 @@ window.NOTION_DATA = {
         "faellig": 2239
       },
       "Öffentliches Recht": {
-        "total": 1271,
-        "neu": 11,
+        "total": 1277,
+        "neu": 17,
         "lernen": 855,
         "aufbau": 155,
         "sitzt": 250,
@@ -1510,19 +1510,19 @@ window.NOTION_DATA = {
     ]
   },
   "ankiVerlauf": {
-    "stand": "23.12.2026 13:00",
+    "stand": "23.12.2026 15:11",
     "tage": [
       {
         "datum": "2026-12-23",
         "karten": 0,
         "neu": 0,
-        "angelegt": 11,
+        "angelegt": 17,
         "gebiete": [],
         "faelle": [],
         "faelleAngelegt": [
           {
             "name": "EuropaR · Fall 06",
-            "n": 11
+            "n": 17
           }
         ]
       },
