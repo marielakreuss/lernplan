@@ -1,9 +1,9 @@
-// Automatisch generiert von GitHub Actions
+// Automatisch generiert von sync-notion.py
 window.NOTION_DATA = {
-  "lastSync": "23.12.2026 23:54",
+  "lastSync": "24.12.2026 12:01",
   "anki": {
     "reviewedToday": 0,
-    "dueNow": 5950,
+    "dueNow": 5933,
     "history": [
       {
         "date": "2025-09-29",
@@ -1448,28 +1448,36 @@ window.NOTION_DATA = {
       {
         "date": "2026-12-22",
         "count": 145
+      },
+      {
+        "date": "2026-12-23",
+        "count": 54
+      },
+      {
+        "date": "2026-12-24",
+        "count": 71
       }
     ],
-    "stand": "2026-12-23"
+    "stand": "2026-12-24"
   },
   "ankiFach": {
-    "stand": "23.12.2026 22:17",
+    "stand": "24.12.2026 12:01",
     "faecher": {
       "Zivilrecht": {
         "total": 2528,
         "neu": 0,
-        "lernen": 1327,
-        "aufbau": 136,
-        "sitzt": 1065,
-        "faellig": 2239
+        "lernen": 1335,
+        "aufbau": 135,
+        "sitzt": 1058,
+        "faellig": 2222
       },
       "Öffentliches Recht": {
         "total": 1315,
-        "neu": 55,
-        "lernen": 855,
-        "aufbau": 155,
-        "sitzt": 250,
-        "faellig": 1140
+        "neu": 41,
+        "lernen": 883,
+        "aufbau": 138,
+        "sitzt": 253,
+        "faellig": 1139
       },
       "Strafrecht": {
         "total": 827,
@@ -1477,7 +1485,7 @@ window.NOTION_DATA = {
         "lernen": 716,
         "aufbau": 15,
         "sitzt": 96,
-        "faellig": 806
+        "faellig": 807
       }
     }
   },
@@ -1510,15 +1518,112 @@ window.NOTION_DATA = {
     ]
   },
   "ankiVerlauf": {
-    "stand": "23.12.2026 22:17",
+    "stand": "24.12.2026 12:01",
     "tage": [
       {
+        "datum": "2026-12-24",
+        "karten": 64,
+        "neu": 14,
+        "angelegt": 0,
+        "gebiete": [
+          {
+            "fach": "Öffentliches Recht",
+            "gebiet": "8 Polizei- und SicherheitsR",
+            "n": 18
+          },
+          {
+            "fach": "Öffentliches Recht",
+            "gebiet": "1 EuropaR",
+            "n": 14
+          },
+          {
+            "fach": "Öffentliches Recht",
+            "gebiet": "3 Grundrechte",
+            "n": 10
+          },
+          {
+            "fach": "Öffentliches Recht",
+            "gebiet": "5 VerwaltungsR AT",
+            "n": 10
+          },
+          {
+            "fach": "Zivilrecht",
+            "gebiet": "2 SchuldR AT",
+            "n": 8
+          },
+          {
+            "fach": "Öffentliches Recht",
+            "gebiet": "2 Staatsrecht",
+            "n": 2
+          },
+          {
+            "fach": "Öffentliches Recht",
+            "gebiet": "6 KommunalR",
+            "n": 2
+          }
+        ],
+        "faelle": [
+          {
+            "name": "EuropaR · Fall 06",
+            "n": 14
+          },
+          {
+            "name": "PolR · Fall 07",
+            "n": 13
+          },
+          {
+            "name": "PolR · Fall 08",
+            "n": 11
+          },
+          {
+            "name": "VerfR · Fall 03",
+            "n": 9
+          },
+          {
+            "name": "PolR · Fall 09",
+            "n": 6
+          },
+          {
+            "name": "SchuldRAT · Fall 03",
+            "n": 3
+          }
+        ],
+        "faelleAngelegt": []
+      },
+      {
         "datum": "2026-12-23",
-        "karten": 0,
+        "karten": 40,
         "neu": 0,
         "angelegt": 55,
-        "gebiete": [],
-        "faelle": [],
+        "gebiete": [
+          {
+            "fach": "Zivilrecht",
+            "gebiet": "2 SchuldR AT",
+            "n": 40
+          }
+        ],
+        "faelle": [
+          {
+            "name": "SchuldRAT · Fall 02",
+            "n": 8
+          },
+          {
+            "name": "SchuldRAT · Fall 03",
+            "n": 8
+          },
+          {
+            "name": "SchuldRAT · Fall 01",
+            "n": 7
+          },
+          {
+            "name": "SchuldRAT · Fall 04",
+            "n": 4
+          },
+          {
+            "name": "SchuldRAT · Fall 12",
+            "n": 4
+          }
+        ],
         "faelleAngelegt": [
           {
             "name": "EuropaR · Fall 06",
