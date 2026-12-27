@@ -1,9 +1,9 @@
-// Automatisch generiert von GitHub Actions
+// Automatisch generiert von sync-notion.py
 window.NOTION_DATA = {
-  "lastSync": "27.12.2026 23:22",
+  "lastSync": "28.12.2026 00:37",
   "anki": {
-    "reviewedToday": 0,
-    "dueNow": 5933,
+    "reviewedToday": 27,
+    "dueNow": 5968,
     "history": [
       {
         "date": "2025-09-29",
@@ -1456,20 +1456,28 @@ window.NOTION_DATA = {
       {
         "date": "2026-12-24",
         "count": 71
+      },
+      {
+        "date": "2026-12-27",
+        "count": 21
+      },
+      {
+        "date": "2026-12-28",
+        "count": 6
       }
     ],
-    "stand": "2026-12-24"
+    "stand": "2026-12-28"
   },
   "ankiFach": {
-    "stand": "24.12.2026 12:01",
+    "stand": "28.12.2026 00:37",
     "faecher": {
       "Zivilrecht": {
         "total": 2528,
         "neu": 0,
-        "lernen": 1335,
+        "lernen": 1336,
         "aufbau": 135,
-        "sitzt": 1058,
-        "faellig": 2222
+        "sitzt": 1057,
+        "faellig": 2247
       },
       "Öffentliches Recht": {
         "total": 1315,
@@ -1477,7 +1485,7 @@ window.NOTION_DATA = {
         "lernen": 883,
         "aufbau": 138,
         "sitzt": 253,
-        "faellig": 1139
+        "faellig": 1147
       },
       "Strafrecht": {
         "total": 827,
@@ -1485,7 +1493,7 @@ window.NOTION_DATA = {
         "lernen": 716,
         "aufbau": 15,
         "sitzt": 96,
-        "faellig": 807
+        "faellig": 809
       }
     }
   },
@@ -1518,8 +1526,43 @@ window.NOTION_DATA = {
     ]
   },
   "ankiVerlauf": {
-    "stand": "24.12.2026 12:01",
+    "stand": "28.12.2026 00:37",
     "tage": [
+      {
+        "datum": "2026-12-28",
+        "karten": 6,
+        "neu": 0,
+        "angelegt": 0,
+        "gebiete": [
+          {
+            "fach": "Zivilrecht",
+            "gebiet": "1 BGB AT",
+            "n": 6
+          }
+        ],
+        "faelle": [],
+        "faelleAngelegt": []
+      },
+      {
+        "datum": "2026-12-27",
+        "karten": 13,
+        "neu": 0,
+        "angelegt": 0,
+        "gebiete": [
+          {
+            "fach": "Öffentliches Recht",
+            "gebiet": "1 EuropaR",
+            "n": 13
+          }
+        ],
+        "faelle": [
+          {
+            "name": "EuropaR · Fall 06",
+            "n": 13
+          }
+        ],
+        "faelleAngelegt": []
+      },
       {
         "datum": "2026-12-24",
         "karten": 64,
@@ -2080,7 +2123,7 @@ window.NOTION_DATA = {
       },
       {
         "datum": "2026-12-12",
-        "karten": 138,
+        "karten": 137,
         "neu": 13,
         "angelegt": 0,
         "gebiete": [
@@ -2092,7 +2135,7 @@ window.NOTION_DATA = {
           {
             "fach": "Öffentliches Recht",
             "gebiet": "3 Grundrechte",
-            "n": 38
+            "n": 37
           },
           {
             "fach": "Öffentliches Recht",
@@ -2138,7 +2181,7 @@ window.NOTION_DATA = {
         "faelle": [
           {
             "name": "VerfR · Fall 03",
-            "n": 25
+            "n": 24
           },
           {
             "name": "PolR · Fall 07",
@@ -2357,160 +2400,11 @@ window.NOTION_DATA = {
             "n": 10
           }
         ]
-      },
-      {
-        "datum": "2026-12-07",
-        "karten": 67,
-        "neu": 48,
-        "angelegt": 39,
-        "gebiete": [
-          {
-            "fach": "Zivilrecht",
-            "gebiet": "6 ZPO I",
-            "n": 25
-          },
-          {
-            "fach": "Zivilrecht",
-            "gebiet": "3 SachenR",
-            "n": 18
-          },
-          {
-            "fach": "Öffentliches Recht",
-            "gebiet": "3 Grundrechte",
-            "n": 7
-          },
-          {
-            "fach": "Öffentliches Recht",
-            "gebiet": "8 Polizei- und SicherheitsR",
-            "n": 7
-          },
-          {
-            "fach": "Zivilrecht",
-            "gebiet": "2 SchuldR AT",
-            "n": 5
-          },
-          {
-            "fach": "Zivilrecht",
-            "gebiet": "2 SchuldR BT",
-            "n": 3
-          },
-          {
-            "fach": "Strafrecht",
-            "gebiet": "StrafR BT",
-            "n": 2
-          }
-        ],
-        "faelle": [
-          {
-            "name": "ZPOI · Fall 13",
-            "n": 29
-          },
-          {
-            "name": "ZPOI · Fall 14",
-            "n": 10
-          },
-          {
-            "name": "ZR · 06",
-            "n": 9
-          },
-          {
-            "name": "VerfR · Fall 03",
-            "n": 8
-          },
-          {
-            "name": "PolR · Fall 06",
-            "n": 5
-          }
-        ],
-        "faelleAngelegt": [
-          {
-            "name": "ZPOI · Fall 13",
-            "n": 29
-          },
-          {
-            "name": "ZPOI · Fall 14",
-            "n": 10
-          }
-        ]
-      },
-      {
-        "datum": "2026-12-06",
-        "karten": 77,
-        "neu": 77,
-        "angelegt": 0,
-        "gebiete": [
-          {
-            "fach": "Öffentliches Recht",
-            "gebiet": "8 Polizei- und SicherheitsR",
-            "n": 39
-          },
-          {
-            "fach": "Öffentliches Recht",
-            "gebiet": "3 Grundrechte",
-            "n": 19
-          },
-          {
-            "fach": "Öffentliches Recht",
-            "gebiet": "5 VerwaltungsR AT",
-            "n": 13
-          },
-          {
-            "fach": "Öffentliches Recht",
-            "gebiet": "2 Staatsrecht",
-            "n": 4
-          },
-          {
-            "fach": "Öffentliches Recht",
-            "gebiet": "6 KommunalR",
-            "n": 2
-          }
-        ],
-        "faelle": [
-          {
-            "name": "PolR · Fall 07",
-            "n": 23
-          },
-          {
-            "name": "VerfR · Fall 03",
-            "n": 20
-          },
-          {
-            "name": "PolR · Fall 08",
-            "n": 18
-          },
-          {
-            "name": "PolR · Fall 09",
-            "n": 16
-          }
-        ],
-        "faelleAngelegt": []
-      },
-      {
-        "datum": "2026-12-04",
-        "karten": 0,
-        "neu": 0,
-        "angelegt": 62,
-        "gebiete": [],
-        "faelle": [],
-        "faelleAngelegt": [
-          {
-            "name": "VerfR · Fall 03",
-            "n": 28
-          },
-          {
-            "name": "PolR · Fall 08",
-            "n": 18
-          },
-          {
-            "name": "PolR · Fall 09",
-            "n": 16
-          }
-        ]
       }
     ]
   },
   "rhythmCheck": {
-    "currentWeek": 65,
+    "currentWeek": 66,
     "nachbereitet": 212
   },
   "cases": [
