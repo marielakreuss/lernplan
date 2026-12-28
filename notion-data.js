@@ -1,9 +1,9 @@
-// Automatisch generiert von GitHub Actions
+// Automatisch generiert von sync-notion.py
 window.NOTION_DATA = {
-  "lastSync": "28.12.2026 15:14",
+  "lastSync": "28.12.2026 17:34",
   "anki": {
-    "reviewedToday": 27,
-    "dueNow": 5968,
+    "reviewedToday": 0,
+    "dueNow": 5971,
     "history": [
       {
         "date": "2025-09-29",
@@ -1463,29 +1463,29 @@ window.NOTION_DATA = {
       },
       {
         "date": "2026-12-28",
-        "count": 6
+        "count": 83
       }
     ],
     "stand": "2026-12-28"
   },
   "ankiFach": {
-    "stand": "28.12.2026 00:37",
+    "stand": "28.12.2026 17:34",
     "faecher": {
       "Zivilrecht": {
         "total": 2528,
         "neu": 0,
-        "lernen": 1336,
+        "lernen": 1337,
         "aufbau": 135,
-        "sitzt": 1057,
-        "faellig": 2247
+        "sitzt": 1056,
+        "faellig": 2231
       },
       "Öffentliches Recht": {
         "total": 1315,
-        "neu": 41,
-        "lernen": 883,
+        "neu": 31,
+        "lernen": 893,
         "aufbau": 138,
         "sitzt": 253,
-        "faellig": 1147
+        "faellig": 1166
       },
       "Strafrecht": {
         "total": 827,
@@ -1526,21 +1526,55 @@ window.NOTION_DATA = {
     ]
   },
   "ankiVerlauf": {
-    "stand": "28.12.2026 00:37",
+    "stand": "28.12.2026 17:34",
     "tage": [
       {
         "datum": "2026-12-28",
-        "karten": 6,
-        "neu": 0,
+        "karten": 58,
+        "neu": 10,
         "angelegt": 0,
         "gebiete": [
           {
             "fach": "Zivilrecht",
             "gebiet": "1 BGB AT",
-            "n": 6
+            "n": 40
+          },
+          {
+            "fach": "Öffentliches Recht",
+            "gebiet": "1 EuropaR",
+            "n": 18
           }
         ],
-        "faelle": [],
+        "faelle": [
+          {
+            "name": "EuropaR · Fall 06",
+            "n": 17
+          },
+          {
+            "name": "BGBAT · Fall 11",
+            "n": 8
+          },
+          {
+            "name": "SchuldRBT2 · Fall 15",
+            "n": 8
+          },
+          {
+            "name": "BGBAT · Fall 08",
+            "n": 6
+          },
+          {
+            "name": "UKK · 1488",
+            "n": 4
+          },
+          {
+            "name": "BGBAT · Fall 01",
+            "n": 3
+          },
+          {
+            "name": "BGBAT · Fall 02",
+            "n": 3
+          }
+        ],
         "faelleAngelegt": []
       },
       {
