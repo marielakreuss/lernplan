@@ -1,9 +1,9 @@
 // Automatisch generiert von sync-notion.py
 window.NOTION_DATA = {
-  "lastSync": "28.12.2026 19:39",
+  "lastSync": "28.12.2026 20:41",
   "anki": {
-    "reviewedToday": 104,
-    "dueNow": 5952,
+    "reviewedToday": 152,
+    "dueNow": 5926,
     "history": [
       {
         "date": "2025-09-29",
@@ -1463,13 +1463,13 @@ window.NOTION_DATA = {
       },
       {
         "date": "2026-12-28",
-        "count": 187
+        "count": 235
       }
     ],
     "stand": "2026-12-28"
   },
   "ankiFach": {
-    "stand": "28.12.2026 19:39",
+    "stand": "28.12.2026 20:41",
     "faecher": {
       "Zivilrecht": {
         "total": 2528,
@@ -1477,7 +1477,7 @@ window.NOTION_DATA = {
         "lernen": 1337,
         "aufbau": 135,
         "sitzt": 1056,
-        "faellig": 2231
+        "faellig": 2213
       },
       "Öffentliches Recht": {
         "total": 1315,
@@ -1493,7 +1493,7 @@ window.NOTION_DATA = {
         "lernen": 716,
         "aufbau": 15,
         "sitzt": 96,
-        "faellig": 809
+        "faellig": 801
       }
     }
   },
@@ -1526,11 +1526,11 @@ window.NOTION_DATA = {
     ]
   },
   "ankiVerlauf": {
-    "stand": "28.12.2026 19:39",
+    "stand": "28.12.2026 20:41",
     "tage": [
       {
         "datum": "2026-12-28",
-        "karten": 113,
+        "karten": 134,
         "neu": 41,
         "angelegt": 0,
         "gebiete": [
@@ -1542,7 +1542,17 @@ window.NOTION_DATA = {
           {
             "fach": "Zivilrecht",
             "gebiet": "1 BGB AT",
-            "n": 40
+            "n": 45
+          },
+          {
+            "fach": "Zivilrecht",
+            "gebiet": "2 SchuldR AT",
+            "n": 11
+          },
+          {
+            "fach": "Strafrecht",
+            "gebiet": "StrafR BT",
+            "n": 8
           },
           {
             "fach": "Öffentliches Recht",
@@ -1555,14 +1565,14 @@ window.NOTION_DATA = {
             "n": 7
           },
           {
-            "fach": "Strafrecht",
-            "gebiet": "StrafR BT",
-            "n": 5
-          },
-          {
             "fach": "Öffentliches Recht",
             "gebiet": "5 VerwaltungsR AT",
             "n": 3
+          },
+          {
+            "fach": "Zivilrecht",
+            "gebiet": "2 SchuldR BT",
+            "n": 2
           },
           {
             "fach": "Öffentliches Recht",
@@ -1578,6 +1588,10 @@ window.NOTION_DATA = {
           {
             "name": "EuropaR · Fall 08",
             "n": 19
+          },
+          {
+            "name": "StGB · Fall 14",
+            "n": 8
           },
           {
             "name": "BGBAT · Fall 11",
@@ -1600,10 +1614,6 @@ window.NOTION_DATA = {
             "n": 6
           },
           {
-            "name": "StGB · Fall 14",
-            "n": 5
-          },
-          {
             "name": "VerfR · Fall 05",
             "n": 5
           },
@@ -1612,7 +1622,19 @@ window.NOTION_DATA = {
             "n": 5
           },
           {
+            "name": "ZR · 13",
+            "n": 4
+          },
+          {
             "name": "UKK · 1488",
+            "n": 4
+          },
+          {
+            "name": "SchuldRAT · Fall 07",
+            "n": 4
+          },
+          {
+            "name": "SchuldRAT · Fall 09",
             "n": 4
           },
           {
@@ -1621,6 +1643,14 @@ window.NOTION_DATA = {
           },
           {
             "name": "BGBAT · Fall 02",
+            "n": 3
+          },
+          {
+            "name": "SchuldRAT · Fall 10",
+            "n": 3
+          },
+          {
+            "name": "SchuldRAT · Fall 21",
             "n": 3
           }
         ],
