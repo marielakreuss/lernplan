@@ -1,6 +1,6 @@
 // Automatisch generiert von sync-notion.py
 window.NOTION_DATA = {
-  "lastSync": "28.12.2026 20:41",
+  "lastSync": "28.12.2026 21:44",
   "anki": {
     "reviewedToday": 152,
     "dueNow": 5926,
@@ -1469,7 +1469,7 @@ window.NOTION_DATA = {
     "stand": "2026-12-28"
   },
   "ankiFach": {
-    "stand": "28.12.2026 20:41",
+    "stand": "28.12.2026 21:44",
     "faecher": {
       "Zivilrecht": {
         "total": 2528,
@@ -1480,8 +1480,8 @@ window.NOTION_DATA = {
         "faellig": 2213
       },
       "Öffentliches Recht": {
-        "total": 1315,
-        "neu": 0,
+        "total": 1329,
+        "neu": 14,
         "lernen": 924,
         "aufbau": 138,
         "sitzt": 253,
@@ -1526,13 +1526,13 @@ window.NOTION_DATA = {
     ]
   },
   "ankiVerlauf": {
-    "stand": "28.12.2026 20:41",
+    "stand": "28.12.2026 21:44",
     "tage": [
       {
         "datum": "2026-12-28",
         "karten": 134,
         "neu": 41,
-        "angelegt": 0,
+        "angelegt": 14,
         "gebiete": [
           {
             "fach": "Öffentliches Recht",
@@ -1654,7 +1654,12 @@ window.NOTION_DATA = {
             "n": 3
           }
         ],
-        "faelleAngelegt": []
+        "faelleAngelegt": [
+          {
+            "name": "EuropaR · Fall 09",
+            "n": 14
+          }
+        ]
       },
       {
         "datum": "2026-12-27",
@@ -2518,7 +2523,7 @@ window.NOTION_DATA = {
   },
   "rhythmCheck": {
     "currentWeek": 66,
-    "nachbereitet": 212
+    "nachbereitet": 213
   },
   "cases": [
     {
@@ -3977,7 +3982,7 @@ window.NOTION_DATA = {
       "title": "StPO Fall03",
       "status": "Nicht nachbereitet",
       "woche": 66,
-      "datum": "2026-12-28",
+      "datum": "2026-12-29",
       "rechtsgebiet": [
         "StPO"
       ],
@@ -5649,7 +5654,7 @@ window.NOTION_DATA = {
       "title": "Europarecht Fall11",
       "status": "Nicht nachbereitet",
       "woche": 66,
-      "datum": "2026-12-29",
+      "datum": "2026-12-28",
       "rechtsgebiet": [
         "Europarecht"
       ],
@@ -5675,7 +5680,7 @@ window.NOTION_DATA = {
     },
     {
       "title": "Europarecht Fall09",
-      "status": "Nicht nachbereitet",
+      "status": "Nachbereitet",
       "woche": 66,
       "datum": "2026-12-28",
       "rechtsgebiet": [
@@ -7514,7 +7519,7 @@ window.NOTION_DATA = {
     }
   ],
   "stats": {
-    "nachbereitet": 222,
+    "nachbereitet": 223,
     "inBearbeitung": 8,
     "total": 353,
     "klkGesamt": 98,
