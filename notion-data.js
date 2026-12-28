@@ -1,9 +1,9 @@
 // Automatisch generiert von sync-notion.py
 window.NOTION_DATA = {
-  "lastSync": "28.12.2026 18:37",
+  "lastSync": "28.12.2026 19:39",
   "anki": {
-    "reviewedToday": 33,
-    "dueNow": 5978,
+    "reviewedToday": 104,
+    "dueNow": 5952,
     "history": [
       {
         "date": "2025-09-29",
@@ -1463,13 +1463,13 @@ window.NOTION_DATA = {
       },
       {
         "date": "2026-12-28",
-        "count": 116
+        "count": 187
       }
     ],
     "stand": "2026-12-28"
   },
   "ankiFach": {
-    "stand": "28.12.2026 18:36",
+    "stand": "28.12.2026 19:39",
     "faecher": {
       "Zivilrecht": {
         "total": 2528,
@@ -1481,11 +1481,11 @@ window.NOTION_DATA = {
       },
       "Öffentliches Recht": {
         "total": 1315,
-        "neu": 5,
-        "lernen": 919,
+        "neu": 0,
+        "lernen": 924,
         "aufbau": 138,
         "sitzt": 253,
-        "faellig": 1177
+        "faellig": 1147
       },
       "Strafrecht": {
         "total": 827,
@@ -1526,23 +1526,48 @@ window.NOTION_DATA = {
     ]
   },
   "ankiVerlauf": {
-    "stand": "28.12.2026 18:36",
+    "stand": "28.12.2026 19:39",
     "tage": [
       {
         "datum": "2026-12-28",
-        "karten": 84,
-        "neu": 36,
+        "karten": 113,
+        "neu": 41,
         "angelegt": 0,
         "gebiete": [
           {
             "fach": "Öffentliches Recht",
             "gebiet": "1 EuropaR",
-            "n": 44
+            "n": 49
           },
           {
             "fach": "Zivilrecht",
             "gebiet": "1 BGB AT",
             "n": 40
+          },
+          {
+            "fach": "Öffentliches Recht",
+            "gebiet": "2 Staatsrecht",
+            "n": 7
+          },
+          {
+            "fach": "Öffentliches Recht",
+            "gebiet": "3 Grundrechte",
+            "n": 7
+          },
+          {
+            "fach": "Strafrecht",
+            "gebiet": "StrafR BT",
+            "n": 5
+          },
+          {
+            "fach": "Öffentliches Recht",
+            "gebiet": "5 VerwaltungsR AT",
+            "n": 3
+          },
+          {
+            "fach": "Öffentliches Recht",
+            "gebiet": "8 Polizei- und SicherheitsR",
+            "n": 2
           }
         ],
         "faelle": [
@@ -1552,7 +1577,7 @@ window.NOTION_DATA = {
           },
           {
             "name": "EuropaR · Fall 08",
-            "n": 14
+            "n": 19
           },
           {
             "name": "BGBAT · Fall 11",
@@ -1567,8 +1592,24 @@ window.NOTION_DATA = {
             "n": 8
           },
           {
+            "name": "VerfR · Fall 06",
+            "n": 8
+          },
+          {
             "name": "BGBAT · Fall 08",
             "n": 6
+          },
+          {
+            "name": "StGB · Fall 14",
+            "n": 5
+          },
+          {
+            "name": "VerfR · Fall 05",
+            "n": 5
+          },
+          {
+            "name": "VerfR · Fall 07",
+            "n": 5
           },
           {
             "name": "UKK · 1488",
@@ -2755,7 +2796,7 @@ window.NOTION_DATA = {
       "rechtsgebiet": [],
       "fach": "Zivilrecht",
       "typ": "Klausurenkurs",
-      "bewertung": null,
+      "bewertung": 3,
       "abgegeben": true,
       "url": "https://app.notion.com/p/KW-15-Give-it-Beck-Mann-3e5539e733aa81c8ae5bd0e2d671d48c"
     },
