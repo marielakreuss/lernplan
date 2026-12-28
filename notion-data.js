@@ -1,9 +1,9 @@
 // Automatisch generiert von sync-notion.py
 window.NOTION_DATA = {
-  "lastSync": "28.12.2026 17:34",
+  "lastSync": "28.12.2026 18:37",
   "anki": {
-    "reviewedToday": 0,
-    "dueNow": 5971,
+    "reviewedToday": 33,
+    "dueNow": 5978,
     "history": [
       {
         "date": "2025-09-29",
@@ -1463,13 +1463,13 @@ window.NOTION_DATA = {
       },
       {
         "date": "2026-12-28",
-        "count": 83
+        "count": 116
       }
     ],
     "stand": "2026-12-28"
   },
   "ankiFach": {
-    "stand": "28.12.2026 17:34",
+    "stand": "28.12.2026 18:36",
     "faecher": {
       "Zivilrecht": {
         "total": 2528,
@@ -1481,11 +1481,11 @@ window.NOTION_DATA = {
       },
       "Öffentliches Recht": {
         "total": 1315,
-        "neu": 31,
-        "lernen": 893,
+        "neu": 5,
+        "lernen": 919,
         "aufbau": 138,
         "sitzt": 253,
-        "faellig": 1166
+        "faellig": 1177
       },
       "Strafrecht": {
         "total": 827,
@@ -1526,29 +1526,33 @@ window.NOTION_DATA = {
     ]
   },
   "ankiVerlauf": {
-    "stand": "28.12.2026 17:34",
+    "stand": "28.12.2026 18:36",
     "tage": [
       {
         "datum": "2026-12-28",
-        "karten": 58,
-        "neu": 10,
+        "karten": 84,
+        "neu": 36,
         "angelegt": 0,
         "gebiete": [
+          {
+            "fach": "Öffentliches Recht",
+            "gebiet": "1 EuropaR",
+            "n": 44
+          },
           {
             "fach": "Zivilrecht",
             "gebiet": "1 BGB AT",
             "n": 40
-          },
-          {
-            "fach": "Öffentliches Recht",
-            "gebiet": "1 EuropaR",
-            "n": 18
           }
         ],
         "faelle": [
           {
             "name": "EuropaR · Fall 06",
-            "n": 17
+            "n": 21
+          },
+          {
+            "name": "EuropaR · Fall 08",
+            "n": 14
           },
           {
             "name": "BGBAT · Fall 11",
@@ -1556,6 +1560,10 @@ window.NOTION_DATA = {
           },
           {
             "name": "SchuldRBT2 · Fall 15",
+            "n": 8
+          },
+          {
+            "name": "EuropaR · Fall 07",
             "n": 8
           },
           {
