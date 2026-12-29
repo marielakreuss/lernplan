@@ -1,9 +1,9 @@
 // Automatisch generiert von sync-notion.py
 window.NOTION_DATA = {
-  "lastSync": "29.12.2026 15:38",
+  "lastSync": "29.12.2026 16:41",
   "anki": {
-    "reviewedToday": 1,
-    "dueNow": 6003,
+    "reviewedToday": 61,
+    "dueNow": 5991,
     "history": [
       {
         "date": "2025-09-29",
@@ -1467,13 +1467,13 @@ window.NOTION_DATA = {
       },
       {
         "date": "2026-12-29",
-        "count": 1
+        "count": 61
       }
     ],
     "stand": "2026-12-29"
   },
   "ankiFach": {
-    "stand": "29.12.2026 15:38",
+    "stand": "29.12.2026 16:41",
     "faecher": {
       "Zivilrecht": {
         "total": 2528,
@@ -1485,11 +1485,11 @@ window.NOTION_DATA = {
       },
       "Öffentliches Recht": {
         "total": 1336,
-        "neu": 21,
-        "lernen": 924,
-        "aufbau": 138,
-        "sitzt": 253,
-        "faellig": 1194
+        "neu": 0,
+        "lernen": 942,
+        "aufbau": 137,
+        "sitzt": 257,
+        "faellig": 1180
       },
       "Strafrecht": {
         "total": 827,
@@ -1530,21 +1530,39 @@ window.NOTION_DATA = {
     ]
   },
   "ankiVerlauf": {
-    "stand": "29.12.2026 15:38",
+    "stand": "29.12.2026 16:41",
     "tage": [
       {
         "datum": "2026-12-29",
-        "karten": 1,
-        "neu": 0,
+        "karten": 46,
+        "neu": 21,
         "angelegt": 0,
         "gebiete": [
           {
             "fach": "Öffentliches Recht",
             "gebiet": "1 EuropaR",
+            "n": 45
+          },
+          {
+            "fach": "Öffentliches Recht",
+            "gebiet": "2 Staatsrecht",
             "n": 1
           }
         ],
-        "faelle": [],
+        "faelle": [
+          {
+            "name": "EuropaR · Fall 01",
+            "n": 22
+          },
+          {
+            "name": "EuropaR · Fall 09",
+            "n": 14
+          },
+          {
+            "name": "EuropaR · Fall 10",
+            "n": 7
+          }
+        ],
         "faelleAngelegt": []
       },
       {
