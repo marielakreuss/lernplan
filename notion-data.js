@@ -1,9 +1,9 @@
 // Automatisch generiert von sync-notion.py
 window.NOTION_DATA = {
-  "lastSync": "29.12.2026 16:41",
+  "lastSync": "29.12.2026 17:43",
   "anki": {
-    "reviewedToday": 61,
-    "dueNow": 5991,
+    "reviewedToday": 155,
+    "dueNow": 5924,
     "history": [
       {
         "date": "2025-09-29",
@@ -1467,29 +1467,29 @@ window.NOTION_DATA = {
       },
       {
         "date": "2026-12-29",
-        "count": 61
+        "count": 155
       }
     ],
     "stand": "2026-12-29"
   },
   "ankiFach": {
-    "stand": "29.12.2026 16:41",
+    "stand": "29.12.2026 17:43",
     "faecher": {
       "Zivilrecht": {
         "total": 2528,
         "neu": 0,
-        "lernen": 1337,
+        "lernen": 1343,
         "aufbau": 135,
-        "sitzt": 1056,
-        "faellig": 2235
+        "sitzt": 1050,
+        "faellig": 2195
       },
       "Öffentliches Recht": {
-        "total": 1336,
-        "neu": 0,
+        "total": 1348,
+        "neu": 12,
         "lernen": 942,
         "aufbau": 137,
         "sitzt": 257,
-        "faellig": 1180
+        "faellig": 1155
       },
       "Strafrecht": {
         "total": 827,
@@ -1530,18 +1530,28 @@ window.NOTION_DATA = {
     ]
   },
   "ankiVerlauf": {
-    "stand": "29.12.2026 16:41",
+    "stand": "29.12.2026 17:43",
     "tage": [
       {
         "datum": "2026-12-29",
-        "karten": 46,
+        "karten": 100,
         "neu": 21,
-        "angelegt": 0,
+        "angelegt": 12,
         "gebiete": [
           {
             "fach": "Öffentliches Recht",
             "gebiet": "1 EuropaR",
-            "n": 45
+            "n": 57
+          },
+          {
+            "fach": "Zivilrecht",
+            "gebiet": "3 SachenR",
+            "n": 40
+          },
+          {
+            "fach": "Öffentliches Recht",
+            "gebiet": "3 Grundrechte",
+            "n": 2
           },
           {
             "fach": "Öffentliches Recht",
@@ -1559,11 +1569,28 @@ window.NOTION_DATA = {
             "n": 14
           },
           {
+            "name": "EuropaR · Fall 06",
+            "n": 10
+          },
+          {
             "name": "EuropaR · Fall 10",
             "n": 7
+          },
+          {
+            "name": "SachenR · Fall 10",
+            "n": 4
+          },
+          {
+            "name": "SachenR · Fall 14",
+            "n": 3
           }
         ],
-        "faelleAngelegt": []
+        "faelleAngelegt": [
+          {
+            "name": "EuropaR · Fall 11",
+            "n": 12
+          }
+        ]
       },
       {
         "datum": "2026-12-28",
