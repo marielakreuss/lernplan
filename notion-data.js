@@ -1,9 +1,9 @@
-// Automatisch generiert von GitHub Actions
+// Automatisch generiert von sync-notion.py
 window.NOTION_DATA = {
-  "lastSync": "29.12.2026 14:18",
+  "lastSync": "29.12.2026 15:38",
   "anki": {
-    "reviewedToday": 152,
-    "dueNow": 5926,
+    "reviewedToday": 1,
+    "dueNow": 6003,
     "history": [
       {
         "date": "2025-09-29",
@@ -1463,13 +1463,17 @@ window.NOTION_DATA = {
       },
       {
         "date": "2026-12-28",
-        "count": 235
+        "count": 238
+      },
+      {
+        "date": "2026-12-29",
+        "count": 1
       }
     ],
-    "stand": "2026-12-28"
+    "stand": "2026-12-29"
   },
   "ankiFach": {
-    "stand": "28.12.2026 22:46",
+    "stand": "29.12.2026 15:38",
     "faecher": {
       "Zivilrecht": {
         "total": 2528,
@@ -1477,15 +1481,15 @@ window.NOTION_DATA = {
         "lernen": 1337,
         "aufbau": 135,
         "sitzt": 1056,
-        "faellig": 2213
+        "faellig": 2235
       },
       "Öffentliches Recht": {
-        "total": 1329,
-        "neu": 14,
+        "total": 1336,
+        "neu": 21,
         "lernen": 924,
         "aufbau": 138,
         "sitzt": 253,
-        "faellig": 1147
+        "faellig": 1194
       },
       "Strafrecht": {
         "total": 827,
@@ -1493,7 +1497,7 @@ window.NOTION_DATA = {
         "lernen": 716,
         "aufbau": 15,
         "sitzt": 96,
-        "faellig": 801
+        "faellig": 809
       }
     }
   },
@@ -1526,13 +1530,28 @@ window.NOTION_DATA = {
     ]
   },
   "ankiVerlauf": {
-    "stand": "28.12.2026 22:46",
+    "stand": "29.12.2026 15:38",
     "tage": [
       {
+        "datum": "2026-12-29",
+        "karten": 1,
+        "neu": 0,
+        "angelegt": 0,
+        "gebiete": [
+          {
+            "fach": "Öffentliches Recht",
+            "gebiet": "1 EuropaR",
+            "n": 1
+          }
+        ],
+        "faelle": [],
+        "faelleAngelegt": []
+      },
+      {
         "datum": "2026-12-28",
-        "karten": 134,
+        "karten": 137,
         "neu": 41,
-        "angelegt": 14,
+        "angelegt": 21,
         "gebiete": [
           {
             "fach": "Öffentliches Recht",
@@ -1563,6 +1582,11 @@ window.NOTION_DATA = {
             "fach": "Öffentliches Recht",
             "gebiet": "3 Grundrechte",
             "n": 7
+          },
+          {
+            "fach": "Zivilrecht",
+            "gebiet": "3 SachenR",
+            "n": 3
           },
           {
             "fach": "Öffentliches Recht",
@@ -1646,6 +1670,10 @@ window.NOTION_DATA = {
             "n": 3
           },
           {
+            "name": "SachenR · Fall 19",
+            "n": 3
+          },
+          {
             "name": "SchuldRAT · Fall 10",
             "n": 3
           },
@@ -1658,6 +1686,10 @@ window.NOTION_DATA = {
           {
             "name": "EuropaR · Fall 09",
             "n": 14
+          },
+          {
+            "name": "EuropaR · Fall 10",
+            "n": 7
           }
         ]
       },
@@ -2502,20 +2534,6 @@ window.NOTION_DATA = {
           {
             "name": "SchuldRAT · Fall 10",
             "n": 11
-          }
-        ]
-      },
-      {
-        "datum": "2026-12-08",
-        "karten": 0,
-        "neu": 0,
-        "angelegt": 10,
-        "gebiete": [],
-        "faelle": [],
-        "faelleAngelegt": [
-          {
-            "name": "StGB · Fall 13",
-            "n": 10
           }
         ]
       }
