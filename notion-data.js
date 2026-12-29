@@ -1,6 +1,6 @@
 // Automatisch generiert von sync-notion.py
 window.NOTION_DATA = {
-  "lastSync": "28.12.2026 21:44",
+  "lastSync": "29.12.2026 02:12",
   "anki": {
     "reviewedToday": 152,
     "dueNow": 5926,
@@ -1469,7 +1469,7 @@ window.NOTION_DATA = {
     "stand": "2026-12-28"
   },
   "ankiFach": {
-    "stand": "28.12.2026 21:44",
+    "stand": "28.12.2026 22:46",
     "faecher": {
       "Zivilrecht": {
         "total": 2528,
@@ -1526,7 +1526,7 @@ window.NOTION_DATA = {
     ]
   },
   "ankiVerlauf": {
-    "stand": "28.12.2026 21:44",
+    "stand": "28.12.2026 22:46",
     "tage": [
       {
         "datum": "2026-12-28",
@@ -2523,7 +2523,7 @@ window.NOTION_DATA = {
   },
   "rhythmCheck": {
     "currentWeek": 66,
-    "nachbereitet": 213
+    "nachbereitet": 214
   },
   "cases": [
     {
@@ -5654,7 +5654,7 @@ window.NOTION_DATA = {
       "title": "Europarecht Fall11",
       "status": "Nicht nachbereitet",
       "woche": 66,
-      "datum": "2026-12-28",
+      "datum": "2026-12-29",
       "rechtsgebiet": [
         "Europarecht"
       ],
@@ -5666,9 +5666,9 @@ window.NOTION_DATA = {
     },
     {
       "title": "Europarecht Fall10",
-      "status": "Nicht nachbereitet",
+      "status": "Nachbereitet",
       "woche": 66,
-      "datum": "2026-12-29",
+      "datum": "2026-12-28",
       "rechtsgebiet": [
         "Europarecht"
       ],
@@ -7519,7 +7519,7 @@ window.NOTION_DATA = {
     }
   ],
   "stats": {
-    "nachbereitet": 223,
+    "nachbereitet": 224,
     "inBearbeitung": 8,
     "total": 353,
     "klkGesamt": 98,
