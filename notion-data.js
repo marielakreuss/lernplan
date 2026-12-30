@@ -1,9 +1,9 @@
 // Automatisch generiert von sync-notion.py
 window.NOTION_DATA = {
-  "lastSync": "30.12.2026 09:32",
+  "lastSync": "30.12.2026 11:41",
   "anki": {
-    "reviewedToday": 0,
-    "dueNow": 5985,
+    "reviewedToday": 56,
+    "dueNow": 5972,
     "history": [
       {
         "date": "2025-09-29",
@@ -1468,12 +1468,16 @@ window.NOTION_DATA = {
       {
         "date": "2026-12-29",
         "count": 155
+      },
+      {
+        "date": "2026-12-30",
+        "count": 57
       }
     ],
     "stand": "2026-12-30"
   },
   "ankiFach": {
-    "stand": "30.12.2026 09:17",
+    "stand": "30.12.2026 11:41",
     "faecher": {
       "Zivilrecht": {
         "total": 2528,
@@ -1485,11 +1489,11 @@ window.NOTION_DATA = {
       },
       "Öffentliches Recht": {
         "total": 1356,
-        "neu": 20,
-        "lernen": 942,
-        "aufbau": 137,
-        "sitzt": 257,
-        "faellig": 1203
+        "neu": 7,
+        "lernen": 966,
+        "aufbau": 133,
+        "sitzt": 250,
+        "faellig": 1191
       },
       "Strafrecht": {
         "total": 827,
@@ -1530,8 +1534,51 @@ window.NOTION_DATA = {
     ]
   },
   "ankiVerlauf": {
-    "stand": "30.12.2026 09:32",
+    "stand": "30.12.2026 11:41",
     "tage": [
+      {
+        "datum": "2026-12-30",
+        "karten": 39,
+        "neu": 13,
+        "angelegt": 0,
+        "gebiete": [
+          {
+            "fach": "Öffentliches Recht",
+            "gebiet": "4 Staatshaftungsrecht",
+            "n": 18
+          },
+          {
+            "fach": "Öffentliches Recht",
+            "gebiet": "1 EuropaR",
+            "n": 12
+          },
+          {
+            "fach": "Öffentliches Recht",
+            "gebiet": "2 Staatsrecht",
+            "n": 6
+          },
+          {
+            "fach": "Öffentliches Recht",
+            "gebiet": "3 Grundrechte",
+            "n": 3
+          }
+        ],
+        "faelle": [
+          {
+            "name": "StaatshaftungsR · Fall 04",
+            "n": 17
+          },
+          {
+            "name": "EuropaR · Fall 11",
+            "n": 14
+          },
+          {
+            "name": "EuropaR · Fall 05",
+            "n": 5
+          }
+        ],
+        "faelleAngelegt": []
+      },
       {
         "datum": "2026-12-29",
         "karten": 100,
@@ -2512,7 +2559,7 @@ window.NOTION_DATA = {
   },
   "rhythmCheck": {
     "currentWeek": 66,
-    "nachbereitet": 214
+    "nachbereitet": 215
   },
   "cases": [
     {
@@ -5641,7 +5688,7 @@ window.NOTION_DATA = {
     },
     {
       "title": "Europarecht Fall11",
-      "status": "Nicht nachbereitet",
+      "status": "Nachbereitet",
       "woche": 66,
       "datum": "2026-12-29",
       "rechtsgebiet": [
@@ -7508,7 +7555,7 @@ window.NOTION_DATA = {
     }
   ],
   "stats": {
-    "nachbereitet": 224,
+    "nachbereitet": 225,
     "inBearbeitung": 8,
     "total": 353,
     "klkGesamt": 98,
