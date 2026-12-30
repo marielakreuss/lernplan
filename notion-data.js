@@ -1,9 +1,9 @@
-// Automatisch generiert von GitHub Actions
+// Automatisch generiert von sync-notion.py
 window.NOTION_DATA = {
-  "lastSync": "30.12.2026 16:17",
+  "lastSync": "30.12.2026 17:49",
   "anki": {
-    "reviewedToday": 145,
-    "dueNow": 5943,
+    "reviewedToday": 191,
+    "dueNow": 5928,
     "history": [
       {
         "date": "2025-09-29",
@@ -1471,21 +1471,21 @@ window.NOTION_DATA = {
       },
       {
         "date": "2026-12-30",
-        "count": 145
+        "count": 191
       }
     ],
     "stand": "2026-12-30"
   },
   "ankiFach": {
-    "stand": "30.12.2026 16:46",
+    "stand": "30.12.2026 17:48",
     "faecher": {
       "Zivilrecht": {
         "total": 2556,
         "neu": 28,
-        "lernen": 1346,
+        "lernen": 1353,
         "aufbau": 134,
-        "sitzt": 1048,
-        "faellig": 2204
+        "sitzt": 1041,
+        "faellig": 2177
       },
       "Öffentliches Recht": {
         "total": 1356,
@@ -1493,11 +1493,11 @@ window.NOTION_DATA = {
         "lernen": 977,
         "aufbau": 129,
         "sitzt": 250,
-        "faellig": 1165
+        "faellig": 1170
       },
       "Strafrecht": {
-        "total": 827,
-        "neu": 0,
+        "total": 840,
+        "neu": 13,
         "lernen": 716,
         "aufbau": 15,
         "sitzt": 96,
@@ -1534,14 +1534,19 @@ window.NOTION_DATA = {
     ]
   },
   "ankiVerlauf": {
-    "stand": "30.12.2026 16:46",
+    "stand": "30.12.2026 17:48",
     "tage": [
       {
         "datum": "2026-12-30",
-        "karten": 66,
+        "karten": 98,
         "neu": 20,
-        "angelegt": 28,
+        "angelegt": 41,
         "gebiete": [
+          {
+            "fach": "Zivilrecht",
+            "gebiet": "2 SchuldR AT",
+            "n": 40
+          },
           {
             "fach": "Öffentliches Recht",
             "gebiet": "4 Staatshaftungsrecht",
@@ -1551,11 +1556,6 @@ window.NOTION_DATA = {
             "fach": "Öffentliches Recht",
             "gebiet": "1 EuropaR",
             "n": 19
-          },
-          {
-            "fach": "Zivilrecht",
-            "gebiet": "2 SchuldR AT",
-            "n": 8
           },
           {
             "fach": "Öffentliches Recht",
@@ -1578,15 +1578,35 @@ window.NOTION_DATA = {
             "n": 15
           },
           {
+            "name": "SchuldRAT · Fall 17",
+            "n": 11
+          },
+          {
+            "name": "SchuldRAT · Fall 04",
+            "n": 8
+          },
+          {
             "name": "EuropaR · Fall 05",
             "n": 7
           },
           {
-            "name": "SchuldRAT · Fall 17",
+            "name": "UKK · 1488",
+            "n": 4
+          },
+          {
+            "name": "SchuldRAT · Fall 11",
+            "n": 3
+          },
+          {
+            "name": "SchuldRAT · Fall 20",
             "n": 3
           }
         ],
         "faelleAngelegt": [
+          {
+            "name": "StPO · Fall 03",
+            "n": 13
+          },
           {
             "name": "BGBAT · Fall 09",
             "n": 13
@@ -1884,7 +1904,7 @@ window.NOTION_DATA = {
           },
           {
             "name": "VerfR · Fall 03",
-            "n": 9
+            "n": 7
           },
           {
             "name": "PolR · Fall 09",
@@ -2089,16 +2109,16 @@ window.NOTION_DATA = {
             "n": 16
           },
           {
-            "name": "VerfR · Fall 03",
-            "n": 11
-          },
-          {
             "name": "PolR · Fall 07",
             "n": 10
           },
           {
             "name": "PolR · Fall 09",
             "n": 10
+          },
+          {
+            "name": "VerfR · Fall 03",
+            "n": 9
           },
           {
             "name": "SachenR · Fall 05",
@@ -2444,16 +2464,16 @@ window.NOTION_DATA = {
         ],
         "faelle": [
           {
-            "name": "VerfR · Fall 03",
-            "n": 24
-          },
-          {
             "name": "PolR · Fall 07",
             "n": 23
           },
           {
             "name": "VerfR · Fall 05",
             "n": 22
+          },
+          {
+            "name": "VerfR · Fall 03",
+            "n": 20
           },
           {
             "name": "PolR · Fall 08",
@@ -2470,6 +2490,10 @@ window.NOTION_DATA = {
           {
             "name": "ZPOI · Fall 14",
             "n": 5
+          },
+          {
+            "name": "StPO · Fall 03",
+            "n": 4
           },
           {
             "name": "ZPOI · Fall 08",
@@ -2648,7 +2672,9 @@ window.NOTION_DATA = {
       "status": "Nicht nachbereitet",
       "woche": 66,
       "datum": "2027-01-03",
-      "rechtsgebiet": [],
+      "rechtsgebiet": [
+        "VerwaltungsR AT"
+      ],
       "fach": "Öffentliches Recht",
       "typ": "Klausurenkurs",
       "bewertung": null,
@@ -2886,7 +2912,10 @@ window.NOTION_DATA = {
       "status": "Nicht nachbereitet",
       "woche": 62,
       "datum": "2026-12-03",
-      "rechtsgebiet": [],
+      "rechtsgebiet": [
+        "SachenR",
+        "SchuldR AT"
+      ],
       "fach": "Zivilrecht",
       "typ": "Klausurenkurs",
       "bewertung": 3,
@@ -2898,7 +2927,11 @@ window.NOTION_DATA = {
       "status": "Nicht nachbereitet",
       "woche": 58,
       "datum": "2026-11-05",
-      "rechtsgebiet": [],
+      "rechtsgebiet": [
+        "SachenR",
+        "FamilienR",
+        "ErbR"
+      ],
       "fach": "Zivilrecht",
       "typ": "Klausurenkurs",
       "bewertung": null,
@@ -2910,7 +2943,13 @@ window.NOTION_DATA = {
       "status": "Nicht nachbereitet",
       "woche": 62,
       "datum": "2026-12-05",
-      "rechtsgebiet": [],
+      "rechtsgebiet": [
+        "BGB AT",
+        "SchuldR AT",
+        "SchuldR BT",
+        "SchuldR BT 2",
+        "ZPO I"
+      ],
       "fach": "Zivilrecht",
       "typ": "Klausurenkurs",
       "bewertung": null,
@@ -2922,7 +2961,11 @@ window.NOTION_DATA = {
       "status": "Nicht nachbereitet",
       "woche": 61,
       "datum": "2026-11-28",
-      "rechtsgebiet": [],
+      "rechtsgebiet": [
+        "Strafrecht AT",
+        "Strafrecht BT",
+        "StPO"
+      ],
       "fach": "Strafrecht",
       "typ": "Klausurenkurs",
       "bewertung": 3,
@@ -3079,7 +3122,9 @@ window.NOTION_DATA = {
       "status": "Nicht nachbereitet",
       "woche": 67,
       "datum": "2027-01-09",
-      "rechtsgebiet": [],
+      "rechtsgebiet": [
+        "VerfassungsR"
+      ],
       "fach": "Öffentliches Recht",
       "typ": "Klausurenkurs",
       "bewertung": null,
@@ -3119,7 +3164,12 @@ window.NOTION_DATA = {
       "status": "Nicht nachbereitet",
       "woche": 51,
       "datum": "2026-09-19",
-      "rechtsgebiet": [],
+      "rechtsgebiet": [
+        "SchuldR BT 2",
+        "BGB AT",
+        "SachenR",
+        "ZPO I"
+      ],
       "fach": "Zivilrecht",
       "typ": "Klausurenkurs",
       "bewertung": null,
@@ -3145,7 +3195,10 @@ window.NOTION_DATA = {
       "status": "Nicht nachbereitet",
       "woche": 51,
       "datum": "2026-09-16",
-      "rechtsgebiet": [],
+      "rechtsgebiet": [
+        "BauR",
+        "VerwaltungsR AT"
+      ],
       "fach": "Öffentliches Recht",
       "typ": "Klausurenkurs",
       "bewertung": null,
@@ -3389,7 +3442,10 @@ window.NOTION_DATA = {
       "status": "Nicht nachbereitet",
       "woche": 43,
       "datum": "2026-07-25",
-      "rechtsgebiet": [],
+      "rechtsgebiet": [
+        "ArbeitsR",
+        "BGB AT"
+      ],
       "fach": "Zivilrecht",
       "typ": "Klausurenkurs",
       "bewertung": null,
@@ -3401,7 +3457,11 @@ window.NOTION_DATA = {
       "status": "Nicht nachbereitet",
       "woche": 42,
       "datum": "2026-07-18",
-      "rechtsgebiet": [],
+      "rechtsgebiet": [
+        "Strafrecht AT",
+        "Strafrecht BT",
+        "StPO"
+      ],
       "fach": "Strafrecht",
       "typ": "Klausurenkurs",
       "bewertung": null,
@@ -3413,7 +3473,11 @@ window.NOTION_DATA = {
       "status": "Nicht nachbereitet",
       "woche": 41,
       "datum": "2026-07-11",
-      "rechtsgebiet": [],
+      "rechtsgebiet": [
+        "BGB AT",
+        "SachenR",
+        "SchuldR BT 2"
+      ],
       "fach": "Zivilrecht",
       "typ": "Klausurenkurs",
       "bewertung": null,
@@ -3605,7 +3669,11 @@ window.NOTION_DATA = {
       "status": "Nicht nachbereitet",
       "woche": 29,
       "datum": "2026-04-18",
-      "rechtsgebiet": [],
+      "rechtsgebiet": [
+        "Strafrecht AT",
+        "Strafrecht BT",
+        "StPO"
+      ],
       "fach": "Strafrecht",
       "typ": "Klausurenkurs",
       "bewertung": null,
@@ -3632,7 +3700,10 @@ window.NOTION_DATA = {
       "status": "Nicht nachbereitet",
       "woche": 27,
       "datum": "2026-04-04",
-      "rechtsgebiet": [],
+      "rechtsgebiet": [
+        "KommunalR",
+        "VerwaltungsR AT"
+      ],
       "fach": "Öffentliches Recht",
       "typ": "Klausurenkurs",
       "bewertung": null,
@@ -3644,7 +3715,10 @@ window.NOTION_DATA = {
       "status": "Nicht nachbereitet",
       "woche": 24,
       "datum": "2026-03-13",
-      "rechtsgebiet": [],
+      "rechtsgebiet": [
+        "Strafrecht BT",
+        "StPO"
+      ],
       "fach": "Strafrecht",
       "typ": "Klausurenkurs",
       "bewertung": null,
@@ -3656,7 +3730,10 @@ window.NOTION_DATA = {
       "status": "Nicht nachbereitet",
       "woche": 23,
       "datum": "2026-03-07",
-      "rechtsgebiet": [],
+      "rechtsgebiet": [
+        "SchuldR BT 2",
+        "SchuldR AT"
+      ],
       "fach": "Zivilrecht",
       "typ": "Klausurenkurs",
       "bewertung": null,
@@ -3668,7 +3745,10 @@ window.NOTION_DATA = {
       "status": "Nicht nachbereitet",
       "woche": 24,
       "datum": "2026-03-11",
-      "rechtsgebiet": [],
+      "rechtsgebiet": [
+        "KommunalR",
+        "VerwaltungsR AT"
+      ],
       "fach": "Öffentliches Recht",
       "typ": "Klausurenkurs",
       "bewertung": null,
@@ -3680,7 +3760,10 @@ window.NOTION_DATA = {
       "status": "Nicht nachbereitet",
       "woche": 22,
       "datum": "2026-02-28",
-      "rechtsgebiet": [],
+      "rechtsgebiet": [
+        "ZPO II",
+        "SachenR"
+      ],
       "fach": "Zivilrecht",
       "typ": "Klausurenkurs",
       "bewertung": null,
@@ -3692,7 +3775,11 @@ window.NOTION_DATA = {
       "status": "Nicht nachbereitet",
       "woche": 21,
       "datum": "2026-02-21",
-      "rechtsgebiet": [],
+      "rechtsgebiet": [
+        "Strafrecht AT",
+        "Strafrecht BT",
+        "StPO"
+      ],
       "fach": "Strafrecht",
       "typ": "Klausurenkurs",
       "bewertung": null,
@@ -6107,7 +6194,10 @@ window.NOTION_DATA = {
       "status": "Nicht nachbereitet",
       "woche": 11,
       "datum": "2025-12-13",
-      "rechtsgebiet": [],
+      "rechtsgebiet": [
+        "Strafrecht BT",
+        "StPO"
+      ],
       "fach": "Strafrecht",
       "typ": "Klausurenkurs",
       "bewertung": null,
@@ -6596,7 +6686,10 @@ window.NOTION_DATA = {
       "status": "Nicht nachbereitet",
       "woche": 4,
       "datum": "2025-10-25",
-      "rechtsgebiet": [],
+      "rechtsgebiet": [
+        "StaatshaftungsR",
+        "VerwaltungsR AT"
+      ],
       "fach": "Öffentliches Recht",
       "typ": "Klausurenkurs",
       "bewertung": null,
@@ -6608,7 +6701,9 @@ window.NOTION_DATA = {
       "status": "Nicht nachbereitet",
       "woche": 5,
       "datum": "2025-11-01",
-      "rechtsgebiet": [],
+      "rechtsgebiet": [
+        "ErbR"
+      ],
       "fach": "Zivilrecht",
       "typ": "Klausurenkurs",
       "bewertung": null,
@@ -6620,7 +6715,11 @@ window.NOTION_DATA = {
       "status": "Nicht nachbereitet",
       "woche": 6,
       "datum": "2025-11-08",
-      "rechtsgebiet": [],
+      "rechtsgebiet": [
+        "Strafrecht AT",
+        "Strafrecht BT",
+        "StPO"
+      ],
       "fach": "Strafrecht",
       "typ": "Klausurenkurs",
       "bewertung": null,
@@ -7369,7 +7468,12 @@ window.NOTION_DATA = {
       "status": "Nicht nachbereitet",
       "woche": 1,
       "datum": "2025-10-04",
-      "rechtsgebiet": [],
+      "rechtsgebiet": [
+        "SachenR",
+        "SchuldR BT 2",
+        "ZPO I",
+        "ZPO II"
+      ],
       "fach": "Zivilrecht",
       "typ": "Klausurenkurs",
       "bewertung": null,
