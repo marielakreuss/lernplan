@@ -1,6 +1,6 @@
-// Automatisch generiert von GitHub Actions
+// Automatisch generiert von sync-notion.py
 window.NOTION_DATA = {
-  "lastSync": "30.12.2026 13:28",
+  "lastSync": "30.12.2026 15:44",
   "anki": {
     "reviewedToday": 145,
     "dueNow": 5943,
@@ -1477,11 +1477,11 @@ window.NOTION_DATA = {
     "stand": "2026-12-30"
   },
   "ankiFach": {
-    "stand": "30.12.2026 14:25",
+    "stand": "30.12.2026 15:44",
     "faecher": {
       "Zivilrecht": {
-        "total": 2533,
-        "neu": 5,
+        "total": 2547,
+        "neu": 19,
         "lernen": 1346,
         "aufbau": 134,
         "sitzt": 1048,
@@ -1534,13 +1534,13 @@ window.NOTION_DATA = {
     ]
   },
   "ankiVerlauf": {
-    "stand": "30.12.2026 14:25",
+    "stand": "30.12.2026 15:44",
     "tage": [
       {
         "datum": "2026-12-30",
         "karten": 66,
         "neu": 20,
-        "angelegt": 5,
+        "angelegt": 19,
         "gebiete": [
           {
             "fach": "Öffentliches Recht",
@@ -1589,7 +1589,11 @@ window.NOTION_DATA = {
         "faelleAngelegt": [
           {
             "name": "BGBAT · Fall 09",
-            "n": 5
+            "n": 13
+          },
+          {
+            "name": "BGBAT · Fall 10",
+            "n": 4
           }
         ]
       },
@@ -2573,7 +2577,7 @@ window.NOTION_DATA = {
   },
   "rhythmCheck": {
     "currentWeek": 66,
-    "nachbereitet": 215
+    "nachbereitet": 217
   },
   "cases": [
     {
@@ -4985,7 +4989,7 @@ window.NOTION_DATA = {
     },
     {
       "title": "BGB AT Fall10",
-      "status": "Nicht nachbereitet",
+      "status": "Nachbereitet",
       "woche": 66,
       "datum": "2026-12-30",
       "rechtsgebiet": [
@@ -4999,7 +5003,7 @@ window.NOTION_DATA = {
     },
     {
       "title": "BGB AT Fall09",
-      "status": "Nicht nachbereitet",
+      "status": "Nachbereitet",
       "woche": 66,
       "datum": "2026-12-30",
       "rechtsgebiet": [
@@ -7569,7 +7573,7 @@ window.NOTION_DATA = {
     }
   ],
   "stats": {
-    "nachbereitet": 225,
+    "nachbereitet": 227,
     "inBearbeitung": 8,
     "total": 353,
     "klkGesamt": 98,
