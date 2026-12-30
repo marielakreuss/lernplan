@@ -1,9 +1,9 @@
-// Automatisch generiert von GitHub Actions
+// Automatisch generiert von sync-notion.py
 window.NOTION_DATA = {
-  "lastSync": "30.12.2026 00:59",
+  "lastSync": "30.12.2026 09:32",
   "anki": {
-    "reviewedToday": 155,
-    "dueNow": 5924,
+    "reviewedToday": 0,
+    "dueNow": 5985,
     "history": [
       {
         "date": "2025-09-29",
@@ -1470,10 +1470,10 @@ window.NOTION_DATA = {
         "count": 155
       }
     ],
-    "stand": "2026-12-29"
+    "stand": "2026-12-30"
   },
   "ankiFach": {
-    "stand": "29.12.2026 17:43",
+    "stand": "30.12.2026 09:17",
     "faecher": {
       "Zivilrecht": {
         "total": 2528,
@@ -1481,15 +1481,15 @@ window.NOTION_DATA = {
         "lernen": 1343,
         "aufbau": 135,
         "sitzt": 1050,
-        "faellig": 2195
+        "faellig": 2208
       },
       "Öffentliches Recht": {
-        "total": 1348,
-        "neu": 12,
+        "total": 1356,
+        "neu": 20,
         "lernen": 942,
         "aufbau": 137,
         "sitzt": 257,
-        "faellig": 1155
+        "faellig": 1203
       },
       "Strafrecht": {
         "total": 827,
@@ -1530,13 +1530,13 @@ window.NOTION_DATA = {
     ]
   },
   "ankiVerlauf": {
-    "stand": "29.12.2026 17:43",
+    "stand": "30.12.2026 09:32",
     "tage": [
       {
         "datum": "2026-12-29",
         "karten": 100,
         "neu": 21,
-        "angelegt": 12,
+        "angelegt": 20,
         "gebiete": [
           {
             "fach": "Öffentliches Recht",
@@ -1588,7 +1588,7 @@ window.NOTION_DATA = {
         "faelleAngelegt": [
           {
             "name": "EuropaR · Fall 11",
-            "n": 12
+            "n": 13
           }
         ]
       },
@@ -2505,80 +2505,6 @@ window.NOTION_DATA = {
           {
             "name": "VerfR · Fall 07",
             "n": 22
-          }
-        ]
-      },
-      {
-        "datum": "2026-12-09",
-        "karten": 47,
-        "neu": 32,
-        "angelegt": 61,
-        "gebiete": [
-          {
-            "fach": "Zivilrecht",
-            "gebiet": "2 SchuldR BT",
-            "n": 15
-          },
-          {
-            "fach": "Zivilrecht",
-            "gebiet": "6 ZPO I",
-            "n": 11
-          },
-          {
-            "fach": "Strafrecht",
-            "gebiet": "StrafR BT",
-            "n": 10
-          },
-          {
-            "fach": "Zivilrecht",
-            "gebiet": "1 BGB AT",
-            "n": 4
-          },
-          {
-            "fach": "Zivilrecht",
-            "gebiet": "3 SachenR",
-            "n": 4
-          },
-          {
-            "fach": "Zivilrecht",
-            "gebiet": "2 SchuldR AT",
-            "n": 3
-          }
-        ],
-        "faelle": [
-          {
-            "name": "SchuldRAT · Fall 05",
-            "n": 18
-          },
-          {
-            "name": "ZPOI · Fall 13",
-            "n": 15
-          },
-          {
-            "name": "StGB · Fall 13",
-            "n": 10
-          },
-          {
-            "name": "SchuldRAT · Fall 07",
-            "n": 4
-          }
-        ],
-        "faelleAngelegt": [
-          {
-            "name": "SchuldRAT · Fall 09",
-            "n": 21
-          },
-          {
-            "name": "SchuldRAT · Fall 05",
-            "n": 18
-          },
-          {
-            "name": "SchuldRAT · Fall 07",
-            "n": 11
-          },
-          {
-            "name": "SchuldRAT · Fall 10",
-            "n": 11
           }
         ]
       }
