@@ -1,9 +1,9 @@
 // Automatisch generiert von sync-notion.py
 window.NOTION_DATA = {
-  "lastSync": "30.12.2026 11:41",
+  "lastSync": "30.12.2026 14:26",
   "anki": {
-    "reviewedToday": 56,
-    "dueNow": 5972,
+    "reviewedToday": 145,
+    "dueNow": 5943,
     "history": [
       {
         "date": "2025-09-29",
@@ -1471,29 +1471,29 @@ window.NOTION_DATA = {
       },
       {
         "date": "2026-12-30",
-        "count": 57
+        "count": 145
       }
     ],
     "stand": "2026-12-30"
   },
   "ankiFach": {
-    "stand": "30.12.2026 11:41",
+    "stand": "30.12.2026 14:25",
     "faecher": {
       "Zivilrecht": {
-        "total": 2528,
-        "neu": 0,
-        "lernen": 1343,
-        "aufbau": 135,
-        "sitzt": 1050,
-        "faellig": 2208
+        "total": 2533,
+        "neu": 5,
+        "lernen": 1346,
+        "aufbau": 134,
+        "sitzt": 1048,
+        "faellig": 2204
       },
       "Öffentliches Recht": {
         "total": 1356,
-        "neu": 7,
-        "lernen": 966,
-        "aufbau": 133,
+        "neu": 0,
+        "lernen": 977,
+        "aufbau": 129,
         "sitzt": 250,
-        "faellig": 1191
+        "faellig": 1165
       },
       "Strafrecht": {
         "total": 827,
@@ -1534,28 +1534,33 @@ window.NOTION_DATA = {
     ]
   },
   "ankiVerlauf": {
-    "stand": "30.12.2026 11:41",
+    "stand": "30.12.2026 14:25",
     "tage": [
       {
         "datum": "2026-12-30",
-        "karten": 39,
-        "neu": 13,
-        "angelegt": 0,
+        "karten": 66,
+        "neu": 20,
+        "angelegt": 5,
         "gebiete": [
           {
             "fach": "Öffentliches Recht",
             "gebiet": "4 Staatshaftungsrecht",
-            "n": 18
+            "n": 28
           },
           {
             "fach": "Öffentliches Recht",
             "gebiet": "1 EuropaR",
-            "n": 12
+            "n": 19
+          },
+          {
+            "fach": "Zivilrecht",
+            "gebiet": "2 SchuldR AT",
+            "n": 8
           },
           {
             "fach": "Öffentliches Recht",
             "gebiet": "2 Staatsrecht",
-            "n": 6
+            "n": 8
           },
           {
             "fach": "Öffentliches Recht",
@@ -1566,18 +1571,27 @@ window.NOTION_DATA = {
         "faelle": [
           {
             "name": "StaatshaftungsR · Fall 04",
-            "n": 17
+            "n": 25
           },
           {
             "name": "EuropaR · Fall 11",
-            "n": 14
+            "n": 15
           },
           {
             "name": "EuropaR · Fall 05",
-            "n": 5
+            "n": 7
+          },
+          {
+            "name": "SchuldRAT · Fall 17",
+            "n": 3
           }
         ],
-        "faelleAngelegt": []
+        "faelleAngelegt": [
+          {
+            "name": "BGBAT · Fall 09",
+            "n": 5
+          }
+        ]
       },
       {
         "datum": "2026-12-29",
@@ -1750,10 +1764,6 @@ window.NOTION_DATA = {
             "n": 4
           },
           {
-            "name": "SchuldRAT · Fall 09",
-            "n": 4
-          },
-          {
             "name": "BGBAT · Fall 01",
             "n": 3
           },
@@ -1763,6 +1773,10 @@ window.NOTION_DATA = {
           },
           {
             "name": "SachenR · Fall 19",
+            "n": 3
+          },
+          {
+            "name": "SchuldRAT · Fall 09",
             "n": 3
           },
           {
@@ -2525,7 +2539,7 @@ window.NOTION_DATA = {
         "faelle": [
           {
             "name": "SchuldRAT · Fall 09",
-            "n": 21
+            "n": 20
           },
           {
             "name": "SchuldRAT · Fall 05",
