@@ -291,6 +291,31 @@
   .geb-zeile .balken { grid-column: 1 / -1; height: 6px; margin-top: 3px; }
   .geb-zeile.fertig .name::after { content: " ✓"; color: var(--good); font-weight: 700; }
 
+  /* Durchgang je Stapel */
+  .dg { margin-top: 16px; }
+  .dg-kopf { display: grid; grid-template-columns: 1fr auto; gap: 2px 12px; align-items: baseline; }
+  .dg-kopf .wert { font-weight: 700; font-size: 16px; letter-spacing: -.01em; font-variant-numeric: tabular-nums; }
+  .dg-kopf .balken { grid-column: 1 / -1; }
+  .dg .gebiete { margin-top: 20px; }
+  .dg .gebiete h3 { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+  .dg .gebiete h3 .klein { font-weight: 500; font-variant-numeric: tabular-nums; }
+  .dg summary { list-style: none; cursor: pointer; border-radius: 8px; }
+  .dg summary::-webkit-details-marker { display: none; }
+  .dg summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+  .dg summary .name::after { content: "›"; display: inline-block; margin-left: 6px; color: var(--faint); transition: transform .15s; }
+  .dg details[open] > summary .name::after { transform: rotate(90deg); }
+  .dg .leer .name { color: var(--muted); }
+  .dg .badge { font-size: 11px; font-weight: 600; color: var(--muted); background: var(--soft); border-radius: 6px; padding: 1px 6px; margin-left: 6px; white-space: nowrap; }
+  .dg-auf { font-size: 12.5px; line-height: 1.55; color: var(--muted); padding: 6px 0 4px; }
+  .dg-auf p { margin: 0 0 4px; }
+  .dg-auf b { color: var(--text); font-weight: 600; }
+  .dg-auf .z { white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .dg-tag { display: grid; grid-template-columns: 48px 1fr; gap: 2px 12px; font-size: 13.5px; padding: 10px 0; border-top: 1px solid var(--line); }
+  .dg-tag:first-child { border-top: 0; }
+  .dg-tag .dat { color: var(--muted); font-variant-numeric: tabular-nums; }
+  .dg-thema { display: grid; grid-template-columns: auto 1fr auto; gap: 8px; align-items: baseline; }
+  .dg-thema .n { color: var(--muted); font-variant-numeric: tabular-nums; }
+
   svg.chart { width: 100%; height: auto; display: block; margin-top: 16px; overflow: visible; }
   svg.chart text { font-size: 11px; fill: var(--faint); font-family: inherit; }
   svg.chart .gitter { stroke: var(--line); stroke-width: 1; stroke-dasharray: 2 4; }
@@ -496,6 +521,7 @@
         <div id="st-ankiwochen"></div>
       </div>
     </div>
+    <div id="st-durchgang"></div>
 
     <div class="abschnitt">Fälle</div>
     <div class="karte">
@@ -2096,6 +2122,8 @@
       '<div class="legende"><span><i style="background:var(--accent)"></i>nachbereitet</span>' +
       '<span><i style="background:var(--text);height:2px;vertical-align:3px"></i>Soll laut Plan</span></div>';
 
+    renderDurchgang();
+
     // Fortschritt je Rechtsgebiet
     const stand = gebietsStand();
     document.getElementById('st-gebiete').innerHTML = FAECHER.map(([f, name]) => {
@@ -2106,6 +2134,78 @@
         '<div class="balken"><i style="width:' + prozent(e.fertig, e.gesamt) + '%;background:var(--' + f + ')"></i></div></div>').join('') +
         '</div>';
     }).join('');
+  }
+
+  // ── Durchgang je Stapel ──────────────────────────────────────────
+  // Was seit dem Umbau von „3 Thema“ (17.12.2026) in Anki schon wieder dran
+  // war. Zahlen kommen aus sync-notion.py (fetch_anki_themen). Groß gezeigt wird
+  // die Vorrang-Stufe, die gerade läuft (1 = BGB AT/SchuldR AT/SachenR, 2 = VerwR
+  // AT/StrafR AT); alle anderen Gebiete sind je eine Zeile zum Aufklappen.
+  const KARTEN_JE_THEMA = 40;   // GEBIET_MIN in heute.py
+  function renderDurchgang() {
+    const ziel = document.getElementById('st-durchgang');
+    const T = DATA.ankiThemen;
+    if (!T || !(T.gebiete || []).length) { ziel.innerHTML = ''; return; }
+    const tsd = n => n.toLocaleString('de-DE');
+    const fach = name => (FAECHER.find(x => x[1] === name) || ['zr'])[0];
+    const summe = (liste, k) => liste.reduce((s, x) => s + x[k], 0);
+    const offen = x => x.gesehen < x.gesamt;
+    const stufe = [1, 2].find(s => T.gebiete.some(g => g.stufe === s && offen(g))) || null;
+    const gross = T.gebiete.filter(g => stufe && g.stufe === stufe);
+    const rest = T.gebiete.filter(g => !gross.includes(g));
+
+    const zeile = (x, f, badge) =>
+      '<div class="geb-zeile' + (offen(x) ? '' : ' fertig') + (x.gesehen ? '' : ' leer') + '">' +
+        '<span><span class="name">' + esc(x.name) + '</span>' + (badge ? '<span class="badge">' + badge + '</span>' : '') + '</span>' +
+        '<span class="wert">' + tsd(x.gesehen) + ' / ' + tsd(x.gesamt) + '</span>' +
+        '<div class="balken"><i style="width:' + prozent(x.gesehen, x.gesamt) + '%;background:var(--' + f + ')"></i></div></div>';
+    // teile: [Name, gesehen, gesamt]
+    const klappe = (kopf, teile) => {
+      const dran = teile.filter(t => t[1]), nicht = teile.filter(t => !t[1]);
+      const nam = t => esc(t[0]).replace(/(§|Art\.) /g, '$1&nbsp;');
+      return '<details><summary>' + kopf + '</summary><div class="dg-auf">' +
+        (dran.length ? '<p><b>Dran:</b> ' + dran.map(t => nam(t) + ' <span class="z">' + t[1] + '/' + t[2] + '</span>').join(' · ') + '</p>' : '') +
+        (nicht.length ? '<p><b>Noch nicht (' + nicht.length + '):</b> ' + nicht.map(nam).join(' · ') + '</p>' : '') +
+        '</div></details>';
+    };
+
+    const g1 = summe(gross, 'gesehen'), n1 = summe(gross, 'gesamt');
+    const alleG = summe(T.gebiete, 'gesehen'), alleN = summe(T.gebiete, 'gesamt');
+    const seit = kurzDat(d(T.start));
+    const kopf = gross.length
+      ? '<div class="dg-kopf"><h3>' + (stufe === 1 ? 'Durchgang Grundgebiete' : 'Durchgang VerwR AT + StrafR AT') + '</h3>' +
+        '<span class="wert">' + tsd(g1) + ' / ' + tsd(n1) + ' · ' + prozent(g1, n1) + ' %</span>' +
+        '<div class="balken"><i style="width:' + prozent(g1, n1) + '%;background:var(--k-karte)"></i></div></div>' +
+        '<div class="klein" style="margin-top:8px">seit ' + seit + ' mindestens einmal wiederholt · noch ' + tsd(n1 - g1) + ' Karten, etwa ' +
+        Math.ceil((n1 - g1) / KARTEN_JE_THEMA) + ' Lerntage · Anki-Stand ' + esc(T.stand) + '</div>' +
+        '<div class="gebiete">' + gross.map(g => {
+          const f = fach(g.fach);
+          return '<div><h3><span>' + esc(g.name) + '</span><span class="klein">' + prozent(g.gesehen, g.gesamt) + ' %</span></h3>' +
+            g.stapel.map(s => s.unter.length > 1 ? klappe(zeile(s, f), s.unter) : zeile(s, f)).join('') + '</div>';
+        }).join('') + '</div>'
+      : '';
+
+    const uebrig = '<h3>' + (gross.length ? 'Übrige Rechtsgebiete' : 'Durchgang aller Rechtsgebiete') + '</h3>' +
+      '<div class="klein">alle Gebiete zusammen: ' + tsd(alleG) + ' von ' + tsd(alleN) + ' Karten seit ' + seit + ' (' + prozent(alleG, alleN) + ' %)' +
+      (gross.length ? '' : ' · Anki-Stand ' + esc(T.stand)) + '</div>' +
+      '<div class="gebiete">' + FAECHER.map(([f, name]) => {
+        const liste = rest.filter(g => g.fach === name);
+        return liste.length ? '<div><h3><span><span class="punkt ' + f + '"></span>' + name + '</span></h3>' + liste.map(g =>
+          klappe(zeile(g, f, stufe && g.stufe > stufe ? 'als Nächstes' : ''), g.stapel.map(s => [s.name, s.gesehen, s.gesamt]))).join('') + '</div>' : '';
+      }).join('') + '</div>';
+
+    const tag = t => '<div class="dg-tag"><span class="dat">' + kurzDat(d(t.datum)) + '</span><div>' + t.themen.map(x =>
+      '<div class="dg-thema"><span class="punkt ' + fach(x.fach) + '"></span><span>' + esc(x.name) + ' <span class="klein">' + esc(x.gebiet) +
+      '</span></span><span class="n">' + x.n + ' Karten</span></div>').join('') + '</div></div>';
+    const tage = T.tage || [];
+    const verlauf = tage.length ? '<div class="karte"><h3>Zuletzt dran</h3>' +
+      '<div class="klein">nur ältere Karten (vor mehr als drei Wochen zum ersten Mal gelernt), Stapel ab 5 Karten</div>' +
+      '<div style="margin-top:8px">' + tage.slice(0, 5).map(tag).join('') + '</div>' +
+      (tage.length > 5 ? '<details><summary class="klein"><span class="name">frühere Tage</span></summary>' + tage.slice(5).map(tag).join('') + '</details>' : '') +
+      '</div>' : '';
+
+    ziel.innerHTML = '<div class="dg">' + (kopf ? '<div class="karte">' + kopf + '</div>' : '') +
+      '<div class="karte">' + uebrig + '</div>' + verlauf + '</div>';
   }
 
   // ── Reiter ───────────────────────────────────────────────────────
