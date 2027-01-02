@@ -1,9 +1,9 @@
 // Automatisch generiert von sync-notion.py
 window.NOTION_DATA = {
-  "lastSync": "02.01.2027 15:06",
+  "lastSync": "02.01.2027 16:08",
   "anki": {
-    "reviewedToday": 42,
-    "dueNow": 5991,
+    "reviewedToday": 112,
+    "dueNow": 5962,
     "history": [
       {
         "date": "2025-09-29",
@@ -1475,21 +1475,21 @@ window.NOTION_DATA = {
       },
       {
         "date": "2027-01-02",
-        "count": 42
+        "count": 112
       }
     ],
     "stand": "2027-01-02"
   },
   "ankiFach": {
-    "stand": "02.01.2027 15:05",
+    "stand": "02.01.2027 16:08",
     "faecher": {
       "Zivilrecht": {
         "total": 2556,
-        "neu": 28,
-        "lernen": 1362,
-        "aufbau": 132,
-        "sitzt": 1034,
-        "faellig": 2183
+        "neu": 9,
+        "lernen": 1377,
+        "aufbau": 134,
+        "sitzt": 1036,
+        "faellig": 2152
       },
       "Öffentliches Recht": {
         "total": 1356,
@@ -1538,27 +1538,64 @@ window.NOTION_DATA = {
     ]
   },
   "ankiVerlauf": {
-    "stand": "02.01.2027 15:05",
+    "stand": "02.01.2027 16:08",
     "tage": [
       {
         "datum": "2027-01-02",
-        "karten": 24,
-        "neu": 0,
+        "karten": 71,
+        "neu": 19,
         "angelegt": 0,
         "gebiete": [
           {
             "fach": "Zivilrecht",
             "gebiet": "1 BGB AT",
-            "n": 24
+            "n": 57
+          },
+          {
+            "fach": "Zivilrecht",
+            "gebiet": "2 SchuldR BT",
+            "n": 8
+          },
+          {
+            "fach": "Zivilrecht",
+            "gebiet": "2 SchuldR AT",
+            "n": 2
+          },
+          {
+            "fach": "Zivilrecht",
+            "gebiet": "3 SachenR",
+            "n": 2
+          },
+          {
+            "fach": "Zivilrecht",
+            "gebiet": "4 Familienrecht",
+            "n": 1
+          },
+          {
+            "fach": "Zivilrecht",
+            "gebiet": "x10 ArbeitsR",
+            "n": 1
           }
         ],
         "faelle": [
           {
+            "name": "BGBAT · Fall 09",
+            "n": 14
+          },
+          {
             "name": "BGBAT · Fall 04",
-            "n": 5
+            "n": 11
+          },
+          {
+            "name": "BGBAT · Fall 01",
+            "n": 7
           },
           {
             "name": "SchuldRBT1 · Fall 08",
+            "n": 7
+          },
+          {
+            "name": "BGBAT · Fall 10",
             "n": 4
           },
           {
@@ -1566,7 +1603,7 @@ window.NOTION_DATA = {
             "n": 4
           },
           {
-            "name": "BGBAT · Fall 01",
+            "name": "SchuldRAT · Fall 19",
             "n": 3
           }
         ],
@@ -2444,14 +2481,14 @@ window.NOTION_DATA = {
     ]
   },
   "ankiThemen": {
-    "stand": "02.01.2027 15:05",
+    "stand": "02.01.2027 16:08",
     "start": "2026-12-17",
     "gebiete": [
       {
         "fach": "Zivilrecht",
         "name": "BGB AT",
         "stufe": 1,
-        "gesehen": 72,
+        "gesehen": 91,
         "gesamt": 364,
         "stapel": [
           {
@@ -2476,7 +2513,7 @@ window.NOTION_DATA = {
           },
           {
             "name": "Vertrag",
-            "gesehen": 23,
+            "gesehen": 24,
             "gesamt": 160,
             "stufe": 1,
             "unter": [
@@ -2492,7 +2529,7 @@ window.NOTION_DATA = {
               ],
               [
                 "Geschäftsfähigkeit",
-                18,
+                19,
                 30
               ],
               [
@@ -2524,7 +2561,7 @@ window.NOTION_DATA = {
           },
           {
             "name": "AGB",
-            "gesehen": 0,
+            "gesehen": 1,
             "gesamt": 12,
             "stufe": 1,
             "unter": [
@@ -2540,14 +2577,14 @@ window.NOTION_DATA = {
               ],
               [
                 "Rechtsfolgen",
-                0,
+                1,
                 1
               ]
             ]
           },
           {
             "name": "Einbeziehung Dritter",
-            "gesehen": 2,
+            "gesehen": 3,
             "gesamt": 45,
             "stufe": 1,
             "unter": [
@@ -2558,7 +2595,7 @@ window.NOTION_DATA = {
               ],
               [
                 "Schuldnerseite",
-                1,
+                2,
                 8
               ]
             ]
@@ -2603,7 +2640,7 @@ window.NOTION_DATA = {
           },
           {
             "name": "Rechtsvernichtende Einwendungen",
-            "gesehen": 25,
+            "gesehen": 41,
             "gesamt": 65,
             "stufe": 1,
             "unter": [
@@ -2619,7 +2656,7 @@ window.NOTION_DATA = {
               ],
               [
                 "Gestaltungsrechte",
-                25,
+                41,
                 50
               ]
             ]
@@ -2932,7 +2969,7 @@ window.NOTION_DATA = {
         "fach": "Zivilrecht",
         "name": "SchuldR BT",
         "stufe": 0,
-        "gesehen": 14,
+        "gesehen": 18,
         "gesamt": 505,
         "stapel": [
           {
@@ -2982,14 +3019,14 @@ window.NOTION_DATA = {
           },
           {
             "name": "weitere Vertragsarten",
-            "gesehen": 2,
+            "gesehen": 4,
             "gesamt": 178,
             "stufe": 0,
             "unter": []
           },
           {
             "name": "Bereicherungsrecht",
-            "gesehen": 10,
+            "gesehen": 12,
             "gesamt": 85,
             "stufe": 3,
             "unter": [
@@ -3005,12 +3042,12 @@ window.NOTION_DATA = {
               ],
               [
                 "Bereicherungsgegenstand",
-                2,
+                3,
                 4
               ],
               [
                 "Leistungskondiktion",
-                1,
+                2,
                 20
               ],
               [
@@ -3524,7 +3561,7 @@ window.NOTION_DATA = {
         "fach": "Zivilrecht",
         "name": "Familienrecht",
         "stufe": 0,
-        "gesehen": 0,
+        "gesehen": 1,
         "gesamt": 72,
         "stapel": [
           {
@@ -3543,7 +3580,7 @@ window.NOTION_DATA = {
           },
           {
             "name": "Ehe",
-            "gesehen": 0,
+            "gesehen": 1,
             "gesamt": 63,
             "stufe": 0,
             "unter": []
@@ -4922,7 +4959,7 @@ window.NOTION_DATA = {
             "fach": "Zivilrecht",
             "gebiet": "BGB AT",
             "name": "Rechtsvernichtende Einwendungen",
-            "n": 24
+            "n": 40
           }
         ]
       },
