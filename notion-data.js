@@ -1,9 +1,9 @@
-// Automatisch generiert von GitHub Actions
+// Automatisch generiert von sync-notion.py
 window.NOTION_DATA = {
-  "lastSync": "02.01.2027 00:58",
+  "lastSync": "02.01.2027 12:34",
   "anki": {
-    "reviewedToday": 191,
-    "dueNow": 5928,
+    "reviewedToday": 1,
+    "dueNow": 6006,
     "history": [
       {
         "date": "2025-09-29",
@@ -1471,13 +1471,17 @@ window.NOTION_DATA = {
       },
       {
         "date": "2026-12-30",
-        "count": 191
+        "count": 218
+      },
+      {
+        "date": "2027-01-02",
+        "count": 1
       }
     ],
-    "stand": "2026-12-30"
+    "stand": "2027-01-02"
   },
   "ankiFach": {
-    "stand": "30.12.2026 17:48",
+    "stand": "02.01.2027 12:34",
     "faecher": {
       "Zivilrecht": {
         "total": 2556,
@@ -1485,7 +1489,7 @@ window.NOTION_DATA = {
         "lernen": 1353,
         "aufbau": 134,
         "sitzt": 1041,
-        "faellig": 2177
+        "faellig": 2199
       },
       "Öffentliches Recht": {
         "total": 1356,
@@ -1493,7 +1497,7 @@ window.NOTION_DATA = {
         "lernen": 977,
         "aufbau": 129,
         "sitzt": 250,
-        "faellig": 1170
+        "faellig": 1233
       },
       "Strafrecht": {
         "total": 840,
@@ -1534,8 +1538,23 @@ window.NOTION_DATA = {
     ]
   },
   "ankiVerlauf": {
-    "stand": "30.12.2026 17:48",
+    "stand": "02.01.2027 12:34",
     "tage": [
+      {
+        "datum": "2027-01-02",
+        "karten": 2,
+        "neu": 0,
+        "angelegt": 0,
+        "gebiete": [
+          {
+            "fach": "Zivilrecht",
+            "gebiet": "1 BGB AT",
+            "n": 2
+          }
+        ],
+        "faelle": [],
+        "faelleAngelegt": []
+      },
       {
         "datum": "2026-12-30",
         "karten": 98,
@@ -2404,200 +2423,2275 @@ window.NOTION_DATA = {
             "n": 17
           }
         ]
+      }
+    ]
+  },
+  "ankiThemen": {
+    "stand": "02.01.2027 12:34",
+    "start": "2026-12-17",
+    "gebiete": [
+      {
+        "fach": "Zivilrecht",
+        "name": "BGB AT",
+        "stufe": 1,
+        "gesehen": 50,
+        "gesamt": 364,
+        "stapel": [
+          {
+            "name": "Methodik und ALLGEMEINES",
+            "gesehen": 0,
+            "gesamt": 23,
+            "unter": []
+          },
+          {
+            "name": "Rechtssubjekte",
+            "gesehen": 0,
+            "gesamt": 19,
+            "unter": [
+              [
+                "juristische Personen",
+                0,
+                17
+              ]
+            ]
+          },
+          {
+            "name": "Vertrag",
+            "gesehen": 23,
+            "gesamt": 160,
+            "unter": [
+              [
+                "Anwendungsbereich",
+                0,
+                3
+              ],
+              [
+                "Rechtsgeschäft",
+                5,
+                26
+              ],
+              [
+                "Geschäftsfähigkeit",
+                18,
+                30
+              ],
+              [
+                "Zustandekommen",
+                0,
+                19
+              ],
+              [
+                "Stellvertretung",
+                0,
+                75
+              ],
+              [
+                "Nichtigkeit",
+                0,
+                2
+              ],
+              [
+                "typengemischter Vertrag",
+                0,
+                4
+              ],
+              [
+                "Vertrag sui generis",
+                0,
+                1
+              ]
+            ]
+          },
+          {
+            "name": "AGB",
+            "gesehen": 0,
+            "gesamt": 12,
+            "unter": [
+              [
+                "Begriffsbezeichnung",
+                0,
+                9
+              ],
+              [
+                "Einbeziehung",
+                0,
+                1
+              ],
+              [
+                "Rechtsfolgen",
+                0,
+                1
+              ]
+            ]
+          },
+          {
+            "name": "Einbeziehung Dritter",
+            "gesehen": 2,
+            "gesamt": 45,
+            "unter": [
+              [
+                "Gläubigerseite",
+                1,
+                37
+              ],
+              [
+                "Schuldnerseite",
+                1,
+                8
+              ]
+            ]
+          },
+          {
+            "name": "Rechtshindernde Einwendungen",
+            "gesehen": 22,
+            "gesamt": 31,
+            "unter": [
+              [
+                "Einleitung",
+                1,
+                1
+              ],
+              [
+                "§ 116 S. 2 geheimer Vorbehalt",
+                1,
+                1
+              ],
+              [
+                "§ 117 Scheinerklärung",
+                2,
+                4
+              ],
+              [
+                "§ 118 Scherzerklärung",
+                0,
+                1
+              ],
+              [
+                "§ 134 gesetzliches Verbot",
+                8,
+                13
+              ],
+              [
+                "§ 138 Sittenwidrigkeit",
+                10,
+                11
+              ]
+            ]
+          },
+          {
+            "name": "Rechtsvernichtende Einwendungen",
+            "gesehen": 3,
+            "gesamt": 65,
+            "unter": [
+              [
+                "Erfüllung, § 362",
+                0,
+                5
+              ],
+              [
+                "Surrogate",
+                0,
+                10
+              ],
+              [
+                "Gestaltungsrechte",
+                3,
+                50
+              ]
+            ]
+          },
+          {
+            "name": "Rechtshemmende Einreden",
+            "gesehen": 0,
+            "gesamt": 9,
+            "unter": [
+              [
+                "Dauernde",
+                0,
+                5
+              ],
+              [
+                "Beschränkungen",
+                0,
+                3
+              ]
+            ]
+          }
+        ]
       },
       {
-        "datum": "2026-12-12",
-        "karten": 137,
-        "neu": 13,
-        "angelegt": 0,
-        "gebiete": [
+        "fach": "Öffentliches Recht",
+        "name": "EuropaR",
+        "stufe": 0,
+        "gesehen": 26,
+        "gesamt": 82,
+        "stapel": [
           {
-            "fach": "Öffentliches Recht",
-            "gebiet": "8 Polizei- und SicherheitsR",
-            "n": 42
+            "name": "Entstehtung und Ablauf der europäischen Integration",
+            "gesehen": 2,
+            "gesamt": 2,
+            "unter": []
           },
           {
-            "fach": "Öffentliches Recht",
-            "gebiet": "3 Grundrechte",
-            "n": 37
+            "name": "Wesen der Europäischen Union",
+            "gesehen": 2,
+            "gesamt": 2,
+            "unter": []
           },
           {
-            "fach": "Öffentliches Recht",
-            "gebiet": "5 VerwaltungsR AT",
-            "n": 14
+            "name": "Rechtsqeuellen des Unionsrechts",
+            "gesehen": 16,
+            "gesamt": 18,
+            "unter": []
           },
           {
-            "fach": "Zivilrecht",
-            "gebiet": "6 ZPO I",
-            "n": 12
+            "name": "Institutionelles System der Europäischen Union",
+            "gesehen": 0,
+            "gesamt": 10,
+            "unter": []
           },
           {
-            "fach": "Öffentliches Recht",
-            "gebiet": "2 Staatsrecht",
-            "n": 12
+            "name": "Vollzug des Unionsrechts",
+            "gesehen": 0,
+            "gesamt": 14,
+            "unter": []
           },
           {
-            "fach": "Strafrecht",
-            "gebiet": "StrafR BT",
-            "n": 10
+            "name": "Verhältnis des Unionsrechts zum Mitgliedstaatlichen Recht",
+            "gesehen": 6,
+            "gesamt": 24,
+            "unter": []
           },
           {
-            "fach": "Zivilrecht",
-            "gebiet": "2 SchuldR AT",
-            "n": 4
+            "name": "Rechtsschutzsystem",
+            "gesehen": 0,
+            "gesamt": 5,
+            "unter": []
           },
           {
-            "fach": "Zivilrecht",
-            "gebiet": "3 SachenR",
-            "n": 3
-          },
-          {
-            "fach": "Öffentliches Recht",
-            "gebiet": "6 KommunalR",
-            "n": 2
-          },
-          {
-            "fach": "Zivilrecht",
-            "gebiet": "2 SchuldR BT",
-            "n": 1
+            "name": "ohne Unterstapel",
+            "gesehen": 0,
+            "gesamt": 7,
+            "unter": []
           }
-        ],
-        "faelle": [
+        ]
+      },
+      {
+        "fach": "Zivilrecht",
+        "name": "SchuldR AT",
+        "stufe": 1,
+        "gesehen": 171,
+        "gesamt": 294,
+        "stapel": [
           {
-            "name": "PolR · Fall 07",
-            "n": 23
+            "name": "Einleitung",
+            "gesehen": 0,
+            "gesamt": 2,
+            "unter": []
           },
           {
-            "name": "VerfR · Fall 05",
-            "n": 22
+            "name": "Unmöglichkeit",
+            "gesehen": 40,
+            "gesamt": 42,
+            "unter": [
+              [
+                "Allgemeines",
+                14,
+                15
+              ],
+              [
+                "Ausschluss der Leistungspflicht",
+                20,
+                21
+              ],
+              [
+                "Gegenleistung",
+                6,
+                6
+              ]
+            ]
           },
           {
-            "name": "VerfR · Fall 03",
-            "n": 20
+            "name": "Schadensersatz",
+            "gesehen": 85,
+            "gesamt": 160,
+            "unter": [
+              [
+                "Vertragliche Schadensersatzansprüche",
+                0,
+                9
+              ],
+              [
+                "Leistungsstörungsrecht: Allgemeines",
+                2,
+                5
+              ],
+              [
+                "Schadensersatz statt der Leistung",
+                29,
+                35
+              ],
+              [
+                "Ersatz von Verzögerungsschaden",
+                11,
+                19
+              ],
+              [
+                "Ersatz sonstiger Schäden",
+                0,
+                5
+              ],
+              [
+                "Schadensersatz wegen vorvertraglicher Pflichtverletzungen, §§ 311 II, 241 II, 280 I",
+                2,
+                7
+              ],
+              [
+                "sonstige verschuldensabhängige Anspruchsgrundlagen",
+                0,
+                2
+              ],
+              [
+                "Haftungsbeschränkungen",
+                0,
+                2
+              ],
+              [
+                "Schadensfeststellung",
+                1,
+                10
+              ],
+              [
+                "Schadenszurechnung",
+                0,
+                7
+              ],
+              [
+                "Art / Inhalt / Umfang",
+                21,
+                24
+              ],
+              [
+                "Schadensersatz statt der Leistung / Vertrauensschaden",
+                0,
+                1
+              ],
+              [
+                "schadensmindernd",
+                6,
+                10
+              ],
+              [
+                "Drittschadensliquidation",
+                13,
+                14
+              ],
+              [
+                "Mitverschulden",
+                0,
+                7
+              ],
+              [
+                "gestörte Gesamtschuld",
+                0,
+                3
+              ]
+            ]
           },
           {
-            "name": "PolR · Fall 08",
-            "n": 18
+            "name": "Rücktritt",
+            "gesehen": 4,
+            "gesamt": 20,
+            "unter": [
+              [
+                "Allgemeines",
+                0,
+                4
+              ],
+              [
+                "Rücktrittsrechte",
+                3,
+                11
+              ],
+              [
+                "Nebeneinander",
+                0,
+                1
+              ],
+              [
+                "Rechtsfolgen",
+                1,
+                4
+              ]
+            ]
           },
           {
-            "name": "PolR · Fall 09",
+            "name": "Störung der Geschäftsgrundlage",
+            "gesehen": 2,
+            "gesamt": 10,
+            "unter": [
+              [
+                "Voraussetzungen",
+                2,
+                4
+              ],
+              [
+                "Fallgruppen",
+                0,
+                2
+              ],
+              [
+                "Rechtsfolgen",
+                0,
+                4
+              ]
+            ]
+          },
+          {
+            "name": "Rückgriffsansprüche",
+            "gesehen": 40,
+            "gesamt": 55,
+            "unter": [
+              [
+                "Pflicht zur rechtsge. Abtretung",
+                0,
+                4
+              ],
+              [
+                "GoA",
+                40,
+                42
+              ],
+              [
+                "Ausgleich unter Sicherungsgebern",
+                0,
+                6
+              ],
+              [
+                "Personengesellschaft",
+                0,
+                3
+              ]
+            ]
+          },
+          {
+            "name": "Digitale Produkte, §§ 327 ff. BGB",
+            "gesehen": 0,
+            "gesamt": 5,
+            "unter": [
+              [
+                "Anwendungsbereich",
+                0,
+                5
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "fach": "Zivilrecht",
+        "name": "SchuldR BT",
+        "stufe": 0,
+        "gesehen": 14,
+        "gesamt": 505,
+        "stapel": [
+          {
+            "name": "Kaufrecht",
+            "gesehen": 1,
+            "gesamt": 104,
+            "unter": []
+          },
+          {
+            "name": "Werkvertragsrecht",
+            "gesehen": 0,
+            "gesamt": 34,
+            "unter": []
+          },
+          {
+            "name": "weitere Vertragsarten",
+            "gesehen": 2,
+            "gesamt": 178,
+            "unter": []
+          },
+          {
+            "name": "Bereicherungsrecht",
+            "gesehen": 10,
+            "gesamt": 85,
+            "unter": []
+          },
+          {
+            "name": "Deliktsrecht",
+            "gesehen": 1,
+            "gesamt": 104,
+            "unter": []
+          }
+        ]
+      },
+      {
+        "fach": "Öffentliches Recht",
+        "name": "Staatsrecht",
+        "stufe": 0,
+        "gesehen": 36,
+        "gesamt": 203,
+        "stapel": [
+          {
+            "name": "Zulässigkeit einer Verfassungsbeschwerde",
+            "gesehen": 20,
+            "gesamt": 37,
+            "unter": []
+          },
+          {
+            "name": "Prüfungsumfang eine Verfassungsbeschwerde",
+            "gesehen": 3,
+            "gesamt": 10,
+            "unter": []
+          },
+          {
+            "name": "Organstreitverfahren",
+            "gesehen": 0,
+            "gesamt": 10,
+            "unter": []
+          },
+          {
+            "name": "abstrakte Normenkontrolle",
+            "gesehen": 0,
+            "gesamt": 7,
+            "unter": []
+          },
+          {
+            "name": "konkrete Normenkontrolle",
+            "gesehen": 3,
+            "gesamt": 23,
+            "unter": []
+          },
+          {
+            "name": "Rechtsstaat / Gewaltenteilung",
+            "gesehen": 2,
+            "gesamt": 7,
+            "unter": []
+          },
+          {
+            "name": "Legislative",
+            "gesehen": 4,
+            "gesamt": 28,
+            "unter": []
+          },
+          {
+            "name": "Bundespräsident",
+            "gesehen": 0,
+            "gesamt": 4,
+            "unter": []
+          },
+          {
+            "name": "Bundesregierung",
+            "gesehen": 2,
+            "gesamt": 25,
+            "unter": []
+          },
+          {
+            "name": "Bundestag",
+            "gesehen": 0,
+            "gesamt": 23,
+            "unter": []
+          },
+          {
+            "name": "Finanzverfassung",
+            "gesehen": 0,
+            "gesamt": 5,
+            "unter": []
+          },
+          {
+            "name": "Auswärtige Beziehungen",
+            "gesehen": 0,
+            "gesamt": 9,
+            "unter": []
+          },
+          {
+            "name": "politische Parteien",
+            "gesehen": 0,
+            "gesamt": 4,
+            "unter": []
+          },
+          {
+            "name": "Bayern",
+            "gesehen": 2,
+            "gesamt": 11,
+            "unter": []
+          }
+        ]
+      },
+      {
+        "fach": "Öffentliches Recht",
+        "name": "Grundrechte",
+        "stufe": 0,
+        "gesehen": 33,
+        "gesamt": 136,
+        "stapel": [
+          {
+            "name": "Arten / Funkionen der Grundrechte",
+            "gesehen": 1,
+            "gesamt": 3,
+            "unter": []
+          },
+          {
+            "name": "Prüfungsschema",
+            "gesehen": 4,
+            "gesamt": 12,
+            "unter": []
+          },
+          {
+            "name": "Art. 1 I GG: Menschenwürde",
+            "gesehen": 5,
+            "gesamt": 7,
+            "unter": []
+          },
+          {
+            "name": "Art. 2 I: freie Entfaltung",
+            "gesehen": 0,
+            "gesamt": 13,
+            "unter": []
+          },
+          {
+            "name": "Art. 2 II 1: Leben / Unversehrtheit",
+            "gesehen": 1,
+            "gesamt": 5,
+            "unter": []
+          },
+          {
+            "name": "Art. 2 II 2, 104: Freiheit der Person",
+            "gesehen": 2,
+            "gesamt": 2,
+            "unter": []
+          },
+          {
+            "name": "Art. 3 GG: Gleichheitssatz",
+            "gesehen": 2,
+            "gesamt": 13,
+            "unter": []
+          },
+          {
+            "name": "Art. 4 GG: Religions- / Weltanschauungs- / Gewissensfreiheit",
+            "gesehen": 2,
+            "gesamt": 10,
+            "unter": []
+          },
+          {
+            "name": "Art. 5 I GG: Meinungs- / Informations- / Presse- / Rundfunkfreiheit",
+            "gesehen": 6,
+            "gesamt": 28,
+            "unter": []
+          },
+          {
+            "name": "Art. 5 III GG: Kunst- / Wissenschaftsfreiheit",
+            "gesehen": 2,
+            "gesamt": 6,
+            "unter": []
+          },
+          {
+            "name": "Art. 6 GG: Ehe / Familie / Erziehung",
+            "gesehen": 0,
+            "gesamt": 2,
+            "unter": []
+          },
+          {
+            "name": "Art. 8 GG: Versammlungsfreiheit",
+            "gesehen": 1,
+            "gesamt": 2,
+            "unter": []
+          },
+          {
+            "name": "Art. 9 I GG: Vereinigungsfreiheit",
+            "gesehen": 0,
+            "gesamt": 4,
+            "unter": []
+          },
+          {
+            "name": "Art. 11 GG: Freizügigkeit",
+            "gesehen": 1,
+            "gesamt": 2,
+            "unter": []
+          },
+          {
+            "name": "Art. 12 GG: Berufsfreiheit",
+            "gesehen": 0,
+            "gesamt": 8,
+            "unter": []
+          },
+          {
+            "name": "Art. 13 GG: Wohnung",
+            "gesehen": 6,
+            "gesamt": 8,
+            "unter": []
+          },
+          {
+            "name": "Art. 14 GG: Eigentum",
+            "gesehen": 0,
+            "gesamt": 10,
+            "unter": []
+          },
+          {
+            "name": "weitere Grundrechte",
+            "gesehen": 0,
+            "gesamt": 1,
+            "unter": []
+          }
+        ]
+      },
+      {
+        "fach": "Zivilrecht",
+        "name": "SachenR",
+        "stufe": 1,
+        "gesehen": 97,
+        "gesamt": 422,
+        "stapel": [
+          {
+            "name": "Grundlagen, Besitz und EBV",
+            "gesehen": 43,
+            "gesamt": 107,
+            "unter": [
+              [
+                "Einführung",
+                1,
+                16
+              ],
+              [
+                "Besitz",
+                19,
+                28
+              ],
+              [
+                "EBV: Einführung",
+                0,
+                2
+              ],
+              [
+                "§ 985",
+                23,
+                25
+              ],
+              [
+                "Haftungssystem",
+                0,
+                8
+              ],
+              [
+                "Schadensersatz",
+                0,
+                5
+              ],
+              [
+                "Nutzungsherausgabe",
+                0,
+                5
+              ],
+              [
+                "Verwendungsersatz",
+                0,
+                13
+              ],
+              [
+                "§ 1004",
+                0,
+                5
+              ]
+            ]
+          },
+          {
+            "name": "Eigentum an beweglichen Sachen",
+            "gesehen": 50,
+            "gesamt": 151,
+            "unter": [
+              [
+                "rechtsgeschäftlicher Eigentumserwerb: Einführung",
+                0,
+                1
+              ],
+              [
+                "vom Berechtigten",
+                20,
+                39
+              ],
+              [
+                "gutgläubiger Erwerb",
+                23,
+                32
+              ],
+              [
+                "Anwartschaftsrecht",
+                3,
+                10
+              ],
+              [
+                "Pfandrecht",
+                0,
+                8
+              ],
+              [
+                "Sicherungsübereignung",
+                0,
+                5
+              ],
+              [
+                "Gesetz",
+                4,
+                55
+              ],
+              [
+                "Hoheitsakt",
+                0,
+                1
+              ]
+            ]
+          },
+          {
+            "name": "Immobiliarsachenrecht",
+            "gesehen": 4,
+            "gesamt": 164,
+            "unter": [
+              [
+                "Inhalt und Grenzen des Grundeigentums",
+                0,
+                3
+              ],
+              [
+                "Sonderformen des Grundstückseigentums",
+                0,
+                1
+              ],
+              [
+                "Übereignung von Grundstücken",
+                0,
+                3
+              ],
+              [
+                "Erwerb vom Nichtberechtigten",
+                1,
+                2
+              ],
+              [
+                "Vormerkung",
+                0,
+                37
+              ],
+              [
+                "dingliches Vorkaufsrecht",
+                0,
+                1
+              ],
+              [
+                "Hypothek",
+                0,
+                66
+              ],
+              [
+                "Grundschuld",
+                3,
+                28
+              ],
+              [
+                "Grundstücksniessbrauch",
+                0,
+                3
+              ],
+              [
+                "Grunddienstbarkeit",
+                0,
+                14
+              ],
+              [
+                "beschränkte persönliche Dienstbarkeiit",
+                0,
+                2
+              ],
+              [
+                "Rangordnung",
+                0,
+                4
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "fach": "Zivilrecht",
+        "name": "Familienrecht",
+        "stufe": 0,
+        "gesehen": 0,
+        "gesamt": 72,
+        "stapel": [
+          {
+            "name": "Einführung",
+            "gesehen": 0,
+            "gesamt": 2,
+            "unter": []
+          },
+          {
+            "name": "Verlöbnis",
+            "gesehen": 0,
+            "gesamt": 3,
+            "unter": []
+          },
+          {
+            "name": "Ehe",
+            "gesehen": 0,
+            "gesamt": 63,
+            "unter": []
+          },
+          {
+            "name": "nichteheliche Lebensgemeinschaft",
+            "gesehen": 0,
+            "gesamt": 1,
+            "unter": []
+          },
+          {
+            "name": "Verwandschaft",
+            "gesehen": 0,
+            "gesamt": 3,
+            "unter": []
+          }
+        ]
+      },
+      {
+        "fach": "Öffentliches Recht",
+        "name": "Staatshaftungsrecht",
+        "stufe": 0,
+        "gesehen": 28,
+        "gesamt": 40,
+        "stapel": [
+          {
+            "name": "Amtshaftungsanspruch, § 839 BGB",
+            "gesehen": 19,
+            "gesamt": 27,
+            "unter": []
+          },
+          {
+            "name": "Anspruch aufgrund Pflichtverletzung eines verwaltungsrechtlichen Schuldverhältnisses, § 280 I BGB",
+            "gesehen": 9,
+            "gesamt": 9,
+            "unter": []
+          },
+          {
+            "name": "Anspruch aus enteignungsgleichem Eingriff",
+            "gesehen": 0,
+            "gesamt": 4,
+            "unter": []
+          }
+        ]
+      },
+      {
+        "fach": "Zivilrecht",
+        "name": "Erbrecht",
+        "stufe": 0,
+        "gesehen": 0,
+        "gesamt": 103,
+        "stapel": [
+          {
+            "name": "Einführung",
+            "gesehen": 0,
+            "gesamt": 3,
+            "unter": []
+          },
+          {
+            "name": "gesetzliche Erbfolge",
+            "gesehen": 0,
+            "gesamt": 17,
+            "unter": []
+          },
+          {
+            "name": "gewillkürte Erbfolge",
+            "gesehen": 0,
+            "gesamt": 64,
+            "unter": []
+          },
+          {
+            "name": "Pflichtteilsrecht",
+            "gesehen": 0,
+            "gesamt": 3,
+            "unter": []
+          },
+          {
+            "name": "Erbschaftsbesitzer",
+            "gesehen": 0,
+            "gesamt": 8,
+            "unter": []
+          },
+          {
+            "name": "Miterbengemeinschaft",
+            "gesehen": 0,
+            "gesamt": 1,
+            "unter": []
+          },
+          {
+            "name": "Erbenhaftung",
+            "gesehen": 0,
+            "gesamt": 1,
+            "unter": []
+          },
+          {
+            "name": "Erbschein",
+            "gesehen": 0,
+            "gesamt": 6,
+            "unter": []
+          }
+        ]
+      },
+      {
+        "fach": "Öffentliches Recht",
+        "name": "VerwaltungsR AT",
+        "stufe": 2,
+        "gesehen": 18,
+        "gesamt": 279,
+        "stapel": [
+          {
+            "name": "Anfechtungsklage",
+            "gesehen": 9,
+            "gesamt": 171,
+            "unter": [
+              [
+                "Verwaltungsrechtsweg",
+                0,
+                19
+              ],
+              [
+                "Allgemein",
+                0,
+                4
+              ],
+              [
+                "Statthafte Klageart",
+                0,
+                22
+              ],
+              [
+                "Klagebefugnis",
+                1,
+                3
+              ],
+              [
+                "Vorverfahren",
+                0,
+                3
+              ],
+              [
+                "Klagefrist",
+                3,
+                19
+              ],
+              [
+                "weitere Voraussetzungen",
+                0,
+                10
+              ],
+              [
+                "Probleme zwischen Zulässigkeit und Begründetheit",
+                0,
+                7
+              ],
+              [
+                "Begründetheit",
+                1,
+                34
+              ],
+              [
+                "Sonderfälle",
+                4,
+                49
+              ]
+            ]
+          },
+          {
+            "name": "Verpflichtungsklage",
+            "gesehen": 0,
+            "gesamt": 26,
+            "unter": [
+              [
+                "Zulässigkeit",
+                0,
+                8
+              ],
+              [
+                "Begründetheit",
+                0,
+                8
+              ],
+              [
+                "Sonderfälle zu §§ 48, 49, 51",
+                0,
+                10
+              ]
+            ]
+          },
+          {
+            "name": "Fortsetzungsfeststellungsklage",
+            "gesehen": 0,
+            "gesamt": 15,
+            "unter": [
+              [
+                "Überblick",
+                0,
+                10
+              ],
+              [
+                "§ 113 I S. 4 direkt",
+                0,
+                1
+              ],
+              [
+                "§ 113 I S. 4 analog",
+                0,
+                3
+              ],
+              [
+                "Erledigung vor Klageerhebung",
+                0,
+                1
+              ]
+            ]
+          },
+          {
+            "name": "allgemeine Leistungsklage",
+            "gesehen": 2,
+            "gesamt": 12,
+            "unter": [
+              [
+                "Zulässigkeit",
+                1,
+                6
+              ],
+              [
+                "Begründetheit",
+                0,
+                1
+              ],
+              [
+                "Öffentlich-rechtliche Abwehransprüche",
+                1,
+                5
+              ]
+            ]
+          },
+          {
+            "name": "allgemeine Feststellungsklage",
+            "gesehen": 5,
+            "gesamt": 15,
+            "unter": [
+              [
+                "Zulässigkeit",
+                5,
+                13
+              ],
+              [
+                "Begründetheit",
+                0,
+                1
+              ],
+              [
+                "Sonderprobleme",
+                0,
+                1
+              ]
+            ]
+          },
+          {
+            "name": "Widerspruchsverfahren",
+            "gesehen": 0,
+            "gesamt": 1,
+            "unter": [
+              [
+                "Einleitung",
+                0,
+                1
+              ]
+            ]
+          },
+          {
+            "name": "Rechtsmittel / Wiederaufnahme",
+            "gesehen": 0,
+            "gesamt": 1,
+            "unter": [
+              [
+                "Wiederaufnahme",
+                0,
+                1
+              ]
+            ]
+          },
+          {
+            "name": "Vorläufiger / vorbeugender Rechtsschutz",
+            "gesehen": 2,
+            "gesamt": 33,
+            "unter": [
+              [
+                "Einleitung",
+                0,
+                2
+              ],
+              [
+                "§ 80 I VwGO",
+                2,
+                10
+              ],
+              [
+                "§ 80a VwGO",
+                0,
+                7
+              ],
+              [
+                "§ 123 VwGO",
+                0,
+                14
+              ]
+            ]
+          },
+          {
+            "name": "Normerlassklage § 47 VwGO",
+            "gesehen": 0,
+            "gesamt": 2,
+            "unter": []
+          },
+          {
+            "name": "ohne Unterstapel",
+            "gesehen": 0,
+            "gesamt": 3,
+            "unter": []
+          }
+        ]
+      },
+      {
+        "fach": "Öffentliches Recht",
+        "name": "KommunalR",
+        "stufe": 0,
+        "gesehen": 2,
+        "gesamt": 137,
+        "stapel": [
+          {
+            "name": "Allgemein",
+            "gesehen": 1,
+            "gesamt": 1,
+            "unter": []
+          },
+          {
+            "name": "Kommunale Selbstverwaltung",
+            "gesehen": 0,
+            "gesamt": 7,
+            "unter": []
+          },
+          {
+            "name": "Gemeindetypen",
+            "gesehen": 0,
+            "gesamt": 6,
+            "unter": []
+          },
+          {
+            "name": "Staatsaufsicht",
+            "gesehen": 0,
+            "gesamt": 15,
+            "unter": []
+          },
+          {
+            "name": "Öffentliche Einrichtungen",
+            "gesehen": 0,
+            "gesamt": 12,
+            "unter": []
+          },
+          {
+            "name": "Handeln der Gemeinde",
+            "gesehen": 1,
+            "gesamt": 59,
+            "unter": []
+          },
+          {
+            "name": "Bürgerbegehren / Bürgerentscheid",
+            "gesehen": 0,
+            "gesamt": 15,
+            "unter": []
+          },
+          {
+            "name": "KVS",
+            "gesehen": 0,
+            "gesamt": 5,
+            "unter": []
+          },
+          {
+            "name": "Rechtssetzung",
+            "gesehen": 0,
+            "gesamt": 9,
+            "unter": []
+          },
+          {
+            "name": "kommunale Zusammenarbeit",
+            "gesehen": 0,
+            "gesamt": 8,
+            "unter": []
+          }
+        ]
+      },
+      {
+        "fach": "Zivilrecht",
+        "name": "ZPO I",
+        "stufe": 0,
+        "gesehen": 0,
+        "gesamt": 268,
+        "stapel": [
+          {
+            "name": "Grundsätze",
+            "gesehen": 0,
+            "gesamt": 13,
+            "unter": []
+          },
+          {
+            "name": "Verfahrensablauf",
+            "gesehen": 0,
+            "gesamt": 12,
+            "unter": []
+          },
+          {
+            "name": "Zulässigkeit",
+            "gesehen": 0,
+            "gesamt": 65,
+            "unter": []
+          },
+          {
+            "name": "Prozessführung",
+            "gesehen": 0,
+            "gesamt": 104,
+            "unter": []
+          },
+          {
+            "name": "Beteiligung mehrerer",
+            "gesehen": 0,
+            "gesamt": 32,
+            "unter": []
+          },
+          {
+            "name": "Tatsachenvortrag / Beweis",
+            "gesehen": 0,
+            "gesamt": 1,
+            "unter": []
+          },
+          {
+            "name": "Entscheidung",
+            "gesehen": 0,
+            "gesamt": 2,
+            "unter": []
+          },
+          {
+            "name": "Rechtskraft",
+            "gesehen": 0,
+            "gesamt": 3,
+            "unter": []
+          },
+          {
+            "name": "Rechtsbehelfe",
+            "gesehen": 0,
+            "gesamt": 18,
+            "unter": []
+          },
+          {
+            "name": "besondere Verfahrensarten",
+            "gesehen": 0,
+            "gesamt": 18,
+            "unter": []
+          }
+        ]
+      },
+      {
+        "fach": "Öffentliches Recht",
+        "name": "BauR",
+        "stufe": 0,
+        "gesehen": 11,
+        "gesamt": 165,
+        "stapel": [
+          {
+            "name": "Einführung",
+            "gesehen": 1,
+            "gesamt": 10,
+            "unter": []
+          },
+          {
+            "name": "Baugenehmigung",
+            "gesehen": 0,
+            "gesamt": 68,
+            "unter": []
+          },
+          {
+            "name": "weitere Fälle der Verpflichtungsklage",
+            "gesehen": 1,
+            "gesamt": 11,
+            "unter": []
+          },
+          {
+            "name": "Anfechtung",
+            "gesehen": 0,
+            "gesamt": 30,
+            "unter": []
+          },
+          {
+            "name": "Rechtsschutz gegen Bauleitpläne",
+            "gesehen": 8,
+            "gesamt": 33,
+            "unter": []
+          },
+          {
+            "name": "ImSchG",
+            "gesehen": 1,
+            "gesamt": 13,
+            "unter": []
+          }
+        ]
+      },
+      {
+        "fach": "Zivilrecht",
+        "name": "ZPO II",
+        "stufe": 0,
+        "gesehen": 0,
+        "gesamt": 79,
+        "stapel": [
+          {
+            "name": "Einführung",
+            "gesehen": 0,
+            "gesamt": 4,
+            "unter": []
+          },
+          {
+            "name": "Überblick",
+            "gesehen": 0,
+            "gesamt": 2,
+            "unter": []
+          },
+          {
+            "name": "allgemeine Vollstreckungsvoraussetzungen",
+            "gesehen": 0,
+            "gesamt": 2,
+            "unter": []
+          },
+          {
+            "name": "Geldforderungen",
+            "gesehen": 0,
+            "gesamt": 30,
+            "unter": []
+          },
+          {
+            "name": "Zwangsvollstreckung gem. §§ 883 ff. ZPO",
+            "gesehen": 0,
+            "gesamt": 1,
+            "unter": []
+          },
+          {
+            "name": "Rechtsbehelfe",
+            "gesehen": 0,
+            "gesamt": 40,
+            "unter": []
+          }
+        ]
+      },
+      {
+        "fach": "Zivilrecht",
+        "name": "HandelsR",
+        "stufe": 0,
+        "gesehen": 0,
+        "gesamt": 78,
+        "stapel": [
+          {
+            "name": "Begriff / Funktion",
+            "gesehen": 0,
+            "gesamt": 6,
+            "unter": []
+          },
+          {
+            "name": "Einzelkaufmann, §§ 1 ff. HGB",
+            "gesehen": 0,
+            "gesamt": 9,
+            "unter": []
+          },
+          {
+            "name": "Vertretung, §§ 48 ff. HGB",
+            "gesehen": 0,
+            "gesamt": 6,
+            "unter": []
+          },
+          {
+            "name": "Handelsregister, § 15 HGB",
+            "gesehen": 0,
+            "gesamt": 5,
+            "unter": []
+          },
+          {
+            "name": "Firmenrecht",
+            "gesehen": 0,
+            "gesamt": 7,
+            "unter": []
+          },
+          {
+            "name": "Wechsel Unternehmensträger, §§ 25 ff. HGB",
+            "gesehen": 0,
+            "gesamt": 6,
+            "unter": []
+          },
+          {
+            "name": "Handelsgeschäfte, §§ 343 ff. HGB",
+            "gesehen": 0,
+            "gesamt": 23,
+            "unter": []
+          },
+          {
+            "name": "Handelskauf",
+            "gesehen": 0,
+            "gesamt": 9,
+            "unter": []
+          },
+          {
+            "name": "Kommissionsgeschäft, §§ 383 ff. HGB",
+            "gesehen": 0,
+            "gesamt": 7,
+            "unter": []
+          }
+        ]
+      },
+      {
+        "fach": "Öffentliches Recht",
+        "name": "Polizei- und SicherheitsR",
+        "stufe": 0,
+        "gesehen": 41,
+        "gesamt": 196,
+        "stapel": [
+          {
+            "name": "Polizeirecht",
+            "gesehen": 13,
+            "gesamt": 109,
+            "unter": []
+          },
+          {
+            "name": "Sicherheitsrecht",
+            "gesehen": 28,
+            "gesamt": 87,
+            "unter": []
+          }
+        ]
+      },
+      {
+        "fach": "Zivilrecht",
+        "name": "GesellschaftsR",
+        "stufe": 0,
+        "gesehen": 0,
+        "gesamt": 81,
+        "stapel": [
+          {
+            "name": "Körperschaften",
+            "gesehen": 0,
+            "gesamt": 4,
+            "unter": []
+          },
+          {
+            "name": "Personengesellschaften",
+            "gesehen": 0,
+            "gesamt": 76,
+            "unter": []
+          },
+          {
+            "name": "ohne Unterstapel",
+            "gesehen": 0,
+            "gesamt": 1,
+            "unter": []
+          }
+        ]
+      },
+      {
+        "fach": "Zivilrecht",
+        "name": "ArbeitsR",
+        "stufe": 0,
+        "gesehen": 0,
+        "gesamt": 225,
+        "stapel": [
+          {
+            "name": "Einleitung",
+            "gesehen": 0,
+            "gesamt": 4,
+            "unter": []
+          },
+          {
+            "name": "Zulässige Anträge der Arbeitnehmer",
+            "gesehen": 0,
+            "gesamt": 14,
+            "unter": []
+          },
+          {
+            "name": "Verbindung der Klageanträge",
+            "gesehen": 0,
+            "gesamt": 3,
+            "unter": []
+          },
+          {
+            "name": "Begründetheit der Feststellungsanträge der Arbeitnehmer",
+            "gesehen": 0,
+            "gesamt": 122,
+            "unter": []
+          },
+          {
+            "name": "Begründetheit der Leistungsanträge der Arbeitnehmer",
+            "gesehen": 0,
+            "gesamt": 71,
+            "unter": []
+          },
+          {
+            "name": "Begründetheit der Gegenanträge der Arbeitgeber",
+            "gesehen": 0,
+            "gesamt": 11,
+            "unter": []
+          }
+        ]
+      },
+      {
+        "fach": "Strafrecht",
+        "name": "StPO",
+        "stufe": 0,
+        "gesehen": 0,
+        "gesamt": 121,
+        "stapel": [
+          {
+            "name": "Allgemeines",
+            "gesehen": 0,
+            "gesamt": 14,
+            "unter": []
+          },
+          {
+            "name": "Ablauf",
+            "gesehen": 0,
+            "gesamt": 92,
+            "unter": []
+          },
+          {
+            "name": "Rechtsbehelfe",
+            "gesehen": 0,
+            "gesamt": 15,
+            "unter": []
+          }
+        ]
+      },
+      {
+        "fach": "Strafrecht",
+        "name": "StrafR AT",
+        "stufe": 2,
+        "gesehen": 0,
+        "gesamt": 232,
+        "stapel": [
+          {
+            "name": "Einleitung",
+            "gesehen": 0,
+            "gesamt": 5,
+            "unter": [
+              [
+                "Allgemeines",
+                0,
+                5
+              ]
+            ]
+          },
+          {
+            "name": "vorsätzliches Begehungsdelikt",
+            "gesehen": 0,
+            "gesamt": 89,
+            "unter": [
+              [
+                "Einführung",
+                0,
+                1
+              ],
+              [
+                "Tatbestand",
+                0,
+                29
+              ],
+              [
+                "Rechtswidrigkeit",
+                0,
+                29
+              ],
+              [
+                "Schuld",
+                0,
+                30
+              ]
+            ]
+          },
+          {
+            "name": "vorsätzliches Unterlassungsdelikt",
+            "gesehen": 0,
+            "gesamt": 29,
+            "unter": [
+              [
+                "Einführung",
+                0,
+                5
+              ],
+              [
+                "Tatbestand",
+                0,
+                22
+              ],
+              [
+                "Schuld",
+                0,
+                2
+              ]
+            ]
+          },
+          {
+            "name": "Fahrlässigkeitsdelikt",
+            "gesehen": 0,
+            "gesamt": 10,
+            "unter": [
+              [
+                "Einführung",
+                0,
+                4
+              ],
+              [
+                "Tatbestand",
+                0,
+                3
+              ],
+              [
+                "Rechtswidrigkeit",
+                0,
+                1
+              ],
+              [
+                "Schuld",
+                0,
+                2
+              ]
+            ]
+          },
+          {
+            "name": "Vorsatz-Fahrlässigkeits-Kombinationen",
+            "gesehen": 0,
+            "gesamt": 8,
+            "unter": [
+              [
+                "Erfolgsqualifikations Delikte",
+                0,
+                8
+              ]
+            ]
+          },
+          {
+            "name": "Versuch",
+            "gesehen": 0,
+            "gesamt": 17,
+            "unter": [
+              [
+                "Einführung",
+                0,
+                2
+              ],
+              [
+                "Tatbestand",
+                0,
+                2
+              ],
+              [
+                "Rücktritt",
+                0,
+                13
+              ]
+            ]
+          },
+          {
+            "name": "Täterschaft / Teilnahme",
+            "gesehen": 0,
+            "gesamt": 50,
+            "unter": [
+              [
+                "Einführung",
+                0,
+                2
+              ],
+              [
+                "Abgrenzung",
+                0,
+                2
+              ],
+              [
+                "Täterschaft",
+                0,
+                30
+              ],
+              [
+                "Teilnahme",
+                0,
+                16
+              ]
+            ]
+          },
+          {
+            "name": "Irrtum",
+            "gesehen": 0,
+            "gesamt": 12,
+            "unter": [
+              [
+                "Allgemeines",
+                0,
+                3
+              ],
+              [
+                "Sachverhalt",
+                0,
+                5
+              ],
+              [
+                "Bewertung",
+                0,
+                4
+              ]
+            ]
+          },
+          {
+            "name": "Konkurrenzen",
+            "gesehen": 0,
+            "gesamt": 7,
+            "unter": []
+          },
+          {
+            "name": "in dubio pro reo / Wahlfeststellung",
+            "gesehen": 0,
+            "gesamt": 5,
+            "unter": []
+          }
+        ]
+      },
+      {
+        "fach": "Strafrecht",
+        "name": "StrafR BT",
+        "stufe": 0,
+        "gesehen": 8,
+        "gesamt": 474,
+        "stapel": [
+          {
+            "name": "StVG",
+            "gesehen": 0,
+            "gesamt": 1,
+            "unter": []
+          },
+          {
+            "name": "§ 113: Widerstand gegen Vollstreckungsbeamte und § 114: Tätlicher Angriff auf Vollstreckungsbeamte",
+            "gesehen": 0,
+            "gesamt": 6,
+            "unter": []
+          },
+          {
+            "name": "§ 123: Hausfriedensbruch",
+            "gesehen": 0,
+            "gesamt": 5,
+            "unter": []
+          },
+          {
+            "name": "§ 130: Volksverhetzung",
+            "gesehen": 0,
+            "gesamt": 1,
+            "unter": []
+          },
+          {
+            "name": "§ 132: Amtsanmaßung",
+            "gesehen": 0,
+            "gesamt": 1,
+            "unter": []
+          },
+          {
+            "name": "§ 133: Verwahrungsbruch",
+            "gesehen": 0,
+            "gesamt": 2,
+            "unter": []
+          },
+          {
+            "name": "§ 138",
+            "gesehen": 0,
+            "gesamt": 1,
+            "unter": []
+          },
+          {
+            "name": "§ 142: Unerlaubtes Entfernen vom Unfallort",
+            "gesehen": 0,
+            "gesamt": 12,
+            "unter": []
+          },
+          {
+            "name": "§ 145d: Vortäuschen einer Straftat",
+            "gesehen": 0,
+            "gesamt": 1,
+            "unter": []
+          },
+          {
+            "name": "§ 153 f.: Aussagedelikte",
+            "gesehen": 0,
+            "gesamt": 20,
+            "unter": []
+          },
+          {
+            "name": "§ 164: Falsche Verdächtigung",
+            "gesehen": 0,
+            "gesamt": 6,
+            "unter": []
+          },
+          {
+            "name": "§ 185 ff.: Beleidigungsdelikte",
+            "gesehen": 0,
+            "gesamt": 6,
+            "unter": []
+          },
+          {
+            "name": "§ 187: Verleumdung",
+            "gesehen": 0,
+            "gesamt": 2,
+            "unter": []
+          },
+          {
+            "name": "§ 211: Mord",
+            "gesehen": 0,
+            "gesamt": 42,
+            "unter": []
+          },
+          {
+            "name": "§ 212: Totschlag, Tötung auf Verlangen und Sterbehilfe",
+            "gesehen": 0,
+            "gesamt": 30,
+            "unter": []
+          },
+          {
+            "name": "§ 221: Aussetzung",
+            "gesehen": 0,
+            "gesamt": 9,
+            "unter": []
+          },
+          {
+            "name": "§ 223 ff.: Körperverletzungsdelikte inkl. ärztlicher Heileingriff",
+            "gesehen": 0,
+            "gesamt": 21,
+            "unter": []
+          },
+          {
+            "name": "§ 231: Beteiligung an einer Schlägerei",
+            "gesehen": 0,
+            "gesamt": 1,
+            "unter": []
+          },
+          {
+            "name": "§ 239a: Erpresserischer Menschenraub",
+            "gesehen": 0,
+            "gesamt": 3,
+            "unter": []
+          },
+          {
+            "name": "§ 240: Nötigung",
+            "gesehen": 0,
+            "gesamt": 9,
+            "unter": []
+          },
+          {
+            "name": "§ 242 ff.: Diebstahl",
+            "gesehen": 1,
+            "gesamt": 40,
+            "unter": []
+          },
+          {
+            "name": "§ 246: Unterschlagung",
+            "gesehen": 1,
+            "gesamt": 6,
+            "unter": []
+          },
+          {
+            "name": "§ 248",
+            "gesehen": 0,
+            "gesamt": 3,
+            "unter": []
+          },
+          {
+            "name": "§ 249: Raub",
+            "gesehen": 0,
+            "gesamt": 12,
+            "unter": []
+          },
+          {
+            "name": "§ 253: Erpressung",
+            "gesehen": 0,
+            "gesamt": 4,
+            "unter": []
+          },
+          {
+            "name": "§ 258: Strafvereitelung",
+            "gesehen": 0,
+            "gesamt": 4,
+            "unter": []
+          },
+          {
+            "name": "§ 259: Hehlerei",
+            "gesehen": 0,
+            "gesamt": 20,
+            "unter": []
+          },
+          {
+            "name": "§ 261: Geldwäsche",
+            "gesehen": 0,
+            "gesamt": 2,
+            "unter": []
+          },
+          {
+            "name": "§ 263: Betrug",
+            "gesehen": 0,
+            "gesamt": 81,
+            "unter": []
+          },
+          {
+            "name": "§ 263a: Computerbetrug",
+            "gesehen": 3,
+            "gesamt": 9,
+            "unter": []
+          },
+          {
+            "name": "§ 265: Versicherungsmissbrauch",
+            "gesehen": 0,
+            "gesamt": 1,
+            "unter": []
+          },
+          {
+            "name": "§ 265a: Erschleichen von Leistungen",
+            "gesehen": 0,
+            "gesamt": 2,
+            "unter": []
+          },
+          {
+            "name": "§ 266: Untreue",
+            "gesehen": 1,
+            "gesamt": 8,
+            "unter": []
+          },
+          {
+            "name": "§ 266b: Missbrauch von Scheck- und Kreditkarten",
+            "gesehen": 0,
+            "gesamt": 3,
+            "unter": []
+          },
+          {
+            "name": "§ 267: Urkundenfälschung",
+            "gesehen": 1,
+            "gesamt": 30,
+            "unter": []
+          },
+          {
+            "name": "§ 268: Fäslchung technischer Aufzeichnungen",
+            "gesehen": 0,
+            "gesamt": 2,
+            "unter": []
+          },
+          {
+            "name": "§ 271: Mittelbare Falschbeurkundung",
+            "gesehen": 0,
+            "gesamt": 2,
+            "unter": []
+          },
+          {
+            "name": "§ 274: Urkundenunterdrückung",
+            "gesehen": 1,
+            "gesamt": 12,
+            "unter": []
+          },
+          {
+            "name": "§ 292: Jagdwilderei",
+            "gesehen": 0,
+            "gesamt": 3,
+            "unter": []
+          },
+          {
+            "name": "§ 303: Sachbeschädigung",
+            "gesehen": 0,
+            "gesamt": 2,
+            "unter": []
+          },
+          {
+            "name": "§ 306 ff.: Brandstiftung",
+            "gesehen": 0,
+            "gesamt": 22,
+            "unter": []
+          },
+          {
+            "name": "§ 315b: Gefährliche Eingriffe in den Straßenverkehr",
+            "gesehen": 0,
+            "gesamt": 5,
+            "unter": []
+          },
+          {
+            "name": "§ 315c: Gefährdung des Straßenverkehrs",
+            "gesehen": 0,
+            "gesamt": 8,
+            "unter": []
+          },
+          {
+            "name": "§ 315d: Verbotene Kraftfahrzeugrennen",
+            "gesehen": 0,
+            "gesamt": 3,
+            "unter": []
+          },
+          {
+            "name": "§ 316: Trunkenheit im Verkehr",
+            "gesehen": 0,
+            "gesamt": 2,
+            "unter": []
+          },
+          {
+            "name": "§ 316a: Räuberischer Angriff auf Kraftfahrer",
+            "gesehen": 0,
+            "gesamt": 3,
+            "unter": []
+          },
+          {
+            "name": "§ 323c: Unterlassene Hilfeleistung",
+            "gesehen": 0,
+            "gesamt": 6,
+            "unter": []
+          }
+        ]
+      }
+    ],
+    "tage": [
+      {
+        "datum": "2026-12-30",
+        "themen": [
+          {
+            "fach": "Zivilrecht",
+            "gebiet": "SchuldR AT",
+            "name": "Schadensersatz",
+            "n": 36
+          },
+          {
+            "fach": "Öffentliches Recht",
+            "gebiet": "Staatshaftungsrecht",
+            "name": "Amtshaftungsanspruch, § 839 BGB",
+            "n": 19
+          },
+          {
+            "fach": "Öffentliches Recht",
+            "gebiet": "Staatshaftungsrecht",
+            "name": "Anspruch aufgrund Pflichtverletzung eines verwaltungsrechtlichen Schuldverhältnisses, § 280 I BGB",
+            "n": 9
+          },
+          {
+            "fach": "Öffentliches Recht",
+            "gebiet": "Staatsrecht",
+            "name": "Zulässigkeit einer Verfassungsbeschwerde",
+            "n": 8
+          }
+        ]
+      },
+      {
+        "datum": "2026-12-29",
+        "themen": [
+          {
+            "fach": "Zivilrecht",
+            "gebiet": "SachenR",
+            "name": "Grundlagen, Besitz und EBV",
+            "n": 39
+          },
+          {
+            "fach": "Öffentliches Recht",
+            "gebiet": "EuropaR",
+            "name": "Rechtsqeuellen des Unionsrechts",
             "n": 16
           },
           {
-            "name": "StGB · Fall 13",
-            "n": 8
-          },
-          {
-            "name": "ZPOI · Fall 14",
-            "n": 5
-          },
-          {
-            "name": "StPO · Fall 03",
-            "n": 4
-          },
-          {
-            "name": "ZPOI · Fall 08",
-            "n": 4
-          }
-        ],
-        "faelleAngelegt": []
-      },
-      {
-        "datum": "2026-12-11",
-        "karten": 19,
-        "neu": 9,
-        "angelegt": 0,
-        "gebiete": [
-          {
             "fach": "Öffentliches Recht",
-            "gebiet": "2 Staatsrecht",
-            "n": 7
-          },
-          {
-            "fach": "Öffentliches Recht",
-            "gebiet": "8 Polizei- und SicherheitsR",
+            "gebiet": "EuropaR",
+            "name": "Verhältnis des Unionsrechts zum Mitgliedstaatlichen Recht",
             "n": 6
-          },
-          {
-            "fach": "Öffentliches Recht",
-            "gebiet": "5 VerwaltungsR AT",
-            "n": 4
-          },
-          {
-            "fach": "Öffentliches Recht",
-            "gebiet": "3 Grundrechte",
-            "n": 2
           }
-        ],
-        "faelle": [
-          {
-            "name": "PolR · Fall 07",
-            "n": 10
-          },
-          {
-            "name": "VerfR · Fall 05",
-            "n": 9
-          }
-        ],
-        "faelleAngelegt": []
+        ]
       },
       {
-        "datum": "2026-12-10",
-        "karten": 62,
-        "neu": 40,
-        "angelegt": 70,
-        "gebiete": [
+        "datum": "2026-12-27",
+        "themen": [
           {
             "fach": "Zivilrecht",
-            "gebiet": "2 SchuldR AT",
-            "n": 34
+            "gebiet": "BGB AT",
+            "name": "Rechtshindernde Einwendungen",
+            "n": 22
           },
           {
             "fach": "Zivilrecht",
-            "gebiet": "2 SchuldR BT",
+            "gebiet": "BGB AT",
+            "name": "Vertrag",
+            "n": 18
+          }
+        ]
+      },
+      {
+        "datum": "2026-12-23",
+        "themen": [
+          {
+            "fach": "Zivilrecht",
+            "gebiet": "SchuldR AT",
+            "name": "Unmöglichkeit",
+            "n": 37
+          }
+        ]
+      },
+      {
+        "datum": "2026-12-22",
+        "themen": [
+          {
+            "fach": "Zivilrecht",
+            "gebiet": "SchuldR AT",
+            "name": "Schadensersatz",
+            "n": 22
+          },
+          {
+            "fach": "Zivilrecht",
+            "gebiet": "SachenR",
+            "name": "Eigentum an beweglichen Sachen",
             "n": 17
           },
           {
             "fach": "Zivilrecht",
-            "gebiet": "1 BGB AT",
-            "n": 10
-          },
-          {
-            "fach": "Strafrecht",
-            "gebiet": "StrafR BT",
-            "n": 1
+            "gebiet": "SchuldR BT",
+            "name": "Bereicherungsrecht",
+            "n": 9
           }
-        ],
-        "faelle": [
+        ]
+      },
+      {
+        "datum": "2026-12-21",
+        "themen": [
           {
-            "name": "SchuldRAT · Fall 09",
-            "n": 20
-          },
-          {
-            "name": "SchuldRAT · Fall 05",
-            "n": 18
-          },
-          {
-            "name": "SchuldRAT · Fall 07",
-            "n": 10
-          },
-          {
-            "name": "SchuldRAT · Fall 10",
-            "n": 10
+            "fach": "Zivilrecht",
+            "gebiet": "SachenR",
+            "name": "Eigentum an beweglichen Sachen",
+            "n": 38
           }
-        ],
-        "faelleAngelegt": [
+        ]
+      },
+      {
+        "datum": "2026-12-19",
+        "themen": [
           {
-            "name": "VerfR · Fall 05",
-            "n": 24
+            "fach": "Zivilrecht",
+            "gebiet": "SchuldR AT",
+            "name": "Rückgriffsansprüche",
+            "n": 38
           },
           {
-            "name": "VerfR · Fall 06",
-            "n": 24
-          },
+            "fach": "Öffentliches Recht",
+            "gebiet": "BauR",
+            "name": "Rechtsschutz gegen Bauleitpläne",
+            "n": 8
+          }
+        ]
+      },
+      {
+        "datum": "2026-12-17",
+        "themen": [
           {
-            "name": "VerfR · Fall 07",
-            "n": 22
+            "fach": "Öffentliches Recht",
+            "gebiet": "Staatsrecht",
+            "name": "Zulässigkeit einer Verfassungsbeschwerde",
+            "n": 12
           }
         ]
       }
