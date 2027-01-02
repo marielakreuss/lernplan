@@ -306,6 +306,9 @@
   .dg details[open] > summary .name::after { transform: rotate(90deg); }
   .dg .leer .name { color: var(--muted); }
   .dg .badge { font-size: 11px; font-weight: 600; color: var(--muted); background: var(--soft); border-radius: 6px; padding: 1px 6px; margin-left: 6px; white-space: nowrap; }
+  .dg-stufen { margin-top: 20px; padding-top: 12px; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted); display: grid; gap: 6px; }
+  .dg-stufen > div { display: flex; justify-content: space-between; gap: 12px; }
+  .dg-stufen .z { white-space: nowrap; font-variant-numeric: tabular-nums; }
   .dg-auf { font-size: 12.5px; line-height: 1.55; color: var(--muted); padding: 6px 0 4px; }
   .dg-auf p { margin: 0 0 4px; }
   .dg-auf b { color: var(--text); font-weight: 600; }
@@ -2139,8 +2142,11 @@
   // ── Durchgang je Stapel ──────────────────────────────────────────
   // Was seit dem Umbau von „3 Thema“ (17.12.2026) in Anki schon wieder dran
   // war. Zahlen kommen aus sync-notion.py (fetch_anki_themen). Groß gezeigt wird
-  // die Vorrang-Stufe, die gerade läuft (1 = BGB AT/SchuldR AT/SachenR, 2 = VerwR
-  // AT/StrafR AT); alle anderen Gebiete sind je eine Zeile zum Aufklappen.
+  // die Vorrang-Stufe, die gerade läuft (STUFEN, passend zu VORRANG in heute.py);
+  // eine Stufe kann auch nur einzelne Stapel eines Gebiets enthalten. Alle anderen
+  // Gebiete sind je eine Zeile zum Aufklappen.
+  const STUFEN = ['Grundgebiete ZR', 'VerwR AT, StrafR AT + Totschlag, Körperverletzung, Diebstahl',
+                  'Kaufrecht, Bereicherungsrecht, Deliktsrecht'];
   const KARTEN_JE_THEMA = 40;   // GEBIET_MIN in heute.py
   function renderDurchgang() {
     const ziel = document.getElementById('st-durchgang');
@@ -2150,9 +2156,23 @@
     const fach = name => (FAECHER.find(x => x[1] === name) || ['zr'])[0];
     const summe = (liste, k) => liste.reduce((s, x) => s + x[k], 0);
     const offen = x => x.gesehen < x.gesamt;
-    const stufe = [1, 2].find(s => T.gebiete.some(g => g.stufe === s && offen(g))) || null;
-    const gross = T.gebiete.filter(g => stufe && g.stufe === stufe);
-    const rest = T.gebiete.filter(g => !gross.includes(g));
+    // Ältere Stände kennen die Stufe nur je Gebiet
+    const stufeVon = (g, x) => x.stufe == null ? g.stufe : x.stufe;
+    const stufen = STUFEN.map((name, i) => {
+      const gebiete = T.gebiete.map(g => {
+        const stapel = g.stapel.filter(x => stufeVon(g, x) === i + 1);
+        return Object.assign({}, g, {stapel, gesehen: summe(stapel, 'gesehen'), gesamt: summe(stapel, 'gesamt'), teil: stapel.length < g.stapel.length});
+      }).filter(g => g.stapel.length);
+      return {nr: i + 1, name, gebiete, gesehen: summe(gebiete, 'gesehen'), gesamt: summe(gebiete, 'gesamt')};
+    }).filter(x => x.gesamt);
+    const jetzt = stufen.find(offen) || null;
+    const gross = jetzt ? jetzt.gebiete : [];
+    // Teilweise gezeigte Gebiete bleiben unten stehen, dort mit allen Stapeln
+    const rest = T.gebiete.filter(g => !gross.some(x => x.name === g.name && x.fach === g.fach && !x.teil));
+    const marke = g => {
+      const s = stufen.filter(x => jetzt && x.nr >= jetzt.nr && x.gebiete.some(y => y.name === g.name && y.fach === g.fach))[0];
+      return s ? (s.gebiete.find(y => y.name === g.name && y.fach === g.fach).teil ? 'teils ' : '') + 'Stufe ' + s.nr : '';
+    };
 
     const zeile = (x, f, badge) =>
       '<div class="geb-zeile' + (offen(x) ? '' : ' fertig') + (x.gesehen ? '' : ' leer') + '">' +
@@ -2173,7 +2193,7 @@
     const alleG = summe(T.gebiete, 'gesehen'), alleN = summe(T.gebiete, 'gesamt');
     const seit = kurzDat(d(T.start));
     const kopf = gross.length
-      ? '<div class="dg-kopf"><h3>' + (stufe === 1 ? 'Durchgang Grundgebiete' : 'Durchgang VerwR AT + StrafR AT') + '</h3>' +
+      ? '<div class="dg-kopf"><h3>' + 'Stufe ' + jetzt.nr + ': ' + jetzt.name + '</h3>' +
         '<span class="wert">' + tsd(g1) + ' / ' + tsd(n1) + ' · ' + prozent(g1, n1) + ' %</span>' +
         '<div class="balken"><i style="width:' + prozent(g1, n1) + '%;background:var(--k-karte)"></i></div></div>' +
         '<div class="klein" style="margin-top:8px">seit ' + seit + ' mindestens einmal wiederholt · noch ' + tsd(n1 - g1) + ' Karten, etwa ' +
@@ -2182,7 +2202,9 @@
           const f = fach(g.fach);
           return '<div><h3><span>' + esc(g.name) + '</span><span class="klein">' + prozent(g.gesehen, g.gesamt) + ' %</span></h3>' +
             g.stapel.map(s => s.unter.length > 1 ? klappe(zeile(s, f), s.unter) : zeile(s, f)).join('') + '</div>';
-        }).join('') + '</div>'
+        }).join('') + '</div>' +
+        '<div class="dg-stufen">' + stufen.filter(x => x !== jetzt).map(x =>
+          '<div><span>Stufe ' + x.nr + ': ' + x.name + '</span><span class="z">' + (offen(x) ? '' : '✓ ') + tsd(x.gesehen) + ' / ' + tsd(x.gesamt) + '</span></div>').join('') + '</div>'
       : '';
 
     const uebrig = '<h3>' + (gross.length ? 'Übrige Rechtsgebiete' : 'Durchgang aller Rechtsgebiete') + '</h3>' +
@@ -2191,7 +2213,7 @@
       '<div class="gebiete">' + FAECHER.map(([f, name]) => {
         const liste = rest.filter(g => g.fach === name);
         return liste.length ? '<div><h3><span><span class="punkt ' + f + '"></span>' + name + '</span></h3>' + liste.map(g =>
-          klappe(zeile(g, f, stufe && g.stufe > stufe ? 'als Nächstes' : ''), g.stapel.map(s => [s.name, s.gesehen, s.gesamt]))).join('') + '</div>' : '';
+          klappe(zeile(g, f, marke(g)), g.stapel.map(s => [s.name, s.gesehen, s.gesamt]))).join('') + '</div>' : '';
       }).join('') + '</div>';
 
     const tag = t => '<div class="dg-tag"><span class="dat">' + kurzDat(d(t.datum)) + '</span><div>' + t.themen.map(x =>
