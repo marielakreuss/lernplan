@@ -1,9 +1,9 @@
-// Automatisch generiert von GitHub Actions
+// Automatisch generiert von sync-notion.py
 window.NOTION_DATA = {
-  "lastSync": "02.01.2027 12:51",
+  "lastSync": "02.01.2027 15:06",
   "anki": {
-    "reviewedToday": 7,
-    "dueNow": 6005,
+    "reviewedToday": 42,
+    "dueNow": 5991,
     "history": [
       {
         "date": "2025-09-29",
@@ -1475,21 +1475,21 @@ window.NOTION_DATA = {
       },
       {
         "date": "2027-01-02",
-        "count": 7
+        "count": 42
       }
     ],
     "stand": "2027-01-02"
   },
   "ankiFach": {
-    "stand": "02.01.2027 12:46",
+    "stand": "02.01.2027 15:05",
     "faecher": {
       "Zivilrecht": {
         "total": 2556,
         "neu": 28,
-        "lernen": 1354,
-        "aufbau": 133,
-        "sitzt": 1041,
-        "faellig": 2198
+        "lernen": 1362,
+        "aufbau": 132,
+        "sitzt": 1034,
+        "faellig": 2183
       },
       "Öffentliches Recht": {
         "total": 1356,
@@ -1538,21 +1538,38 @@ window.NOTION_DATA = {
     ]
   },
   "ankiVerlauf": {
-    "stand": "02.01.2027 12:46",
+    "stand": "02.01.2027 15:05",
     "tage": [
       {
         "datum": "2027-01-02",
-        "karten": 5,
+        "karten": 24,
         "neu": 0,
         "angelegt": 0,
         "gebiete": [
           {
             "fach": "Zivilrecht",
             "gebiet": "1 BGB AT",
-            "n": 5
+            "n": 24
           }
         ],
-        "faelle": [],
+        "faelle": [
+          {
+            "name": "BGBAT · Fall 04",
+            "n": 5
+          },
+          {
+            "name": "SchuldRBT1 · Fall 08",
+            "n": 4
+          },
+          {
+            "name": "SchuldRBT2 · Fall 06",
+            "n": 4
+          },
+          {
+            "name": "BGBAT · Fall 01",
+            "n": 3
+          }
+        ],
         "faelleAngelegt": []
       },
       {
@@ -2427,14 +2444,14 @@ window.NOTION_DATA = {
     ]
   },
   "ankiThemen": {
-    "stand": "02.01.2027 12:46",
+    "stand": "02.01.2027 15:05",
     "start": "2026-12-17",
     "gebiete": [
       {
         "fach": "Zivilrecht",
         "name": "BGB AT",
         "stufe": 1,
-        "gesehen": 53,
+        "gesehen": 72,
         "gesamt": 364,
         "stapel": [
           {
@@ -2586,7 +2603,7 @@ window.NOTION_DATA = {
           },
           {
             "name": "Rechtsvernichtende Einwendungen",
-            "gesehen": 6,
+            "gesehen": 25,
             "gesamt": 65,
             "stufe": 1,
             "unter": [
@@ -2602,7 +2619,7 @@ window.NOTION_DATA = {
               ],
               [
                 "Gestaltungsrechte",
-                6,
+                25,
                 50
               ]
             ]
@@ -4905,7 +4922,7 @@ window.NOTION_DATA = {
             "fach": "Zivilrecht",
             "gebiet": "BGB AT",
             "name": "Rechtsvernichtende Einwendungen",
-            "n": 5
+            "n": 24
           }
         ]
       },
