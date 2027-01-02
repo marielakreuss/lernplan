@@ -1,9 +1,9 @@
 // Automatisch generiert von sync-notion.py
 window.NOTION_DATA = {
-  "lastSync": "02.01.2027 12:34",
+  "lastSync": "02.01.2027 12:46",
   "anki": {
-    "reviewedToday": 1,
-    "dueNow": 6006,
+    "reviewedToday": 7,
+    "dueNow": 6005,
     "history": [
       {
         "date": "2025-09-29",
@@ -1475,21 +1475,21 @@ window.NOTION_DATA = {
       },
       {
         "date": "2027-01-02",
-        "count": 1
+        "count": 7
       }
     ],
     "stand": "2027-01-02"
   },
   "ankiFach": {
-    "stand": "02.01.2027 12:34",
+    "stand": "02.01.2027 12:46",
     "faecher": {
       "Zivilrecht": {
         "total": 2556,
         "neu": 28,
-        "lernen": 1353,
-        "aufbau": 134,
+        "lernen": 1354,
+        "aufbau": 133,
         "sitzt": 1041,
-        "faellig": 2199
+        "faellig": 2198
       },
       "Öffentliches Recht": {
         "total": 1356,
@@ -1538,18 +1538,18 @@ window.NOTION_DATA = {
     ]
   },
   "ankiVerlauf": {
-    "stand": "02.01.2027 12:34",
+    "stand": "02.01.2027 12:46",
     "tage": [
       {
         "datum": "2027-01-02",
-        "karten": 2,
+        "karten": 5,
         "neu": 0,
         "angelegt": 0,
         "gebiete": [
           {
             "fach": "Zivilrecht",
             "gebiet": "1 BGB AT",
-            "n": 2
+            "n": 5
           }
         ],
         "faelle": [],
@@ -2427,26 +2427,28 @@ window.NOTION_DATA = {
     ]
   },
   "ankiThemen": {
-    "stand": "02.01.2027 12:34",
+    "stand": "02.01.2027 12:46",
     "start": "2026-12-17",
     "gebiete": [
       {
         "fach": "Zivilrecht",
         "name": "BGB AT",
         "stufe": 1,
-        "gesehen": 50,
+        "gesehen": 53,
         "gesamt": 364,
         "stapel": [
           {
             "name": "Methodik und ALLGEMEINES",
             "gesehen": 0,
             "gesamt": 23,
+            "stufe": 1,
             "unter": []
           },
           {
             "name": "Rechtssubjekte",
             "gesehen": 0,
             "gesamt": 19,
+            "stufe": 1,
             "unter": [
               [
                 "juristische Personen",
@@ -2459,6 +2461,7 @@ window.NOTION_DATA = {
             "name": "Vertrag",
             "gesehen": 23,
             "gesamt": 160,
+            "stufe": 1,
             "unter": [
               [
                 "Anwendungsbereich",
@@ -2506,6 +2509,7 @@ window.NOTION_DATA = {
             "name": "AGB",
             "gesehen": 0,
             "gesamt": 12,
+            "stufe": 1,
             "unter": [
               [
                 "Begriffsbezeichnung",
@@ -2528,6 +2532,7 @@ window.NOTION_DATA = {
             "name": "Einbeziehung Dritter",
             "gesehen": 2,
             "gesamt": 45,
+            "stufe": 1,
             "unter": [
               [
                 "Gläubigerseite",
@@ -2545,6 +2550,7 @@ window.NOTION_DATA = {
             "name": "Rechtshindernde Einwendungen",
             "gesehen": 22,
             "gesamt": 31,
+            "stufe": 1,
             "unter": [
               [
                 "Einleitung",
@@ -2580,8 +2586,9 @@ window.NOTION_DATA = {
           },
           {
             "name": "Rechtsvernichtende Einwendungen",
-            "gesehen": 3,
+            "gesehen": 6,
             "gesamt": 65,
+            "stufe": 1,
             "unter": [
               [
                 "Erfüllung, § 362",
@@ -2595,7 +2602,7 @@ window.NOTION_DATA = {
               ],
               [
                 "Gestaltungsrechte",
-                3,
+                6,
                 50
               ]
             ]
@@ -2604,6 +2611,7 @@ window.NOTION_DATA = {
             "name": "Rechtshemmende Einreden",
             "gesehen": 0,
             "gesamt": 9,
+            "stufe": 1,
             "unter": [
               [
                 "Dauernde",
@@ -2630,48 +2638,56 @@ window.NOTION_DATA = {
             "name": "Entstehtung und Ablauf der europäischen Integration",
             "gesehen": 2,
             "gesamt": 2,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "Wesen der Europäischen Union",
             "gesehen": 2,
             "gesamt": 2,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "Rechtsqeuellen des Unionsrechts",
             "gesehen": 16,
             "gesamt": 18,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "Institutionelles System der Europäischen Union",
             "gesehen": 0,
             "gesamt": 10,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "Vollzug des Unionsrechts",
             "gesehen": 0,
             "gesamt": 14,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "Verhältnis des Unionsrechts zum Mitgliedstaatlichen Recht",
             "gesehen": 6,
             "gesamt": 24,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "Rechtsschutzsystem",
             "gesehen": 0,
             "gesamt": 5,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "ohne Unterstapel",
             "gesehen": 0,
             "gesamt": 7,
+            "stufe": 0,
             "unter": []
           }
         ]
@@ -2687,12 +2703,14 @@ window.NOTION_DATA = {
             "name": "Einleitung",
             "gesehen": 0,
             "gesamt": 2,
+            "stufe": 1,
             "unter": []
           },
           {
             "name": "Unmöglichkeit",
             "gesehen": 40,
             "gesamt": 42,
+            "stufe": 1,
             "unter": [
               [
                 "Allgemeines",
@@ -2715,6 +2733,7 @@ window.NOTION_DATA = {
             "name": "Schadensersatz",
             "gesehen": 85,
             "gesamt": 160,
+            "stufe": 1,
             "unter": [
               [
                 "Vertragliche Schadensersatzansprüche",
@@ -2802,6 +2821,7 @@ window.NOTION_DATA = {
             "name": "Rücktritt",
             "gesehen": 4,
             "gesamt": 20,
+            "stufe": 1,
             "unter": [
               [
                 "Allgemeines",
@@ -2829,6 +2849,7 @@ window.NOTION_DATA = {
             "name": "Störung der Geschäftsgrundlage",
             "gesehen": 2,
             "gesamt": 10,
+            "stufe": 1,
             "unter": [
               [
                 "Voraussetzungen",
@@ -2851,6 +2872,7 @@ window.NOTION_DATA = {
             "name": "Rückgriffsansprüche",
             "gesehen": 40,
             "gesamt": 55,
+            "stufe": 1,
             "unter": [
               [
                 "Pflicht zur rechtsge. Abtretung",
@@ -2878,6 +2900,7 @@ window.NOTION_DATA = {
             "name": "Digitale Produkte, §§ 327 ff. BGB",
             "gesehen": 0,
             "gesamt": 5,
+            "stufe": 1,
             "unter": [
               [
                 "Anwendungsbereich",
@@ -2899,31 +2922,164 @@ window.NOTION_DATA = {
             "name": "Kaufrecht",
             "gesehen": 1,
             "gesamt": 104,
-            "unter": []
+            "stufe": 3,
+            "unter": [
+              [
+                "Allgemeines",
+                0,
+                1
+              ],
+              [
+                "Pflicht des Verkäufers",
+                0,
+                1
+              ],
+              [
+                "Rechte des Käufers",
+                0,
+                71
+              ],
+              [
+                "Eigentumsvorbehalt",
+                1,
+                6
+              ],
+              [
+                "Sonderfomen",
+                0,
+                11
+              ],
+              [
+                "Verbrauchsgüterkauf",
+                0,
+                14
+              ]
+            ]
           },
           {
             "name": "Werkvertragsrecht",
             "gesehen": 0,
             "gesamt": 34,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "weitere Vertragsarten",
             "gesehen": 2,
             "gesamt": 178,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "Bereicherungsrecht",
             "gesehen": 10,
             "gesamt": 85,
-            "unter": []
+            "stufe": 3,
+            "unter": [
+              [
+                "Grundgedanke",
+                1,
+                4
+              ],
+              [
+                "Überblick",
+                2,
+                7
+              ],
+              [
+                "Bereicherungsgegenstand",
+                2,
+                4
+              ],
+              [
+                "Leistungskondiktion",
+                1,
+                20
+              ],
+              [
+                "Nichtleistungskondiktion",
+                3,
+                23
+              ],
+              [
+                "§ 822",
+                0,
+                5
+              ],
+              [
+                "Ausschlusstatbestände",
+                1,
+                7
+              ],
+              [
+                "Umfang",
+                0,
+                15
+              ]
+            ]
           },
           {
             "name": "Deliktsrecht",
             "gesehen": 1,
             "gesamt": 104,
-            "unter": []
+            "stufe": 3,
+            "unter": [
+              [
+                "Einführung",
+                0,
+                3
+              ],
+              [
+                "§ 823 I",
+                0,
+                39
+              ],
+              [
+                "§ 823 II",
+                0,
+                4
+              ],
+              [
+                "§§ 824 - 826",
+                0,
+                3
+              ],
+              [
+                "§ 830",
+                0,
+                4
+              ],
+              [
+                "§ 831",
+                0,
+                7
+              ],
+              [
+                "§§ 832 - 838",
+                0,
+                6
+              ],
+              [
+                "Sonderregelungen",
+                0,
+                6
+              ],
+              [
+                "StVG",
+                1,
+                11
+              ],
+              [
+                "Produkthaftung",
+                0,
+                20
+              ],
+              [
+                "x15 (quasi)negatorische Haftung",
+                0,
+                1
+              ]
+            ]
           }
         ]
       },
@@ -2938,84 +3094,98 @@ window.NOTION_DATA = {
             "name": "Zulässigkeit einer Verfassungsbeschwerde",
             "gesehen": 20,
             "gesamt": 37,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "Prüfungsumfang eine Verfassungsbeschwerde",
             "gesehen": 3,
             "gesamt": 10,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "Organstreitverfahren",
             "gesehen": 0,
             "gesamt": 10,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "abstrakte Normenkontrolle",
             "gesehen": 0,
             "gesamt": 7,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "konkrete Normenkontrolle",
             "gesehen": 3,
             "gesamt": 23,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "Rechtsstaat / Gewaltenteilung",
             "gesehen": 2,
             "gesamt": 7,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "Legislative",
             "gesehen": 4,
             "gesamt": 28,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "Bundespräsident",
             "gesehen": 0,
             "gesamt": 4,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "Bundesregierung",
             "gesehen": 2,
             "gesamt": 25,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "Bundestag",
             "gesehen": 0,
             "gesamt": 23,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "Finanzverfassung",
             "gesehen": 0,
             "gesamt": 5,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "Auswärtige Beziehungen",
             "gesehen": 0,
             "gesamt": 9,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "politische Parteien",
             "gesehen": 0,
             "gesamt": 4,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "Bayern",
             "gesehen": 2,
             "gesamt": 11,
+            "stufe": 0,
             "unter": []
           }
         ]
@@ -3031,108 +3201,126 @@ window.NOTION_DATA = {
             "name": "Arten / Funkionen der Grundrechte",
             "gesehen": 1,
             "gesamt": 3,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "Prüfungsschema",
             "gesehen": 4,
             "gesamt": 12,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "Art. 1 I GG: Menschenwürde",
             "gesehen": 5,
             "gesamt": 7,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "Art. 2 I: freie Entfaltung",
             "gesehen": 0,
             "gesamt": 13,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "Art. 2 II 1: Leben / Unversehrtheit",
             "gesehen": 1,
             "gesamt": 5,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "Art. 2 II 2, 104: Freiheit der Person",
             "gesehen": 2,
             "gesamt": 2,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "Art. 3 GG: Gleichheitssatz",
             "gesehen": 2,
             "gesamt": 13,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "Art. 4 GG: Religions- / Weltanschauungs- / Gewissensfreiheit",
             "gesehen": 2,
             "gesamt": 10,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "Art. 5 I GG: Meinungs- / Informations- / Presse- / Rundfunkfreiheit",
             "gesehen": 6,
             "gesamt": 28,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "Art. 5 III GG: Kunst- / Wissenschaftsfreiheit",
             "gesehen": 2,
             "gesamt": 6,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "Art. 6 GG: Ehe / Familie / Erziehung",
             "gesehen": 0,
             "gesamt": 2,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "Art. 8 GG: Versammlungsfreiheit",
             "gesehen": 1,
             "gesamt": 2,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "Art. 9 I GG: Vereinigungsfreiheit",
             "gesehen": 0,
             "gesamt": 4,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "Art. 11 GG: Freizügigkeit",
             "gesehen": 1,
             "gesamt": 2,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "Art. 12 GG: Berufsfreiheit",
             "gesehen": 0,
             "gesamt": 8,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "Art. 13 GG: Wohnung",
             "gesehen": 6,
             "gesamt": 8,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "Art. 14 GG: Eigentum",
             "gesehen": 0,
             "gesamt": 10,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "weitere Grundrechte",
             "gesehen": 0,
             "gesamt": 1,
+            "stufe": 0,
             "unter": []
           }
         ]
@@ -3148,6 +3336,7 @@ window.NOTION_DATA = {
             "name": "Grundlagen, Besitz und EBV",
             "gesehen": 43,
             "gesamt": 107,
+            "stufe": 1,
             "unter": [
               [
                 "Einführung",
@@ -3200,6 +3389,7 @@ window.NOTION_DATA = {
             "name": "Eigentum an beweglichen Sachen",
             "gesehen": 50,
             "gesamt": 151,
+            "stufe": 1,
             "unter": [
               [
                 "rechtsgeschäftlicher Eigentumserwerb: Einführung",
@@ -3247,6 +3437,7 @@ window.NOTION_DATA = {
             "name": "Immobiliarsachenrecht",
             "gesehen": 4,
             "gesamt": 164,
+            "stufe": 1,
             "unter": [
               [
                 "Inhalt und Grenzen des Grundeigentums",
@@ -3323,30 +3514,35 @@ window.NOTION_DATA = {
             "name": "Einführung",
             "gesehen": 0,
             "gesamt": 2,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "Verlöbnis",
             "gesehen": 0,
             "gesamt": 3,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "Ehe",
             "gesehen": 0,
             "gesamt": 63,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "nichteheliche Lebensgemeinschaft",
             "gesehen": 0,
             "gesamt": 1,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "Verwandschaft",
             "gesehen": 0,
             "gesamt": 3,
+            "stufe": 0,
             "unter": []
           }
         ]
@@ -3362,18 +3558,21 @@ window.NOTION_DATA = {
             "name": "Amtshaftungsanspruch, § 839 BGB",
             "gesehen": 19,
             "gesamt": 27,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "Anspruch aufgrund Pflichtverletzung eines verwaltungsrechtlichen Schuldverhältnisses, § 280 I BGB",
             "gesehen": 9,
             "gesamt": 9,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "Anspruch aus enteignungsgleichem Eingriff",
             "gesehen": 0,
             "gesamt": 4,
+            "stufe": 0,
             "unter": []
           }
         ]
@@ -3389,48 +3588,56 @@ window.NOTION_DATA = {
             "name": "Einführung",
             "gesehen": 0,
             "gesamt": 3,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "gesetzliche Erbfolge",
             "gesehen": 0,
             "gesamt": 17,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "gewillkürte Erbfolge",
             "gesehen": 0,
             "gesamt": 64,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "Pflichtteilsrecht",
             "gesehen": 0,
             "gesamt": 3,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "Erbschaftsbesitzer",
             "gesehen": 0,
             "gesamt": 8,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "Miterbengemeinschaft",
             "gesehen": 0,
             "gesamt": 1,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "Erbenhaftung",
             "gesehen": 0,
             "gesamt": 1,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "Erbschein",
             "gesehen": 0,
             "gesamt": 6,
+            "stufe": 0,
             "unter": []
           }
         ]
@@ -3446,6 +3653,7 @@ window.NOTION_DATA = {
             "name": "Anfechtungsklage",
             "gesehen": 9,
             "gesamt": 171,
+            "stufe": 2,
             "unter": [
               [
                 "Verwaltungsrechtsweg",
@@ -3503,6 +3711,7 @@ window.NOTION_DATA = {
             "name": "Verpflichtungsklage",
             "gesehen": 0,
             "gesamt": 26,
+            "stufe": 2,
             "unter": [
               [
                 "Zulässigkeit",
@@ -3525,6 +3734,7 @@ window.NOTION_DATA = {
             "name": "Fortsetzungsfeststellungsklage",
             "gesehen": 0,
             "gesamt": 15,
+            "stufe": 2,
             "unter": [
               [
                 "Überblick",
@@ -3552,6 +3762,7 @@ window.NOTION_DATA = {
             "name": "allgemeine Leistungsklage",
             "gesehen": 2,
             "gesamt": 12,
+            "stufe": 2,
             "unter": [
               [
                 "Zulässigkeit",
@@ -3574,6 +3785,7 @@ window.NOTION_DATA = {
             "name": "allgemeine Feststellungsklage",
             "gesehen": 5,
             "gesamt": 15,
+            "stufe": 2,
             "unter": [
               [
                 "Zulässigkeit",
@@ -3596,6 +3808,7 @@ window.NOTION_DATA = {
             "name": "Widerspruchsverfahren",
             "gesehen": 0,
             "gesamt": 1,
+            "stufe": 2,
             "unter": [
               [
                 "Einleitung",
@@ -3608,6 +3821,7 @@ window.NOTION_DATA = {
             "name": "Rechtsmittel / Wiederaufnahme",
             "gesehen": 0,
             "gesamt": 1,
+            "stufe": 2,
             "unter": [
               [
                 "Wiederaufnahme",
@@ -3620,6 +3834,7 @@ window.NOTION_DATA = {
             "name": "Vorläufiger / vorbeugender Rechtsschutz",
             "gesehen": 2,
             "gesamt": 33,
+            "stufe": 2,
             "unter": [
               [
                 "Einleitung",
@@ -3647,12 +3862,14 @@ window.NOTION_DATA = {
             "name": "Normerlassklage § 47 VwGO",
             "gesehen": 0,
             "gesamt": 2,
+            "stufe": 2,
             "unter": []
           },
           {
             "name": "ohne Unterstapel",
             "gesehen": 0,
             "gesamt": 3,
+            "stufe": 2,
             "unter": []
           }
         ]
@@ -3668,60 +3885,70 @@ window.NOTION_DATA = {
             "name": "Allgemein",
             "gesehen": 1,
             "gesamt": 1,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "Kommunale Selbstverwaltung",
             "gesehen": 0,
             "gesamt": 7,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "Gemeindetypen",
             "gesehen": 0,
             "gesamt": 6,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "Staatsaufsicht",
             "gesehen": 0,
             "gesamt": 15,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "Öffentliche Einrichtungen",
             "gesehen": 0,
             "gesamt": 12,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "Handeln der Gemeinde",
             "gesehen": 1,
             "gesamt": 59,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "Bürgerbegehren / Bürgerentscheid",
             "gesehen": 0,
             "gesamt": 15,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "KVS",
             "gesehen": 0,
             "gesamt": 5,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "Rechtssetzung",
             "gesehen": 0,
             "gesamt": 9,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "kommunale Zusammenarbeit",
             "gesehen": 0,
             "gesamt": 8,
+            "stufe": 0,
             "unter": []
           }
         ]
@@ -3737,60 +3964,70 @@ window.NOTION_DATA = {
             "name": "Grundsätze",
             "gesehen": 0,
             "gesamt": 13,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "Verfahrensablauf",
             "gesehen": 0,
             "gesamt": 12,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "Zulässigkeit",
             "gesehen": 0,
             "gesamt": 65,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "Prozessführung",
             "gesehen": 0,
             "gesamt": 104,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "Beteiligung mehrerer",
             "gesehen": 0,
             "gesamt": 32,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "Tatsachenvortrag / Beweis",
             "gesehen": 0,
             "gesamt": 1,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "Entscheidung",
             "gesehen": 0,
             "gesamt": 2,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "Rechtskraft",
             "gesehen": 0,
             "gesamt": 3,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "Rechtsbehelfe",
             "gesehen": 0,
             "gesamt": 18,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "besondere Verfahrensarten",
             "gesehen": 0,
             "gesamt": 18,
+            "stufe": 0,
             "unter": []
           }
         ]
@@ -3806,36 +4043,42 @@ window.NOTION_DATA = {
             "name": "Einführung",
             "gesehen": 1,
             "gesamt": 10,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "Baugenehmigung",
             "gesehen": 0,
             "gesamt": 68,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "weitere Fälle der Verpflichtungsklage",
             "gesehen": 1,
             "gesamt": 11,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "Anfechtung",
             "gesehen": 0,
             "gesamt": 30,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "Rechtsschutz gegen Bauleitpläne",
             "gesehen": 8,
             "gesamt": 33,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "ImSchG",
             "gesehen": 1,
             "gesamt": 13,
+            "stufe": 0,
             "unter": []
           }
         ]
@@ -3851,36 +4094,42 @@ window.NOTION_DATA = {
             "name": "Einführung",
             "gesehen": 0,
             "gesamt": 4,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "Überblick",
             "gesehen": 0,
             "gesamt": 2,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "allgemeine Vollstreckungsvoraussetzungen",
             "gesehen": 0,
             "gesamt": 2,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "Geldforderungen",
             "gesehen": 0,
             "gesamt": 30,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "Zwangsvollstreckung gem. §§ 883 ff. ZPO",
             "gesehen": 0,
             "gesamt": 1,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "Rechtsbehelfe",
             "gesehen": 0,
             "gesamt": 40,
+            "stufe": 0,
             "unter": []
           }
         ]
@@ -3896,54 +4145,63 @@ window.NOTION_DATA = {
             "name": "Begriff / Funktion",
             "gesehen": 0,
             "gesamt": 6,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "Einzelkaufmann, §§ 1 ff. HGB",
             "gesehen": 0,
             "gesamt": 9,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "Vertretung, §§ 48 ff. HGB",
             "gesehen": 0,
             "gesamt": 6,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "Handelsregister, § 15 HGB",
             "gesehen": 0,
             "gesamt": 5,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "Firmenrecht",
             "gesehen": 0,
             "gesamt": 7,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "Wechsel Unternehmensträger, §§ 25 ff. HGB",
             "gesehen": 0,
             "gesamt": 6,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "Handelsgeschäfte, §§ 343 ff. HGB",
             "gesehen": 0,
             "gesamt": 23,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "Handelskauf",
             "gesehen": 0,
             "gesamt": 9,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "Kommissionsgeschäft, §§ 383 ff. HGB",
             "gesehen": 0,
             "gesamt": 7,
+            "stufe": 0,
             "unter": []
           }
         ]
@@ -3959,12 +4217,14 @@ window.NOTION_DATA = {
             "name": "Polizeirecht",
             "gesehen": 13,
             "gesamt": 109,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "Sicherheitsrecht",
             "gesehen": 28,
             "gesamt": 87,
+            "stufe": 0,
             "unter": []
           }
         ]
@@ -3980,18 +4240,21 @@ window.NOTION_DATA = {
             "name": "Körperschaften",
             "gesehen": 0,
             "gesamt": 4,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "Personengesellschaften",
             "gesehen": 0,
             "gesamt": 76,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "ohne Unterstapel",
             "gesehen": 0,
             "gesamt": 1,
+            "stufe": 0,
             "unter": []
           }
         ]
@@ -4007,36 +4270,42 @@ window.NOTION_DATA = {
             "name": "Einleitung",
             "gesehen": 0,
             "gesamt": 4,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "Zulässige Anträge der Arbeitnehmer",
             "gesehen": 0,
             "gesamt": 14,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "Verbindung der Klageanträge",
             "gesehen": 0,
             "gesamt": 3,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "Begründetheit der Feststellungsanträge der Arbeitnehmer",
             "gesehen": 0,
             "gesamt": 122,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "Begründetheit der Leistungsanträge der Arbeitnehmer",
             "gesehen": 0,
             "gesamt": 71,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "Begründetheit der Gegenanträge der Arbeitgeber",
             "gesehen": 0,
             "gesamt": 11,
+            "stufe": 0,
             "unter": []
           }
         ]
@@ -4052,18 +4321,21 @@ window.NOTION_DATA = {
             "name": "Allgemeines",
             "gesehen": 0,
             "gesamt": 14,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "Ablauf",
             "gesehen": 0,
             "gesamt": 92,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "Rechtsbehelfe",
             "gesehen": 0,
             "gesamt": 15,
+            "stufe": 0,
             "unter": []
           }
         ]
@@ -4079,6 +4351,7 @@ window.NOTION_DATA = {
             "name": "Einleitung",
             "gesehen": 0,
             "gesamt": 5,
+            "stufe": 2,
             "unter": [
               [
                 "Allgemeines",
@@ -4091,6 +4364,7 @@ window.NOTION_DATA = {
             "name": "vorsätzliches Begehungsdelikt",
             "gesehen": 0,
             "gesamt": 89,
+            "stufe": 2,
             "unter": [
               [
                 "Einführung",
@@ -4118,6 +4392,7 @@ window.NOTION_DATA = {
             "name": "vorsätzliches Unterlassungsdelikt",
             "gesehen": 0,
             "gesamt": 29,
+            "stufe": 2,
             "unter": [
               [
                 "Einführung",
@@ -4140,6 +4415,7 @@ window.NOTION_DATA = {
             "name": "Fahrlässigkeitsdelikt",
             "gesehen": 0,
             "gesamt": 10,
+            "stufe": 2,
             "unter": [
               [
                 "Einführung",
@@ -4167,6 +4443,7 @@ window.NOTION_DATA = {
             "name": "Vorsatz-Fahrlässigkeits-Kombinationen",
             "gesehen": 0,
             "gesamt": 8,
+            "stufe": 2,
             "unter": [
               [
                 "Erfolgsqualifikations Delikte",
@@ -4179,6 +4456,7 @@ window.NOTION_DATA = {
             "name": "Versuch",
             "gesehen": 0,
             "gesamt": 17,
+            "stufe": 2,
             "unter": [
               [
                 "Einführung",
@@ -4201,6 +4479,7 @@ window.NOTION_DATA = {
             "name": "Täterschaft / Teilnahme",
             "gesehen": 0,
             "gesamt": 50,
+            "stufe": 2,
             "unter": [
               [
                 "Einführung",
@@ -4228,6 +4507,7 @@ window.NOTION_DATA = {
             "name": "Irrtum",
             "gesehen": 0,
             "gesamt": 12,
+            "stufe": 2,
             "unter": [
               [
                 "Allgemeines",
@@ -4250,12 +4530,14 @@ window.NOTION_DATA = {
             "name": "Konkurrenzen",
             "gesehen": 0,
             "gesamt": 7,
+            "stufe": 2,
             "unter": []
           },
           {
             "name": "in dubio pro reo / Wahlfeststellung",
             "gesehen": 0,
             "gesamt": 5,
+            "stufe": 2,
             "unter": []
           }
         ]
@@ -4271,288 +4553,362 @@ window.NOTION_DATA = {
             "name": "StVG",
             "gesehen": 0,
             "gesamt": 1,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "§ 113: Widerstand gegen Vollstreckungsbeamte und § 114: Tätlicher Angriff auf Vollstreckungsbeamte",
             "gesehen": 0,
             "gesamt": 6,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "§ 123: Hausfriedensbruch",
             "gesehen": 0,
             "gesamt": 5,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "§ 130: Volksverhetzung",
             "gesehen": 0,
             "gesamt": 1,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "§ 132: Amtsanmaßung",
             "gesehen": 0,
             "gesamt": 1,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "§ 133: Verwahrungsbruch",
             "gesehen": 0,
             "gesamt": 2,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "§ 138",
             "gesehen": 0,
             "gesamt": 1,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "§ 142: Unerlaubtes Entfernen vom Unfallort",
             "gesehen": 0,
             "gesamt": 12,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "§ 145d: Vortäuschen einer Straftat",
             "gesehen": 0,
             "gesamt": 1,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "§ 153 f.: Aussagedelikte",
             "gesehen": 0,
             "gesamt": 20,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "§ 164: Falsche Verdächtigung",
             "gesehen": 0,
             "gesamt": 6,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "§ 185 ff.: Beleidigungsdelikte",
             "gesehen": 0,
             "gesamt": 6,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "§ 187: Verleumdung",
             "gesehen": 0,
             "gesamt": 2,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "§ 211: Mord",
             "gesehen": 0,
             "gesamt": 42,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "§ 212: Totschlag, Tötung auf Verlangen und Sterbehilfe",
             "gesehen": 0,
             "gesamt": 30,
+            "stufe": 2,
             "unter": []
           },
           {
             "name": "§ 221: Aussetzung",
             "gesehen": 0,
             "gesamt": 9,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "§ 223 ff.: Körperverletzungsdelikte inkl. ärztlicher Heileingriff",
             "gesehen": 0,
             "gesamt": 21,
+            "stufe": 2,
             "unter": []
           },
           {
             "name": "§ 231: Beteiligung an einer Schlägerei",
             "gesehen": 0,
             "gesamt": 1,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "§ 239a: Erpresserischer Menschenraub",
             "gesehen": 0,
             "gesamt": 3,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "§ 240: Nötigung",
             "gesehen": 0,
             "gesamt": 9,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "§ 242 ff.: Diebstahl",
             "gesehen": 1,
             "gesamt": 40,
-            "unter": []
+            "stufe": 2,
+            "unter": [
+              [
+                "a) § 242",
+                1,
+                27
+              ],
+              [
+                "b) Besonders schwere Fälle des Diebstahls, § 243",
+                0,
+                7
+              ],
+              [
+                "c) Diebstahlsqualifikationen, §§ 244, 244a",
+                0,
+                5
+              ]
+            ]
           },
           {
             "name": "§ 246: Unterschlagung",
             "gesehen": 1,
             "gesamt": 6,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "§ 248",
             "gesehen": 0,
             "gesamt": 3,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "§ 249: Raub",
             "gesehen": 0,
             "gesamt": 12,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "§ 253: Erpressung",
             "gesehen": 0,
             "gesamt": 4,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "§ 258: Strafvereitelung",
             "gesehen": 0,
             "gesamt": 4,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "§ 259: Hehlerei",
             "gesehen": 0,
             "gesamt": 20,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "§ 261: Geldwäsche",
             "gesehen": 0,
             "gesamt": 2,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "§ 263: Betrug",
             "gesehen": 0,
             "gesamt": 81,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "§ 263a: Computerbetrug",
             "gesehen": 3,
             "gesamt": 9,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "§ 265: Versicherungsmissbrauch",
             "gesehen": 0,
             "gesamt": 1,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "§ 265a: Erschleichen von Leistungen",
             "gesehen": 0,
             "gesamt": 2,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "§ 266: Untreue",
             "gesehen": 1,
             "gesamt": 8,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "§ 266b: Missbrauch von Scheck- und Kreditkarten",
             "gesehen": 0,
             "gesamt": 3,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "§ 267: Urkundenfälschung",
             "gesehen": 1,
             "gesamt": 30,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "§ 268: Fäslchung technischer Aufzeichnungen",
             "gesehen": 0,
             "gesamt": 2,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "§ 271: Mittelbare Falschbeurkundung",
             "gesehen": 0,
             "gesamt": 2,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "§ 274: Urkundenunterdrückung",
             "gesehen": 1,
             "gesamt": 12,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "§ 292: Jagdwilderei",
             "gesehen": 0,
             "gesamt": 3,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "§ 303: Sachbeschädigung",
             "gesehen": 0,
             "gesamt": 2,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "§ 306 ff.: Brandstiftung",
             "gesehen": 0,
             "gesamt": 22,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "§ 315b: Gefährliche Eingriffe in den Straßenverkehr",
             "gesehen": 0,
             "gesamt": 5,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "§ 315c: Gefährdung des Straßenverkehrs",
             "gesehen": 0,
             "gesamt": 8,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "§ 315d: Verbotene Kraftfahrzeugrennen",
             "gesehen": 0,
             "gesamt": 3,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "§ 316: Trunkenheit im Verkehr",
             "gesehen": 0,
             "gesamt": 2,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "§ 316a: Räuberischer Angriff auf Kraftfahrer",
             "gesehen": 0,
             "gesamt": 3,
+            "stufe": 0,
             "unter": []
           },
           {
             "name": "§ 323c: Unterlassene Hilfeleistung",
             "gesehen": 0,
             "gesamt": 6,
+            "stufe": 0,
             "unter": []
           }
         ]
       }
     ],
     "tage": [
+      {
+        "datum": "2027-01-02",
+        "themen": [
+          {
+            "fach": "Zivilrecht",
+            "gebiet": "BGB AT",
+            "name": "Rechtsvernichtende Einwendungen",
+            "n": 5
+          }
+        ]
+      },
       {
         "datum": "2026-12-30",
         "themen": [
